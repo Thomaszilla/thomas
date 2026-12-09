@@ -34,14 +34,15 @@ def departure_dates(run_day: date) -> list[date]:
 def google_round_trip(dest: str, dep: date, ret: date) -> list[dict]:
     """先用 RPC 模式（在 GitHub Actions 上較不會被擋），空結果就重試，最後退回 HTML 模式。"""
     last_exc = None
-    for attempt, mode in enumerate(["rpc", "rpc", "html"]):
+    for attempt, mode in enumerate(["rpc", "rpc"]):
         try:
             res = _google_once(dest, dep, ret, mode)
             if res:
                 return res
         except Exception as e:  # noqa: BLE001
             last_exc = e
-        time.sleep(4 + attempt * 4 + random.random() * 3)
+        if attempt == 0:
+            time.sleep(3 + random.random() * 3)
     if last_exc and not isinstance(last_exc, ValueError | json.JSONDecodeError):
         raise last_exc
     return []
@@ -166,19 +167,28 @@ def scrape_destination(dest_id, name, region, airports, run_day) -> dict:
             "samples": [], "queries_ok": ok, "queries_err": err, "queries_empty": empty}
 
 
-def main(only: list[str] | None = None) -> None:
+def main(args: list[str]) -> None:
+    """用法：python -m tracker.scrape [--region JP] [tokyo osaka ...]"""
     HIST.mkdir(parents=True, exist_ok=True)
     run_day = today_tw()
+    region_filter = None
+    if "--region" in args:
+        i = args.index("--region")
+        region_filter = args[i + 1]
+        args = args[:i] + args[i + 2:]
+    only = set(args)
     for dest_id, name, region, airports in C.DESTINATIONS:
-        if only and dest_id not in only:
+        if (region_filter and region != region_filter) or (only and dest_id not in only):
             continue
+        t0 = time.time()
         print(f"[{datetime.now(TZ):%H:%M:%S}] {name} {airports}", flush=True)
         try:
             run = scrape_destination(dest_id, name, region, airports, run_day)
         except Exception:  # noqa: BLE001
             traceback.print_exc()
             run = {"status": "error", "min": None, "best": None, "samples": []}
-        print(f"   -> {run['status']} min={run['min']}", flush=True)
+        print(f"   -> {run['status']} min={run['min']} ok={run.get('queries_ok')} empty={run.get('queries_empty')} "
+              f"err={run.get('queries_err')} {time.time() - t0:.0f}s", flush=True)
         h = load_hist(dest_id)
         h.update({"id": dest_id, "name": name, "region": region, "airports": airports})
         h["runs"][run_day.isoformat()] = run
@@ -186,4 +196,4 @@ def main(only: list[str] | None = None) -> None:
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:] or None)
+    main(sys.argv[1:])

@@ -2,7 +2,7 @@
 
 每天台北時間早上 7 點，GitHub Actions 自動查 34 個目的地未來 6 個月的直飛來回票價，存下歷史、更新網頁，有降價就寄 Email。
 
-- 網頁：`https://<你的帳號>.github.io/flight-tracker/`
+- 網頁：`https://thomaszilla.github.io/thomas/`
 - 設定（目的地、停留天數、降價門檻）：`tracker/config.py`
 - 資料：`data/history/*.json`（每個目的地每天最低價）、`data/latest.json`（網頁用）
 

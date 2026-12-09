@@ -25,8 +25,34 @@ concurrency:
 
 jobs:
   scrape:
+    # 6 個地區分開同時跑：更快，也分散到不同機器 IP，比較不會被 Google 限制
+    strategy:
+      fail-fast: false
+      matrix:
+        region: [JP, KR, CN, US, EU, AU]
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: 抓價格
+        run: python -m tracker.scrape --region ${{ matrix.region }} ${{ github.event.inputs.only }}
+        env:
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hist-${{ matrix.region }}
+          path: data/history/
+          retention-days: 3
+
+  publish:
+    needs: scrape
+    if: always()
+    runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -37,10 +63,11 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: 抓價格
-        run: python -m tracker.scrape ${{ github.event.inputs.only }}
-        env:
-          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: hist-*
+          path: data/history/
+          merge-multiple: true
       - name: 整理資料 + 降價通知
         run: python -m tracker.report ${{ github.event.inputs.email == 'false' && '--no-email' || '' }}
         env:
