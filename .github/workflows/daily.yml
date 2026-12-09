@@ -13,6 +13,10 @@ on:
         description: "寄降價通知"
         type: boolean
         default: true
+      test_email:
+        description: "寄一封測試信（不管有沒有降價）"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -69,7 +73,7 @@ jobs:
           path: data/history/
           merge-multiple: true
       - name: 整理資料 + 降價通知
-        run: python -m tracker.report ${{ github.event.inputs.email == 'false' && '--no-email' || '' }}
+        run: python -m tracker.report ${{ github.event.inputs.email == 'false' && '--no-email' || '' }} ${{ github.event.inputs.test_email == 'true' && '--test-email' || '' }}
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}

@@ -50,8 +50,12 @@ def summarize(run_day: date) -> list[dict]:
     return rows
 
 
-def send_email(rows: list[dict], run_day: date) -> None:
+def send_email(rows: list[dict], run_day: date, test: bool = False) -> None:
     drops = [r for r in rows if r["dropped"]]
+    if test:
+        # 測試信：假裝最便宜的 5 個目的地降價
+        drops = sorted((r for r in rows if r["min"]), key=lambda r: r["min"])[:5]
+        drops = [{**r, "low30": r["low30"] or r["min"]} for r in drops]
     if not drops:
         print("沒有降價，不寄信")
         return
@@ -71,7 +75,9 @@ def send_email(rows: list[dict], run_day: date) -> None:
     if site:
         lines.append(f"完整走勢：{site}")
     msg = MIMEText("\n".join(lines), "plain", "utf-8")
-    msg["Subject"] = f"✈️ 機票降價 {len(drops)} 個目的地：" + "、".join(r["name"] for r in drops[:5])
+    if test:
+        lines.insert(0, "【測試信】這只是確認 Email 設定成功，下面是今天最便宜的 5 個目的地。\n")
+    msg["Subject"] = ("【測試】" if test else "") + f"✈️ 機票降價 {len(drops)} 個目的地：" + "、".join(r["name"] for r in drops[:5])
     msg["From"], msg["To"] = user, to
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
         s.login(user, pw)
@@ -87,7 +93,7 @@ def main() -> None:
            "stay_days": C.STAY_DAYS, "destinations": rows}
     (ROOT / "data" / "latest.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     if "--no-email" not in sys.argv:
-        send_email(rows, run_day)
+        send_email(rows, run_day, test="--test-email" in sys.argv)
 
 
 if __name__ == "__main__":
