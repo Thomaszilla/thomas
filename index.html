@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>桃園出發 直飛便宜機票</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<style>
+  body { font-family: -apple-system, "PingFang TC", "Noto Sans TC", sans-serif; margin: 0; padding: 16px; background: #f6f7f9; color: #222; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .meta { color: #666; font-size: 13px; margin-bottom: 12px; }
+  .filters button { border: 1px solid #ccc; background: #fff; padding: 4px 10px; border-radius: 14px; margin: 0 4px 8px 0; cursor: pointer; }
+  .filters button.on { background: #1a73e8; color: #fff; border-color: #1a73e8; }
+  table { width: 100%; border-collapse: collapse; background: #fff; font-size: 14px; }
+  th, td { padding: 8px; border-bottom: 1px solid #eee; text-align: left; white-space: nowrap; }
+  th { background: #fafafa; cursor: pointer; position: sticky; top: 0; }
+  tr.row { cursor: pointer; }
+  tr.row:hover { background: #f0f6ff; }
+  .price { font-weight: 600; }
+  .down { color: #0a8a3a; } .up { color: #c62828; }
+  .badge { font-size: 12px; padding: 2px 6px; border-radius: 8px; }
+  .b-drop { background: #e3f6e8; color: #0a8a3a; } .b-none { background: #eee; color: #777; }
+  .b-err { background: #fdecea; color: #c62828; }
+  .detail td { background: #fbfcfe; white-space: normal; }
+  .charts { display: flex; flex-wrap: wrap; gap: 16px; }
+  .charts > div { flex: 1 1 420px; min-width: 300px; height: 260px; }
+  .wrap { overflow-x: auto; }
+  a { color: #1a73e8; }
+</style>
+</head>
+<body>
+<h1>✈️ 桃園出發・直飛來回最低價</h1>
+<div class="meta" id="meta">載入中…</div>
+<div class="filters" id="filters"></div>
+<div class="wrap"><table>
+  <thead><tr>
+    <th data-k="name">目的地</th><th data-k="min">今日最低</th><th>日期</th><th>航空</th>
+    <th data-k="chg">比上次</th><th data-k="low30">30 天低點</th><th data-k="atl">歷史最低</th><th>狀態</th>
+  </tr></thead>
+  <tbody id="tb"></tbody>
+</table></div>
+<script>
+const fmt = n => n == null ? "—" : "NT$" + n.toLocaleString();
+let DATA, region = "ALL", sortK = "min", open = null, charts = [];
+
+fetch("data/latest.json?" + Date.now()).then(r => r.json()).then(d => {
+  DATA = d;
+  const s = d.stay_days;
+  document.getElementById("meta").textContent =
+    `更新：${d.updated_at.replace("T", " ")}｜未來 6 個月來回直飛｜停留：日韓中 ${s.JP} 天、歐美澳 ${s.US} 天｜` +
+    `降價定義：低於過去 ${d.lookback} 天最低 ${Math.round(d.drop_pct * 100)}%`;
+  const regions = [["ALL", "全部"], ...[...new Map(d.destinations.map(x => [x.region, x.region_name]))]];
+  const f = document.getElementById("filters");
+  regions.forEach(([k, v]) => {
+    const b = document.createElement("button");
+    b.textContent = v; b.onclick = () => { region = k; render(); };
+    b.dataset.k = k; f.appendChild(b);
+  });
+  document.querySelectorAll("th[data-k]").forEach(th => th.onclick = () => { sortK = th.dataset.k; render(); });
+  render();
+}).catch(e => document.getElementById("meta").textContent = "還沒有資料（等第一次每日更新跑完）");
+
+function status(x) {
+  if (x.dropped) return '<span class="badge b-drop">降價！</span>';
+  if (x.status === "no_direct" && !x.ever_direct) return '<span class="badge b-none">無直飛</span>';
+  if (x.status === "error" || x.status === "partial_error") return '<span class="badge b-err">抓取失敗</span>';
+  if (x.status === "pending") return '<span class="badge b-none">尚未抓取</span>';
+  return x.source === "travelpayouts" ? '<span class="badge b-none">備援資料</span>' : "";
+}
+
+function render() {
+  document.querySelectorAll("#filters button").forEach(b => b.classList.toggle("on", b.dataset.k === region));
+  let rows = DATA.destinations.filter(x => region === "ALL" || x.region === region);
+  const val = x => ({ name: x.name, min: x.min ?? 1e12, chg: x.min && x.prev ? x.min - x.prev : 1e12,
+                      low30: x.low30 ?? 1e12, atl: x.all_time_low ?? 1e12 })[sortK];
+  rows.sort((a, b) => sortK === "name" ? a.name.localeCompare(b.name, "zh-Hant") : val(a) - val(b));
+  const tb = document.getElementById("tb");
+  tb.innerHTML = "";
+  charts.forEach(c => c.destroy()); charts = [];
+  rows.forEach(x => {
+    const chg = x.min && x.prev ? x.min - x.prev : null;
+    const tr = document.createElement("tr"); tr.className = "row";
+    tr.innerHTML = `<td>${x.name} <small style="color:#999">${x.region_name}</small></td>
+      <td class="price">${x.best ? `<a href="${x.best.link}" target="_blank" onclick="event.stopPropagation()">${fmt(x.min)}</a>` : "—"}</td>
+      <td>${x.best ? x.best.depart.slice(5) + " → " + x.best.return.slice(5) : ""}</td>
+      <td>${x.best ? x.best.airlines : ""}</td>
+      <td class="${chg < 0 ? "down" : chg > 0 ? "up" : ""}">${chg == null ? "—" : (chg > 0 ? "+" : "") + chg.toLocaleString()}</td>
+      <td>${fmt(x.low30)}</td><td>${fmt(x.all_time_low)}</td><td>${status(x)}</td>`;
+    tr.onclick = () => { open = open === x.id ? null : x.id; render(); };
+    tb.appendChild(tr);
+    if (open === x.id) {
+      const d = document.createElement("tr"); d.className = "detail";
+      d.innerHTML = `<td colspan="8"><div class="charts">
+        <div><canvas id="h-${x.id}"></canvas></div><div><canvas id="s-${x.id}"></canvas></div></div>
+        <div style="font-size:12px;color:#666">右圖：今天抓到各出發日的價格（點長條開 Google Flights）。機場：${x.airports.join("、")}</div></td>`;
+      tb.appendChild(d);
+      charts.push(new Chart(document.getElementById("h-" + x.id), {
+        type: "line",
+        data: { labels: x.history.map(p => p.date.slice(5)), datasets: [{ label: "每日最低價走勢", data: x.history.map(p => p.min), tension: .2, borderColor: "#1a73e8" }] },
+        options: { maintainAspectRatio: false }
+      }));
+      charts.push(new Chart(document.getElementById("s-" + x.id), {
+        type: "bar",
+        data: { labels: x.samples.map(s => s.depart.slice(5)), datasets: [{ label: "依出發日價格（今天）", data: x.samples.map(s => s.price), backgroundColor: "#8ab4f8" }] },
+        options: { maintainAspectRatio: false, onClick: (e, els) => els.length && window.open(x.samples[els[0].index].link, "_blank"),
+          plugins: { tooltip: { callbacks: { afterLabel: c => x.samples[c.dataIndex].airlines + " " + x.samples[c.dataIndex].flight } } } }
+      }));
+    }
+  });
+}
+</script>
+</body>
+</html>

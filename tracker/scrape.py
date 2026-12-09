@@ -1,0 +1,170 @@
+"""每日抓價：Google Flights（主）→ Travelpayouts（備援，需設定 TRAVELPAYOUTS_TOKEN）。"""
+from __future__ import annotations
+
+import json
+import os
+import random
+import sys
+import time
+import traceback
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+
+from . import config as C
+
+ROOT = Path(__file__).resolve().parent.parent
+HIST = ROOT / "data" / "history"
+TZ = timezone(timedelta(hours=8))
+KEEP_SAMPLE_RUNS = 14
+
+
+def today_tw() -> date:
+    return datetime.now(TZ).date()
+
+
+def departure_dates(run_day: date) -> list[date]:
+    """每週一個出發日，星期幾每天輪替。"""
+    start = run_day + timedelta(days=C.START_OFFSET_DAYS + run_day.toordinal() % 7)
+    return [start + timedelta(weeks=w) for w in range(C.WEEKS_AHEAD)]
+
+
+# ---------- Google Flights ----------
+def google_round_trip(dest: str, dep: date, ret: date) -> list[dict]:
+    from fast_flights import FlightQuery, create_query, get_flights
+
+    q = create_query(
+        flights=[
+            FlightQuery(date=dep.isoformat(), from_airport=C.ORIGIN, to_airport=dest),
+            FlightQuery(date=ret.isoformat(), from_airport=dest, to_airport=C.ORIGIN),
+        ],
+        trip="round-trip",
+        currency=C.CURRENCY,
+        language="zh-TW",
+        max_stops=0,
+    )
+    out = []
+    for f in get_flights(q):
+        # 只留真正直飛（單一航段）
+        if len(f.flights) != 1 or not f.price:
+            continue
+        seg = f.flights[0]
+        out.append({
+            "depart": dep.isoformat(),
+            "return": ret.isoformat(),
+            "price": int(f.price),
+            "airport": dest,
+            "airlines": ", ".join(f.airlines),
+            "flight": f"{seg.airline_code}{seg.flight_number}".strip(),
+            "source": "google",
+        })
+    return out
+
+
+# ---------- Travelpayouts (備援) ----------
+def travelpayouts(dest: str, months: list[str]) -> list[dict]:
+    token = os.environ.get("TRAVELPAYOUTS_TOKEN")
+    if not token:
+        return []
+    out = []
+    for m in months:
+        r = requests.get(
+            "https://api.travelpayouts.com/aviasales/v3/prices_for_dates",
+            params={"origin": C.ORIGIN, "destination": dest, "departure_at": m,
+                    "one_way": "false", "direct": "true", "currency": C.CURRENCY.lower(),
+                    "sorting": "price", "limit": 30, "token": token},
+            timeout=30,
+        )
+        r.raise_for_status()
+        for t in r.json().get("data", []):
+            if t.get("transfers", 0) or t.get("return_transfers", 0):
+                continue
+            out.append({
+                "depart": t["departure_at"][:10],
+                "return": (t.get("return_at") or "")[:10],
+                "price": int(t["price"]),
+                "airport": t.get("destination_airport", dest),
+                "airlines": t.get("airline", ""),
+                "flight": f"{t.get('airline', '')}{t.get('flight_number', '')}",
+                "source": "travelpayouts",
+            })
+    return out
+
+
+def load_hist(dest_id: str) -> dict:
+    p = HIST / f"{dest_id}.json"
+    return json.loads(p.read_text()) if p.exists() else {"runs": {}}
+
+
+def save_hist(dest_id: str, h: dict) -> None:
+    keys = sorted(h["runs"])
+    for k in keys[:-KEEP_SAMPLE_RUNS]:
+        h["runs"][k].pop("samples", None)
+    (HIST / f"{dest_id}.json").write_text(json.dumps(h, ensure_ascii=False, indent=1))
+
+
+def scrape_destination(dest_id, name, region, airports, run_day) -> dict:
+    stay = C.STAY_DAYS[region]
+    samples, ok, err = [], 0, 0
+    for dep in departure_dates(run_day):
+        ret = dep + timedelta(days=stay)
+        for ap in airports:
+            try:
+                res = google_round_trip(ap, dep, ret)
+                ok += 1
+                if res:
+                    samples.append(min(res, key=lambda x: x["price"]))
+            except Exception as e:  # noqa: BLE001
+                err += 1
+                print(f"  ! {ap} {dep}: {type(e).__name__}: {e}"[:300], file=sys.stderr)
+            time.sleep(random.uniform(*C.REQUEST_DELAY))
+    source = "google"
+    if not samples and os.environ.get("TRAVELPAYOUTS_TOKEN"):
+        months = sorted({d.strftime("%Y-%m") for d in departure_dates(run_day)})
+        for ap in airports:
+            try:
+                samples += travelpayouts(ap, months)
+                ok += 1
+            except Exception as e:  # noqa: BLE001
+                err += 1
+                print(f"  ! travelpayouts {ap}: {e}"[:300], file=sys.stderr)
+        source = "travelpayouts"
+
+    # 同一出發日多機場時只留最便宜
+    by_day: dict[str, dict] = {}
+    for s in samples:
+        if s["depart"] not in by_day or s["price"] < by_day[s["depart"]]["price"]:
+            by_day[s["depart"]] = s
+    samples = sorted(by_day.values(), key=lambda x: x["depart"])
+
+    if samples:
+        best = min(samples, key=lambda x: x["price"])
+        return {"status": "ok", "source": source, "min": best["price"], "best": best,
+                "samples": samples, "queries_ok": ok, "queries_err": err}
+    status = "no_direct" if ok and not err else ("error" if not ok else "partial_error")
+    return {"status": status, "source": source, "min": None, "best": None,
+            "samples": [], "queries_ok": ok, "queries_err": err}
+
+
+def main(only: list[str] | None = None) -> None:
+    HIST.mkdir(parents=True, exist_ok=True)
+    run_day = today_tw()
+    for dest_id, name, region, airports in C.DESTINATIONS:
+        if only and dest_id not in only:
+            continue
+        print(f"[{datetime.now(TZ):%H:%M:%S}] {name} {airports}", flush=True)
+        try:
+            run = scrape_destination(dest_id, name, region, airports, run_day)
+        except Exception:  # noqa: BLE001
+            traceback.print_exc()
+            run = {"status": "error", "min": None, "best": None, "samples": []}
+        print(f"   -> {run['status']} min={run['min']}", flush=True)
+        h = load_hist(dest_id)
+        h.update({"id": dest_id, "name": name, "region": region, "airports": airports})
+        h["runs"][run_day.isoformat()] = run
+        save_hist(dest_id, h)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:] or None)
