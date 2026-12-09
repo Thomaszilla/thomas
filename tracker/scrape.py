@@ -168,7 +168,8 @@ def scrape_destination(dest_id, name, region, airports, run_day) -> dict:
         best = min(samples, key=lambda x: x["price"])
         return {"status": "ok", "source": source, "min": best["price"], "best": best,
                 "samples": samples, "queries_ok": ok, "queries_err": err, "queries_empty": empty}
-    status = "no_direct" if ok and not err else ("error" if not ok else "partial_error")
+    # 大部分查詢都成功、只是都沒有直飛 → 視為無直飛；失敗太多才算抓取失敗
+    status = "no_direct" if ok and ok >= 0.8 * (ok + err) else ("error" if not ok else "partial_error")
     return {"status": status, "source": source, "min": None, "best": None,
             "samples": [], "queries_ok": ok, "queries_err": err, "queries_empty": empty}
 
