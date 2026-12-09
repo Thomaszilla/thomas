@@ -115,11 +115,17 @@ def load_hist(dest_id: str) -> dict:
     return json.loads(p.read_text()) if p.exists() else {"runs": {}}
 
 
+OUT = ROOT / "data" / "out"  # 這次有跑到的目的地另存一份，給 GitHub Actions 合併用
+
+
 def save_hist(dest_id: str, h: dict) -> None:
     keys = sorted(h["runs"])
     for k in keys[:-KEEP_SAMPLE_RUNS]:
         h["runs"][k].pop("samples", None)
-    (HIST / f"{dest_id}.json").write_text(json.dumps(h, ensure_ascii=False, indent=1))
+    text = json.dumps(h, ensure_ascii=False, indent=1)
+    (HIST / f"{dest_id}.json").write_text(text)
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / f"{dest_id}.json").write_text(text)
 
 
 def scrape_destination(dest_id, name, region, airports, run_day) -> dict:
