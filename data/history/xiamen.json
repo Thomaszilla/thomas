@@ -1,0 +1,20 @@
+{
+ "runs": {
+  "2026-12-09": {
+   "status": "no_direct",
+   "source": "google",
+   "min": null,
+   "best": null,
+   "samples": [],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 26
+  }
+ },
+ "id": "xiamen",
+ "name": "廈門",
+ "region": "CN",
+ "airports": [
+  "XMN"
+ ]
+}

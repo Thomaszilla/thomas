@@ -1,0 +1,20 @@
+{
+ "runs": {
+  "2026-12-09": {
+   "status": "partial_error",
+   "source": "google",
+   "min": null,
+   "best": null,
+   "samples": [],
+   "queries_ok": 22,
+   "queries_err": 4,
+   "queries_empty": 22
+  }
+ },
+ "id": "munich",
+ "name": "慕尼黑",
+ "region": "EU",
+ "airports": [
+  "MUC"
+ ]
+}

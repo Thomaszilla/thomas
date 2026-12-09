@@ -1,0 +1,164 @@
+{
+ "runs": {
+  "2026-12-09": {
+   "status": "ok",
+   "source": "google",
+   "min": 33663,
+   "best": {
+    "depart": "2026-12-26",
+    "return": "2027-01-05",
+    "price": 33663,
+    "airport": "AMS",
+    "airlines": "荷蘭航空",
+    "flight": "KL808",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-19",
+     "return": "2026-12-29",
+     "price": 45455,
+     "airport": "AMS",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-26",
+     "return": "2027-01-05",
+     "price": 33663,
+     "airport": "AMS",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-12",
+     "price": 33781,
+     "airport": "AMS",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-09",
+     "return": "2027-01-19",
+     "price": 55032,
+     "airport": "AMS",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-16",
+     "return": "2027-01-26",
+     "price": 45143,
+     "airport": "AMS",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-23",
+     "return": "2027-02-02",
+     "price": 45987,
+     "airport": "AMS",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-30",
+     "return": "2027-02-09",
+     "price": 59830,
+     "airport": "AMS",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-06",
+     "return": "2027-02-16",
+     "price": 39657,
+     "airport": "AMS",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-13",
+     "return": "2027-02-23",
+     "price": 41577,
+     "airport": "AMS",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-20",
+     "return": "2027-03-02",
+     "price": 34973,
+     "airport": "AMS",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-27",
+     "return": "2027-03-09",
+     "price": 38124,
+     "airport": "AMS",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-06",
+     "return": "2027-03-16",
+     "price": 46785,
+     "airport": "AMS",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-13",
+     "return": "2027-03-23",
+     "price": 39766,
+     "airport": "AMS",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-20",
+     "return": "2027-03-30",
+     "price": 39643,
+     "airport": "AMS",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-27",
+     "return": "2027-04-06",
+     "price": 43660,
+     "airport": "AMS",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 11
+  }
+ },
+ "id": "amsterdam",
+ "name": "阿姆斯特丹",
+ "region": "EU",
+ "airports": [
+  "AMS"
+ ]
+}

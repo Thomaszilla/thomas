@@ -1,0 +1,263 @@
+{
+ "runs": {
+  "2026-12-09": {
+   "status": "ok",
+   "source": "google",
+   "min": 8080,
+   "best": {
+    "depart": "2027-01-02",
+    "return": "2027-01-07",
+    "price": 8080,
+    "airport": "FUK",
+    "airlines": "台灣虎航",
+    "flight": "IT240",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-19",
+     "return": "2026-12-24",
+     "price": 11880,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-26",
+     "return": "2026-12-31",
+     "price": 8180,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-07",
+     "price": 8080,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-09",
+     "return": "2027-01-14",
+     "price": 8653,
+     "airport": "FUK",
+     "airlines": "亞洲航空",
+     "flight": "AK1510",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-16",
+     "return": "2027-01-21",
+     "price": 10341,
+     "airport": "FUK",
+     "airlines": "亞洲航空",
+     "flight": "AK1510",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-23",
+     "return": "2027-01-28",
+     "price": 17880,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-30",
+     "return": "2027-02-04",
+     "price": 18080,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-06",
+     "return": "2027-02-11",
+     "price": 20780,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-13",
+     "return": "2027-02-18",
+     "price": 9380,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-20",
+     "return": "2027-02-25",
+     "price": 10780,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-27",
+     "return": "2027-03-04",
+     "price": 14280,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-06",
+     "return": "2027-03-11",
+     "price": 12680,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-13",
+     "return": "2027-03-18",
+     "price": 12780,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-20",
+     "return": "2027-03-25",
+     "price": 12880,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-27",
+     "return": "2027-04-01",
+     "price": 14417,
+     "airport": "FUK",
+     "airlines": "亞洲航空",
+     "flight": "AK1510",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-03",
+     "return": "2027-04-08",
+     "price": 21761,
+     "airport": "FUK",
+     "airlines": "中華航空",
+     "flight": "CI128",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-10",
+     "return": "2027-04-15",
+     "price": 11477,
+     "airport": "FUK",
+     "airlines": "亞洲航空",
+     "flight": "AK1510",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-17",
+     "return": "2027-04-22",
+     "price": 11977,
+     "airport": "FUK",
+     "airlines": "亞洲航空",
+     "flight": "AK1510",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-24",
+     "return": "2027-04-29",
+     "price": 12527,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-01",
+     "return": "2027-05-06",
+     "price": 10980,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-08",
+     "return": "2027-05-13",
+     "price": 10880,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-15",
+     "return": "2027-05-20",
+     "price": 10780,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-22",
+     "return": "2027-05-27",
+     "price": 10780,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-29",
+     "return": "2027-06-03",
+     "price": 11280,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-05",
+     "return": "2027-06-10",
+     "price": 12577,
+     "airport": "FUK",
+     "airlines": "亞洲航空",
+     "flight": "AK1510",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-12",
+     "return": "2027-06-17",
+     "price": 10880,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 0
+  }
+ },
+ "id": "fukuoka",
+ "name": "福岡",
+ "region": "JP",
+ "airports": [
+  "FUK"
+ ]
+}

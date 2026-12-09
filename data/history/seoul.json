@@ -1,0 +1,264 @@
+{
+ "runs": {
+  "2026-12-09": {
+   "status": "ok",
+   "source": "google",
+   "min": 5134,
+   "best": {
+    "depart": "2027-06-12",
+    "return": "2027-06-17",
+    "price": 5134,
+    "airport": "ICN",
+    "airlines": "台灣虎航",
+    "flight": "IT602",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-19",
+     "return": "2026-12-24",
+     "price": 10853,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-26",
+     "return": "2026-12-31",
+     "price": 10070,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-07",
+     "price": 10070,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-09",
+     "return": "2027-01-14",
+     "price": 10070,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-16",
+     "return": "2027-01-21",
+     "price": 10480,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-23",
+     "return": "2027-01-28",
+     "price": 14334,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-30",
+     "return": "2027-02-04",
+     "price": 12189,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-06",
+     "return": "2027-02-11",
+     "price": 11039,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-13",
+     "return": "2027-02-18",
+     "price": 7466,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-20",
+     "return": "2027-02-25",
+     "price": 7534,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-27",
+     "return": "2027-03-04",
+     "price": 6534,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-06",
+     "return": "2027-03-11",
+     "price": 6491,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-13",
+     "return": "2027-03-18",
+     "price": 7055,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-20",
+     "return": "2027-03-25",
+     "price": 7055,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-27",
+     "return": "2027-04-01",
+     "price": 6464,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-03",
+     "return": "2027-04-08",
+     "price": 10834,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-10",
+     "return": "2027-04-15",
+     "price": 6134,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-17",
+     "return": "2027-04-22",
+     "price": 6014,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-24",
+     "return": "2027-04-29",
+     "price": 7234,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-01",
+     "return": "2027-05-06",
+     "price": 5735,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-08",
+     "return": "2027-05-13",
+     "price": 6834,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-15",
+     "return": "2027-05-20",
+     "price": 5634,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-22",
+     "return": "2027-05-27",
+     "price": 5534,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-29",
+     "return": "2027-06-03",
+     "price": 5234,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-05",
+     "return": "2027-06-10",
+     "price": 7234,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-12",
+     "return": "2027-06-17",
+     "price": 5134,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 52,
+   "queries_err": 0,
+   "queries_empty": 26
+  }
+ },
+ "id": "seoul",
+ "name": "首爾",
+ "region": "KR",
+ "airports": [
+  "ICN",
+  "GMP"
+ ]
+}

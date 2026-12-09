@@ -1,0 +1,263 @@
+{
+ "runs": {
+  "2026-12-09": {
+   "status": "ok",
+   "source": "google",
+   "min": 8940,
+   "best": {
+    "depart": "2026-12-26",
+    "return": "2026-12-31",
+    "price": 8940,
+    "airport": "NGO",
+    "airlines": "樂桃航空",
+    "flight": "MM724",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-19",
+     "return": "2026-12-24",
+     "price": 15432,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-26",
+     "return": "2026-12-31",
+     "price": 8940,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-07",
+     "price": 12720,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-09",
+     "return": "2027-01-14",
+     "price": 11776,
+     "airport": "NGO",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-16",
+     "return": "2027-01-21",
+     "price": 14920,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-23",
+     "return": "2027-01-28",
+     "price": 18990,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-30",
+     "return": "2027-02-04",
+     "price": 19000,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-06",
+     "return": "2027-02-11",
+     "price": 27544,
+     "airport": "NGO",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-13",
+     "return": "2027-02-18",
+     "price": 10991,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-20",
+     "return": "2027-02-25",
+     "price": 12047,
+     "airport": "NGO",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-27",
+     "return": "2027-03-04",
+     "price": 14709,
+     "airport": "NGO",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-06",
+     "return": "2027-03-11",
+     "price": 11609,
+     "airport": "NGO",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-13",
+     "return": "2027-03-18",
+     "price": 11709,
+     "airport": "NGO",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-20",
+     "return": "2027-03-25",
+     "price": 10301,
+     "airport": "NGO",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-27",
+     "return": "2027-04-01",
+     "price": 13076,
+     "airport": "NGO",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-03",
+     "return": "2027-04-08",
+     "price": 19060,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-10",
+     "return": "2027-04-15",
+     "price": 9640,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-17",
+     "return": "2027-04-22",
+     "price": 10060,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-24",
+     "return": "2027-04-29",
+     "price": 10240,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-01",
+     "return": "2027-05-06",
+     "price": 8940,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-08",
+     "return": "2027-05-13",
+     "price": 11510,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-15",
+     "return": "2027-05-20",
+     "price": 11010,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-22",
+     "return": "2027-05-27",
+     "price": 10909,
+     "airport": "NGO",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-29",
+     "return": "2027-06-03",
+     "price": 10809,
+     "airport": "NGO",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-05",
+     "return": "2027-06-10",
+     "price": 10060,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-12",
+     "return": "2027-06-17",
+     "price": 9716,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 0
+  }
+ },
+ "id": "nagoya",
+ "name": "名古屋",
+ "region": "JP",
+ "airports": [
+  "NGO"
+ ]
+}

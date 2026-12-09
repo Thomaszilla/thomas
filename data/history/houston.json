@@ -1,0 +1,263 @@
+{
+ "runs": {
+  "2026-12-09": {
+   "status": "ok",
+   "source": "google",
+   "min": 47910,
+   "best": {
+    "depart": "2027-04-03",
+    "return": "2027-04-13",
+    "price": 47910,
+    "airport": "IAH",
+    "airlines": "長榮航空",
+    "flight": "BR52",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-19",
+     "return": "2026-12-29",
+     "price": 52845,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-26",
+     "return": "2027-01-05",
+     "price": 50118,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-12",
+     "price": 82758,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-09",
+     "return": "2027-01-19",
+     "price": 57168,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-16",
+     "return": "2027-01-26",
+     "price": 52331,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-23",
+     "return": "2027-02-02",
+     "price": 47918,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-30",
+     "return": "2027-02-09",
+     "price": 50345,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-06",
+     "return": "2027-02-16",
+     "price": 47918,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-13",
+     "return": "2027-02-23",
+     "price": 47918,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-20",
+     "return": "2027-03-02",
+     "price": 47931,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-27",
+     "return": "2027-03-09",
+     "price": 49573,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-06",
+     "return": "2027-03-16",
+     "price": 47918,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-13",
+     "return": "2027-03-23",
+     "price": 49918,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-20",
+     "return": "2027-03-30",
+     "price": 49918,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-27",
+     "return": "2027-04-06",
+     "price": 47918,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-03",
+     "return": "2027-04-13",
+     "price": 47910,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-10",
+     "return": "2027-04-20",
+     "price": 47910,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-17",
+     "return": "2027-04-27",
+     "price": 49889,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-24",
+     "return": "2027-05-04",
+     "price": 50332,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-01",
+     "return": "2027-05-11",
+     "price": 53174,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-08",
+     "return": "2027-05-18",
+     "price": 53617,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-15",
+     "return": "2027-05-25",
+     "price": 55745,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-22",
+     "return": "2027-06-01",
+     "price": 53174,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-29",
+     "return": "2027-06-08",
+     "price": 53617,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-05",
+     "return": "2027-06-15",
+     "price": 53174,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-12",
+     "return": "2027-06-22",
+     "price": 52786,
+     "airport": "IAH",
+     "airlines": "長榮航空",
+     "flight": "BR52",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 0
+  }
+ },
+ "id": "houston",
+ "name": "休士頓",
+ "region": "US",
+ "airports": [
+  "IAH"
+ ]
+}

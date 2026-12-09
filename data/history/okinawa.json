@@ -1,0 +1,254 @@
+{
+ "runs": {
+  "2026-12-09": {
+   "status": "ok",
+   "source": "google",
+   "min": 4714,
+   "best": {
+    "depart": "2027-01-09",
+    "return": "2027-01-14",
+    "price": 4714,
+    "airport": "OKA",
+    "airlines": "台灣虎航",
+    "flight": "IT232",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-19",
+     "return": "2026-12-24",
+     "price": 6290,
+     "airport": "OKA",
+     "airlines": "樂桃航空",
+     "flight": "MM926",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-26",
+     "return": "2026-12-31",
+     "price": 5590,
+     "airport": "OKA",
+     "airlines": "樂桃航空",
+     "flight": "MM926",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-07",
+     "price": 5214,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-09",
+     "return": "2027-01-14",
+     "price": 4714,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-16",
+     "return": "2027-01-21",
+     "price": 5514,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-23",
+     "return": "2027-01-28",
+     "price": 9414,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-06",
+     "return": "2027-02-11",
+     "price": 12370,
+     "airport": "OKA",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-13",
+     "return": "2027-02-18",
+     "price": 5590,
+     "airport": "OKA",
+     "airlines": "樂桃航空",
+     "flight": "MM926",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-20",
+     "return": "2027-02-25",
+     "price": 5214,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-27",
+     "return": "2027-03-04",
+     "price": 6290,
+     "airport": "OKA",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-06",
+     "return": "2027-03-11",
+     "price": 5590,
+     "airport": "OKA",
+     "airlines": "樂桃航空",
+     "flight": "MM926",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-13",
+     "return": "2027-03-18",
+     "price": 5590,
+     "airport": "OKA",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-20",
+     "return": "2027-03-25",
+     "price": 5590,
+     "airport": "OKA",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-27",
+     "return": "2027-04-01",
+     "price": 5590,
+     "airport": "OKA",
+     "airlines": "樂桃航空",
+     "flight": "MM926",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-03",
+     "return": "2027-04-08",
+     "price": 11886,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-10",
+     "return": "2027-04-15",
+     "price": 6205,
+     "airport": "OKA",
+     "airlines": "泰國獅航",
+     "flight": "SL382",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-17",
+     "return": "2027-04-22",
+     "price": 6705,
+     "airport": "OKA",
+     "airlines": "泰國獅航",
+     "flight": "SL382",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-24",
+     "return": "2027-04-29",
+     "price": 6814,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-01",
+     "return": "2027-05-06",
+     "price": 7105,
+     "airport": "OKA",
+     "airlines": "泰國獅航",
+     "flight": "SL382",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-08",
+     "return": "2027-05-13",
+     "price": 6814,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-15",
+     "return": "2027-05-20",
+     "price": 7214,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-22",
+     "return": "2027-05-27",
+     "price": 7214,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-29",
+     "return": "2027-06-03",
+     "price": 7214,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-05",
+     "return": "2027-06-10",
+     "price": 7105,
+     "airport": "OKA",
+     "airlines": "泰國獅航",
+     "flight": "SL382",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-12",
+     "return": "2027-06-17",
+     "price": 6414,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 1
+  }
+ },
+ "id": "okinawa",
+ "name": "沖繩",
+ "region": "JP",
+ "airports": [
+  "OKA"
+ ]
+}

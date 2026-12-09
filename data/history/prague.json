@@ -1,0 +1,47 @@
+{
+ "runs": {
+  "2026-12-09": {
+   "status": "ok",
+   "source": "google",
+   "min": 41629,
+   "best": {
+    "depart": "2027-01-09",
+    "return": "2027-01-19",
+    "price": 41629,
+    "airport": "PRG",
+    "airlines": "中華航空",
+    "flight": "CI67",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-19",
+     "return": "2026-12-29",
+     "price": 157739,
+     "airport": "PRG",
+     "airlines": "中華航空",
+     "flight": "CI67",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-09",
+     "return": "2027-01-19",
+     "price": 41629,
+     "airport": "PRG",
+     "airlines": "中華航空",
+     "flight": "CI67",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 19,
+   "queries_err": 7,
+   "queries_empty": 17
+  }
+ },
+ "id": "prague",
+ "name": "布拉格",
+ "region": "EU",
+ "airports": [
+  "PRG"
+ ]
+}
