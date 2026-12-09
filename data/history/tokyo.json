@@ -1,0 +1,101 @@
+{
+ "runs": {
+  "2026-12-09": {
+   "status": "ok",
+   "source": "google",
+   "min": 9140,
+   "best": {
+    "depart": "2027-03-20",
+    "return": "2027-03-25",
+    "price": 9140,
+    "airport": "NRT",
+    "airlines": "酷航",
+    "flight": "TR874",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-30",
+     "return": "2027-02-04",
+     "price": 13974,
+     "airport": "NRT",
+     "airlines": "樂桃航空",
+     "flight": "MM628",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-13",
+     "return": "2027-02-18",
+     "price": 11140,
+     "airport": "HND",
+     "airlines": "樂桃航空",
+     "flight": "MM860",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-06",
+     "return": "2027-03-11",
+     "price": 12653,
+     "airport": "HND",
+     "airlines": "樂桃航空",
+     "flight": "MM860",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-20",
+     "return": "2027-03-25",
+     "price": 9140,
+     "airport": "NRT",
+     "airlines": "酷航",
+     "flight": "TR874",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-10",
+     "return": "2027-04-15",
+     "price": 10613,
+     "airport": "HND",
+     "airlines": "台灣虎航",
+     "flight": "IT216",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-24",
+     "return": "2027-04-29",
+     "price": 10396,
+     "airport": "NRT",
+     "airlines": "台灣虎航",
+     "flight": "IT200",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-08",
+     "return": "2027-05-13",
+     "price": 9281,
+     "airport": "NRT",
+     "airlines": "台灣虎航",
+     "flight": "IT202",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-29",
+     "return": "2027-06-03",
+     "price": 9913,
+     "airport": "HND",
+     "airlines": "台灣虎航",
+     "flight": "IT216",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 9,
+   "queries_err": 43
+  }
+ },
+ "id": "tokyo",
+ "name": "東京",
+ "region": "JP",
+ "airports": [
+  "NRT",
+  "HND"
+ ]
+}

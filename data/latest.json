@@ -1,0 +1,906 @@
+{
+ "updated_at": "2026-12-09T20:53+08:00",
+ "origin": "TPE",
+ "currency": "TWD",
+ "drop_pct": 0.05,
+ "lookback": 30,
+ "stay_days": {
+  "JP": 5,
+  "KR": 5,
+  "CN": 5,
+  "US": 10,
+  "EU": 10,
+  "AU": 10
+ },
+ "destinations": [
+  {
+   "id": "tokyo",
+   "name": "東京",
+   "region": "JP",
+   "region_name": "日本",
+   "airports": [
+    "NRT",
+    "HND"
+   ],
+   "status": "ok",
+   "source": "google",
+   "min": 9140,
+   "best": {
+    "depart": "2027-03-20",
+    "return": "2027-03-25",
+    "price": 9140,
+    "airport": "NRT",
+    "airlines": "酷航",
+    "flight": "TR874",
+    "source": "google",
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-03-20%20through%202027-03-25%20nonstop"
+   },
+   "prev": null,
+   "low30": null,
+   "all_time_low": 9140,
+   "ever_direct": true,
+   "dropped": false,
+   "history": [
+    {
+     "date": "2026-12-09",
+     "min": 9140
+    }
+   ],
+   "samples": [
+    {
+     "depart": "2027-01-30",
+     "return": "2027-02-04",
+     "price": 13974,
+     "airport": "NRT",
+     "airlines": "樂桃航空",
+     "flight": "MM628",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-01-30%20through%202027-02-04%20nonstop"
+    },
+    {
+     "depart": "2027-02-13",
+     "return": "2027-02-18",
+     "price": 11140,
+     "airport": "HND",
+     "airlines": "樂桃航空",
+     "flight": "MM860",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20HND%20on%202027-02-13%20through%202027-02-18%20nonstop"
+    },
+    {
+     "depart": "2027-03-06",
+     "return": "2027-03-11",
+     "price": 12653,
+     "airport": "HND",
+     "airlines": "樂桃航空",
+     "flight": "MM860",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20HND%20on%202027-03-06%20through%202027-03-11%20nonstop"
+    },
+    {
+     "depart": "2027-03-20",
+     "return": "2027-03-25",
+     "price": 9140,
+     "airport": "NRT",
+     "airlines": "酷航",
+     "flight": "TR874",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-03-20%20through%202027-03-25%20nonstop"
+    },
+    {
+     "depart": "2027-04-10",
+     "return": "2027-04-15",
+     "price": 10613,
+     "airport": "HND",
+     "airlines": "台灣虎航",
+     "flight": "IT216",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20HND%20on%202027-04-10%20through%202027-04-15%20nonstop"
+    },
+    {
+     "depart": "2027-04-24",
+     "return": "2027-04-29",
+     "price": 10396,
+     "airport": "NRT",
+     "airlines": "台灣虎航",
+     "flight": "IT200",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-04-24%20through%202027-04-29%20nonstop"
+    },
+    {
+     "depart": "2027-05-08",
+     "return": "2027-05-13",
+     "price": 9281,
+     "airport": "NRT",
+     "airlines": "台灣虎航",
+     "flight": "IT202",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-05-08%20through%202027-05-13%20nonstop"
+    },
+    {
+     "depart": "2027-05-29",
+     "return": "2027-06-03",
+     "price": 9913,
+     "airport": "HND",
+     "airlines": "台灣虎航",
+     "flight": "IT216",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20HND%20on%202027-05-29%20through%202027-06-03%20nonstop"
+    }
+   ]
+  },
+  {
+   "id": "osaka",
+   "name": "大阪",
+   "region": "JP",
+   "region_name": "日本",
+   "airports": [
+    "KIX"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "nagoya",
+   "name": "名古屋",
+   "region": "JP",
+   "region_name": "日本",
+   "airports": [
+    "NGO"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "fukuoka",
+   "name": "福岡",
+   "region": "JP",
+   "region_name": "日本",
+   "airports": [
+    "FUK"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "sapporo",
+   "name": "札幌",
+   "region": "JP",
+   "region_name": "日本",
+   "airports": [
+    "CTS"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "okinawa",
+   "name": "沖繩",
+   "region": "JP",
+   "region_name": "日本",
+   "airports": [
+    "OKA"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "seoul",
+   "name": "首爾",
+   "region": "KR",
+   "region_name": "南韓",
+   "airports": [
+    "ICN",
+    "GMP"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "busan",
+   "name": "釜山",
+   "region": "KR",
+   "region_name": "南韓",
+   "airports": [
+    "PUS"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "daegu",
+   "name": "大邱",
+   "region": "KR",
+   "region_name": "南韓",
+   "airports": [
+    "TAE"
+   ],
+   "status": "ok",
+   "source": "google",
+   "min": 9828,
+   "best": {
+    "depart": "2027-01-16",
+    "return": "2027-01-21",
+    "price": 9828,
+    "airport": "TAE",
+    "airlines": "泰赫航空",
+    "flight": "TW664",
+    "source": "google",
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-01-16%20through%202027-01-21%20nonstop"
+   },
+   "prev": null,
+   "low30": null,
+   "all_time_low": 9828,
+   "ever_direct": true,
+   "dropped": false,
+   "history": [
+    {
+     "date": "2026-12-09",
+     "min": 9828
+    }
+   ],
+   "samples": [
+    {
+     "depart": "2027-01-16",
+     "return": "2027-01-21",
+     "price": 9828,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-01-16%20through%202027-01-21%20nonstop"
+    },
+    {
+     "depart": "2027-02-20",
+     "return": "2027-02-25",
+     "price": 11528,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-02-20%20through%202027-02-25%20nonstop"
+    }
+   ]
+  },
+  {
+   "id": "jeju",
+   "name": "濟州島",
+   "region": "KR",
+   "region_name": "南韓",
+   "airports": [
+    "CJU"
+   ],
+   "status": "ok",
+   "source": "google",
+   "min": 5478,
+   "best": {
+    "depart": "2027-01-02",
+    "return": "2027-01-07",
+    "price": 5478,
+    "airport": "CJU",
+    "airlines": "真航空",
+    "flight": "LJ942",
+    "source": "google",
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-01-02%20through%202027-01-07%20nonstop"
+   },
+   "prev": null,
+   "low30": null,
+   "all_time_low": 5478,
+   "ever_direct": true,
+   "dropped": false,
+   "history": [
+    {
+     "date": "2026-12-09",
+     "min": 5478
+    }
+   ],
+   "samples": [
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-07",
+     "price": 5478,
+     "airport": "CJU",
+     "airlines": "真航空",
+     "flight": "LJ942",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-01-02%20through%202027-01-07%20nonstop"
+    },
+    {
+     "depart": "2027-02-20",
+     "return": "2027-02-25",
+     "price": 5812,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-02-20%20through%202027-02-25%20nonstop"
+    },
+    {
+     "depart": "2027-04-03",
+     "return": "2027-04-08",
+     "price": 18112,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-04-03%20through%202027-04-08%20nonstop"
+    },
+    {
+     "depart": "2027-04-10",
+     "return": "2027-04-15",
+     "price": 8512,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-04-10%20through%202027-04-15%20nonstop"
+    },
+    {
+     "depart": "2027-05-15",
+     "return": "2027-05-20",
+     "price": 9312,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-05-15%20through%202027-05-20%20nonstop"
+    },
+    {
+     "depart": "2027-05-29",
+     "return": "2027-06-03",
+     "price": 8512,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-05-29%20through%202027-06-03%20nonstop"
+    }
+   ]
+  },
+  {
+   "id": "shanghai",
+   "name": "上海",
+   "region": "CN",
+   "region_name": "中國",
+   "airports": [
+    "PVG",
+    "SHA"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "beijing",
+   "name": "北京",
+   "region": "CN",
+   "region_name": "中國",
+   "airports": [
+    "PEK",
+    "PKX"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "guangzhou",
+   "name": "廣州",
+   "region": "CN",
+   "region_name": "中國",
+   "airports": [
+    "CAN"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "shenzhen",
+   "name": "深圳",
+   "region": "CN",
+   "region_name": "中國",
+   "airports": [
+    "SZX"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "xiamen",
+   "name": "廈門",
+   "region": "CN",
+   "region_name": "中國",
+   "airports": [
+    "XMN"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "losangeles",
+   "name": "洛杉磯",
+   "region": "US",
+   "region_name": "美國",
+   "airports": [
+    "LAX"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "sanfrancisco",
+   "name": "舊金山",
+   "region": "US",
+   "region_name": "美國",
+   "airports": [
+    "SFO"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "newyork",
+   "name": "紐約",
+   "region": "US",
+   "region_name": "美國",
+   "airports": [
+    "JFK"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "seattle",
+   "name": "西雅圖",
+   "region": "US",
+   "region_name": "美國",
+   "airports": [
+    "SEA"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "chicago",
+   "name": "芝加哥",
+   "region": "US",
+   "region_name": "美國",
+   "airports": [
+    "ORD"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "houston",
+   "name": "休士頓",
+   "region": "US",
+   "region_name": "美國",
+   "airports": [
+    "IAH"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "boston",
+   "name": "波士頓",
+   "region": "US",
+   "region_name": "美國",
+   "airports": [
+    "BOS"
+   ],
+   "status": "partial_error",
+   "source": "google",
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "london",
+   "name": "倫敦",
+   "region": "EU",
+   "region_name": "歐洲",
+   "airports": [
+    "LHR"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "paris",
+   "name": "巴黎",
+   "region": "EU",
+   "region_name": "歐洲",
+   "airports": [
+    "CDG"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "amsterdam",
+   "name": "阿姆斯特丹",
+   "region": "EU",
+   "region_name": "歐洲",
+   "airports": [
+    "AMS"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "frankfurt",
+   "name": "法蘭克福",
+   "region": "EU",
+   "region_name": "歐洲",
+   "airports": [
+    "FRA"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "munich",
+   "name": "慕尼黑",
+   "region": "EU",
+   "region_name": "歐洲",
+   "airports": [
+    "MUC"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "vienna",
+   "name": "維也納",
+   "region": "EU",
+   "region_name": "歐洲",
+   "airports": [
+    "VIE"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "prague",
+   "name": "布拉格",
+   "region": "EU",
+   "region_name": "歐洲",
+   "airports": [
+    "PRG"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "milan",
+   "name": "米蘭",
+   "region": "EU",
+   "region_name": "歐洲",
+   "airports": [
+    "MXP"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "sydney",
+   "name": "雪梨",
+   "region": "AU",
+   "region_name": "澳洲",
+   "airports": [
+    "SYD"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "melbourne",
+   "name": "墨爾本",
+   "region": "AU",
+   "region_name": "澳洲",
+   "airports": [
+    "MEL"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "brisbane",
+   "name": "布里斯本",
+   "region": "AU",
+   "region_name": "澳洲",
+   "airports": [
+    "BNE"
+   ],
+   "status": "pending",
+   "source": null,
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  },
+  {
+   "id": "perth",
+   "name": "伯斯",
+   "region": "AU",
+   "region_name": "澳洲",
+   "airports": [
+    "PER"
+   ],
+   "status": "partial_error",
+   "source": "google",
+   "min": null,
+   "best": null,
+   "prev": null,
+   "low30": null,
+   "all_time_low": null,
+   "ever_direct": false,
+   "dropped": false,
+   "history": [],
+   "samples": []
+  }
+ ]
+}

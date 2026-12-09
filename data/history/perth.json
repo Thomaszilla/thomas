@@ -1,0 +1,19 @@
+{
+ "runs": {
+  "2026-12-09": {
+   "status": "partial_error",
+   "source": "google",
+   "min": null,
+   "best": null,
+   "samples": [],
+   "queries_ok": 7,
+   "queries_err": 19
+  }
+ },
+ "id": "perth",
+ "name": "伯斯",
+ "region": "AU",
+ "airports": [
+  "PER"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "runs": {
+  "2026-12-09": {
+   "status": "ok",
+   "source": "google",
+   "min": 9828,
+   "best": {
+    "depart": "2027-01-16",
+    "return": "2027-01-21",
+    "price": 9828,
+    "airport": "TAE",
+    "airlines": "泰赫航空",
+    "flight": "TW664",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-16",
+     "return": "2027-01-21",
+     "price": 9828,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-20",
+     "return": "2027-02-25",
+     "price": 11528,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 6,
+   "queries_err": 20
+  }
+ },
+ "id": "daegu",
+ "name": "大邱",
+ "region": "KR",
+ "airports": [
+  "TAE"
+ ]
+}

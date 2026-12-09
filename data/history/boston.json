@@ -1,0 +1,19 @@
+{
+ "runs": {
+  "2026-12-09": {
+   "status": "partial_error",
+   "source": "google",
+   "min": null,
+   "best": null,
+   "samples": [],
+   "queries_ok": 3,
+   "queries_err": 23
+  }
+ },
+ "id": "boston",
+ "name": "波士頓",
+ "region": "US",
+ "airports": [
+  "BOS"
+ ]
+}

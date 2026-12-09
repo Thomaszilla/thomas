@@ -1,0 +1,82 @@
+{
+ "runs": {
+  "2026-12-09": {
+   "status": "ok",
+   "source": "google",
+   "min": 5478,
+   "best": {
+    "depart": "2027-01-02",
+    "return": "2027-01-07",
+    "price": 5478,
+    "airport": "CJU",
+    "airlines": "真航空",
+    "flight": "LJ942",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-07",
+     "price": 5478,
+     "airport": "CJU",
+     "airlines": "真航空",
+     "flight": "LJ942",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-20",
+     "return": "2027-02-25",
+     "price": 5812,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-03",
+     "return": "2027-04-08",
+     "price": 18112,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-10",
+     "return": "2027-04-15",
+     "price": 8512,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-15",
+     "return": "2027-05-20",
+     "price": 9312,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-29",
+     "return": "2027-06-03",
+     "price": 8512,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 6,
+   "queries_err": 20
+  }
+ },
+ "id": "jeju",
+ "name": "濟州島",
+ "region": "KR",
+ "airports": [
+  "CJU"
+ ]
+}
