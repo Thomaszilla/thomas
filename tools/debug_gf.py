@@ -16,7 +16,7 @@ for label, kw in [("html zh-TW TWD", dict(lang="zh-TW", cur="TWD")),
         rpc = kw.pop("rpc", False) if "rpc" in kw else False
         try:
             r = get_flights(q(dest, dep, ret, kw["lang"], kw["cur"]),
-                            shopping=ShoppingOptions(result_sort="cheapest") if rpc else None)
+                            shopping=ShoppingOptions(result_sort="price") if rpc else None)
             direct = [f for f in r if len(f.flights) == 1]
             print(f"OK   {label:16} {dest} n={len(r)} direct={len(direct)} min={min((f.price for f in direct), default=None)}", flush=True)
         except Exception as e:
