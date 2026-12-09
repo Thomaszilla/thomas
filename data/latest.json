@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T22:50+08:00",
+ "updated_at": "2026-12-09T22:58+08:00",
  "origin": "TPE",
  "currency": "TWD",
  "drop_pct": 0.05,
@@ -5295,7 +5295,7 @@
    "airports": [
     "BOS"
    ],
-   "status": "partial_error",
+   "status": "no_direct",
    "source": "google",
    "min": null,
    "best": null,

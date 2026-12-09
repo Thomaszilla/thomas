@@ -1,13 +1,14 @@
 {
  "runs": {
   "2026-12-09": {
-   "status": "partial_error",
+   "status": "no_direct",
    "source": "google",
    "min": null,
    "best": null,
    "samples": [],
-   "queries_ok": 3,
-   "queries_err": 23
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 26
   }
  },
  "id": "boston",
