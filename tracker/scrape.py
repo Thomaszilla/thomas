@@ -32,7 +32,23 @@ def departure_dates(run_day: date) -> list[date]:
 
 # ---------- Google Flights ----------
 def google_round_trip(dest: str, dep: date, ret: date) -> list[dict]:
-    from fast_flights import FlightQuery, create_query, get_flights
+    """先用 RPC 模式（在 GitHub Actions 上較不會被擋），空結果就重試，最後退回 HTML 模式。"""
+    last_exc = None
+    for attempt, mode in enumerate(["rpc", "rpc", "html"]):
+        try:
+            res = _google_once(dest, dep, ret, mode)
+            if res:
+                return res
+        except Exception as e:  # noqa: BLE001
+            last_exc = e
+        time.sleep(4 + attempt * 4 + random.random() * 3)
+    if last_exc and not isinstance(last_exc, ValueError | json.JSONDecodeError):
+        raise last_exc
+    return []
+
+
+def _google_once(dest: str, dep: date, ret: date, mode: str) -> list[dict]:
+    from fast_flights import FlightQuery, ShoppingOptions, create_query, get_flights
 
     q = create_query(
         flights=[
@@ -45,7 +61,8 @@ def google_round_trip(dest: str, dep: date, ret: date) -> list[dict]:
         max_stops=0,
     )
     out = []
-    for f in get_flights(q):
+    shopping = ShoppingOptions(result_sort="price") if mode == "rpc" else None
+    for f in get_flights(q, shopping=shopping):
         # 只留真正直飛（單一航段）
         if len(f.flights) != 1 or not f.price:
             continue
@@ -106,7 +123,7 @@ def save_hist(dest_id: str, h: dict) -> None:
 
 def scrape_destination(dest_id, name, region, airports, run_day) -> dict:
     stay = C.STAY_DAYS[region]
-    samples, ok, err = [], 0, 0
+    samples, ok, err, empty = [], 0, 0, 0
     for dep in departure_dates(run_day):
         ret = dep + timedelta(days=stay)
         for ap in airports:
@@ -115,6 +132,8 @@ def scrape_destination(dest_id, name, region, airports, run_day) -> dict:
                 ok += 1
                 if res:
                     samples.append(min(res, key=lambda x: x["price"]))
+                else:
+                    empty += 1
             except Exception as e:  # noqa: BLE001
                 err += 1
                 print(f"  ! {ap} {dep}: {type(e).__name__}: {e}"[:300], file=sys.stderr)
@@ -141,10 +160,10 @@ def scrape_destination(dest_id, name, region, airports, run_day) -> dict:
     if samples:
         best = min(samples, key=lambda x: x["price"])
         return {"status": "ok", "source": source, "min": best["price"], "best": best,
-                "samples": samples, "queries_ok": ok, "queries_err": err}
+                "samples": samples, "queries_ok": ok, "queries_err": err, "queries_empty": empty}
     status = "no_direct" if ok and not err else ("error" if not ok else "partial_error")
     return {"status": status, "source": source, "min": None, "best": None,
-            "samples": [], "queries_ok": ok, "queries_err": err}
+            "samples": [], "queries_ok": ok, "queries_err": err, "queries_empty": empty}
 
 
 def main(only: list[str] | None = None) -> None:
