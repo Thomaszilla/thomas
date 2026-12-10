@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T15:53+08:00",
+ "updated_at": "2026-12-10T15:55+08:00",
  "origin": "TPE",
  "currency": "TWD",
  "drop_pct": 0.1,
@@ -12980,9 +12980,9 @@
    "low30": null,
    "all_time_low": 41629,
    "dropped": false,
-   "baseline": 157739,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.7361,
+   "baseline": null,
+   "baseline_kind": null,
+   "discount": null,
    "history": [
     {
      "date": "2026-12-09",
@@ -13054,9 +13054,9 @@
    "low30": 34483,
    "all_time_low": 34479,
    "dropped": false,
-   "baseline": 44761,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.2297,
+   "baseline": null,
+   "baseline_kind": null,
+   "discount": null,
    "history": [
     {
      "date": "2026-12-09",
@@ -13141,9 +13141,9 @@
     "low30": null,
     "all_time_low": 34479,
     "dropped": false,
-    "baseline": 44761,
-    "baseline_kind": "各出發日中位數",
-    "discount": 0.2297,
+    "baseline": null,
+    "baseline_kind": null,
+    "discount": null,
     "history": [
      {
       "date": "2026-12-10",
