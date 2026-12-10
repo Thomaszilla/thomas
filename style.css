@@ -1,0 +1,102 @@
+/* 共用樣式：明細表 + 價格總覽 */
+:root {
+  color-scheme: light;
+  --bg: #f4f6fa;
+  --surface: #ffffff;
+  --surface-2: #f7f9fc;
+  --border: #e6e9ef;
+  --text: #191919;
+  --text-2: #5f6673;
+  --text-3: #8a909c;
+  --accent: #257de0;
+  --accent-soft: #e8f1fc;
+  --series-1: #257de0;   /* 整體最低 */
+  --series-2: #f47230;   /* 傳統航空 */
+  --good: #0a7d3b; --good-soft: #e5f5eb;
+  --bad: #c62828;  --bad-soft: #fdecea;
+  --warn: #9a6700; --warn-soft: #fff4d6;
+  --grid: #eef0f4;
+  --hero-1: #0e3d7e; --hero-2: #257de0;
+  --shadow: 0 1px 2px rgba(16, 24, 40, .05), 0 1px 3px rgba(16, 24, 40, .06);
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #111318; --surface: #1a1d24; --surface-2: #20242c; --border: #2c313b;
+    --text: #efefef; --text-2: #a9afba; --text-3: #7d8491;
+    --accent: #338ced; --accent-soft: #1b2a40;
+    --series-1: #338ced; --series-2: #e76624;
+    --good: #3ccf75; --good-soft: #15301f; --bad: #ff7a72; --bad-soft: #3a1d1c;
+    --warn: #e8b64c; --warn-soft: #3a2f14;
+    --grid: #262a33; --hero-1: #0b1f3d; --hero-2: #1757ac;
+    --shadow: none;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  font-size: 14px; line-height: 1.5;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.num { font-variant-numeric: tabular-nums; }
+
+/* ---------- 頁首 ---------- */
+.hero {
+  background: linear-gradient(135deg, var(--hero-1), var(--hero-2));
+  color: #fff; padding: 22px 20px 64px;
+}
+.hero-inner, .wrap { max-width: 1180px; margin: 0 auto; }
+.hero h1 { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: .5px; }
+.hero .sub { opacity: .85; font-size: 13px; margin-top: 4px; }
+.tabs { display: flex; gap: 6px; margin-top: 14px; }
+.tabs a {
+  color: #fff; opacity: .8; padding: 6px 14px; border-radius: 999px; font-size: 14px;
+  background: rgba(255,255,255,.08);
+}
+.tabs a.on { opacity: 1; background: rgba(255,255,255,.22); font-weight: 600; }
+.tabs a:hover { text-decoration: none; opacity: 1; }
+.wrap { padding: 0 20px 40px; margin-top: -44px; }
+
+/* ---------- 摘要卡 ---------- */
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+.tile {
+  background: var(--surface); border-radius: var(--radius); padding: 14px 16px; box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+.tile .k { color: var(--text-2); font-size: 12px; }
+.tile .v { font-size: 24px; font-weight: 700; margin-top: 2px; }
+.tile .d { color: var(--text-3); font-size: 12px; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 760px) { .tiles { grid-template-columns: repeat(2, 1fr); } .tile .v { font-size: 20px; } }
+
+/* ---------- 卡片 ---------- */
+.card {
+  background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow);
+  border: 1px solid var(--border); padding: 18px; margin-bottom: 16px;
+}
+.card h2 { font-size: 16px; margin: 0; }
+.card .hint { color: var(--text-2); font-size: 12.5px; margin: 4px 0 12px; }
+.card-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; }
+
+/* ---------- 篩選鈕 ---------- */
+.pills { display: flex; flex-wrap: wrap; gap: 6px; }
+.pills button {
+  border: 1px solid var(--border); background: var(--surface); color: var(--text-2);
+  padding: 5px 14px; border-radius: 999px; cursor: pointer; font: inherit; font-size: 13px;
+}
+.pills button:hover { border-color: var(--accent); color: var(--accent); }
+.pills button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* ---------- 標籤 ---------- */
+.badge { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.b-drop { background: var(--good-soft); color: var(--good); font-weight: 600; }
+.b-none { background: var(--surface-2); color: var(--text-3); border: 1px solid var(--border); }
+.b-err  { background: var(--bad-soft); color: var(--bad); }
+.b-warn { background: var(--warn-soft); color: var(--warn); }
+.chip { display: inline-block; font-size: 12px; color: var(--text-2); background: var(--surface-2); border: 1px solid var(--border); padding: 0 7px; border-radius: 6px; }
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
+
+.foot { color: var(--text-3); font-size: 12px; text-align: center; margin-top: 8px; }
