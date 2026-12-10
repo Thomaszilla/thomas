@@ -73,6 +73,7 @@ def _google_once(dest: str, dep: date, ret: date, mode: str) -> list[dict]:
             "return": ret.isoformat(),
             "price": int(f.price),
             "airport": dest,
+            "code": seg.airline_code,
             "airlines": ", ".join(f.airlines),
             "flight": f"{seg.airline_code}{seg.flight_number}".strip(),
             "source": "google",
@@ -122,15 +123,25 @@ def save_hist(dest_id: str, h: dict) -> None:
     keys = sorted(h["runs"])
     for k in keys[:-KEEP_SAMPLE_RUNS]:
         h["runs"][k].pop("samples", None)
+        h["runs"][k].pop("samples_fsc", None)
     text = json.dumps(h, ensure_ascii=False, indent=1)
     (HIST / f"{dest_id}.json").write_text(text)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{dest_id}.json").write_text(text)
 
 
+def cheapest_per_day(items: list[dict]) -> list[dict]:
+    """同一出發日（多機場）只留最便宜。"""
+    by_day: dict[str, dict] = {}
+    for s in items:
+        if s["depart"] not in by_day or s["price"] < by_day[s["depart"]]["price"]:
+            by_day[s["depart"]] = s
+    return sorted(by_day.values(), key=lambda x: x["depart"])
+
+
 def scrape_destination(dest_id, name, region, airports, run_day) -> dict:
     stay = C.STAY_DAYS[region]
-    samples, ok, err, empty = [], 0, 0, 0
+    samples, fsc, ok, err, empty = [], [], 0, 0, 0
     for dep in departure_dates(run_day):
         ret = dep + timedelta(days=stay)
         for ap in airports:
@@ -139,6 +150,9 @@ def scrape_destination(dest_id, name, region, airports, run_day) -> dict:
                 ok += 1
                 if res:
                     samples.append(min(res, key=lambda x: x["price"]))
+                    full = [x for x in res if x.get("code") in C.FULL_SERVICE]
+                    if full:
+                        fsc.append(min(full, key=lambda x: x["price"]))
                 else:
                     empty += 1
             except Exception as e:  # noqa: BLE001
@@ -157,21 +171,19 @@ def scrape_destination(dest_id, name, region, airports, run_day) -> dict:
                 print(f"  ! travelpayouts {ap}: {e}"[:300], file=sys.stderr)
         source = "travelpayouts"
 
-    # 同一出發日多機場時只留最便宜
-    by_day: dict[str, dict] = {}
-    for s in samples:
-        if s["depart"] not in by_day or s["price"] < by_day[s["depart"]]["price"]:
-            by_day[s["depart"]] = s
-    samples = sorted(by_day.values(), key=lambda x: x["depart"])
+    samples, fsc = cheapest_per_day(samples), cheapest_per_day(fsc)
+    best_fsc = min(fsc, key=lambda x: x["price"]) if fsc else None
+    fsc_fields = {"min_fsc": best_fsc and best_fsc["price"], "best_fsc": best_fsc, "samples_fsc": fsc}
 
     if samples:
         best = min(samples, key=lambda x: x["price"])
         return {"status": "ok", "source": source, "min": best["price"], "best": best,
-                "samples": samples, "queries_ok": ok, "queries_err": err, "queries_empty": empty}
+                "samples": samples, **fsc_fields,
+                "queries_ok": ok, "queries_err": err, "queries_empty": empty}
     # 大部分查詢都成功、只是都沒有直飛 → 視為無直飛；失敗太多才算抓取失敗
     status = "no_direct" if ok and ok >= 0.8 * (ok + err) else ("error" if not ok else "partial_error")
     return {"status": status, "source": source, "min": None, "best": None,
-            "samples": [], "queries_ok": ok, "queries_err": err, "queries_empty": empty}
+            "samples": [], **fsc_fields, "queries_ok": ok, "queries_err": err, "queries_empty": empty}
 
 
 def main(args: list[str]) -> None:
@@ -194,7 +206,7 @@ def main(args: list[str]) -> None:
         except Exception:  # noqa: BLE001
             traceback.print_exc()
             run = {"status": "error", "min": None, "best": None, "samples": []}
-        print(f"   -> {run['status']} min={run['min']} ok={run.get('queries_ok')} empty={run.get('queries_empty')} "
+        print(f"   -> {run['status']} min={run['min']} fsc={run.get('min_fsc')} ok={run.get('queries_ok')} empty={run.get('queries_empty')} "
               f"err={run.get('queries_err')} {time.time() - t0:.0f}s", flush=True)
         h = load_hist(dest_id)
         h.update({"id": dest_id, "name": name, "region": region, "airports": airports})

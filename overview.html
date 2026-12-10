@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>機票價格總覽</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<style>
+  body { font-family: -apple-system, "PingFang TC", "Noto Sans TC", sans-serif; margin: 0; padding: 16px; background: #f6f7f9; color: #222; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  h2 { font-size: 16px; margin: 0 0 4px; }
+  .nav, .meta, .hint { font-size: 13px; color: #666; margin-bottom: 8px; }
+  .nav { font-size: 14px; color: #222; }
+  a { color: #1a73e8; }
+  .card { background: #fff; border-radius: 10px; padding: 14px; margin-bottom: 16px; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+  .toggle button { border: 1px solid #ccc; background: #fff; padding: 4px 12px; border-radius: 14px; margin: 0 4px 8px 0; cursor: pointer; }
+  .toggle button.on { background: #1a73e8; color: #fff; border-color: #1a73e8; }
+  #barWrap { position: relative; }
+  .hm-wrap { overflow-x: auto; }
+  table.hm { border-collapse: separate; border-spacing: 2px; font-size: 11px; }
+  table.hm th { font-weight: normal; color: #666; padding: 2px 3px; white-space: nowrap; }
+  table.hm th.city { position: sticky; left: 0; background: #fff; text-align: right; color: #222; font-size: 13px; padding-right: 6px; z-index: 1; }
+  table.hm td { width: 34px; height: 24px; text-align: center; border-radius: 3px; cursor: pointer; color: #222; }
+  table.hm td.empty { background: #f1f1f1; cursor: default; }
+  table.hm tr.region th { text-align: left; color: #1a73e8; font-size: 12px; padding-top: 8px; position: sticky; left: 0; background: #fff; }
+  .legend { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #666; margin-top: 8px; }
+  .legend .bar { width: 160px; height: 10px; border-radius: 5px; background: linear-gradient(90deg, hsl(130,60%,70%), hsl(55,85%,72%), hsl(5,75%,72%)); }
+</style>
+</head>
+<body>
+<h1>📊 機票價格總覽</h1>
+<div class="nav"><a href="index.html">← 明細表</a>｜<b>價格總覽</b></div>
+<div class="meta" id="meta">載入中…</div>
+<div class="toggle" id="toggle">
+  <button data-k="all" class="on">全部航空</button><button data-k="fsc">只看傳統航空（星宇／長榮／華航／國泰）</button>
+</div>
+
+<div class="card">
+  <h2>🔥 現在哪裡最划算</h2>
+  <div class="hint" id="barHint"></div>
+  <div id="barWrap"><canvas id="bar"></canvas></div>
+</div>
+
+<div class="card">
+  <h2>🗓️ 什麼時候去最便宜</h2>
+  <div class="hint">每格是該週出發的直飛來回最低價（千元）。顏色只跟同一個城市自己比：綠色＝這個城市最便宜的幾週，紅色＝最貴。點格子開 Google Flights。</div>
+  <div class="hm-wrap"><table class="hm" id="hm"></table></div>
+  <div class="legend">便宜 <span class="bar"></span> 貴　<span style="display:inline-block;width:14px;height:10px;background:#f1f1f1;border-radius:2px"></span> 沒資料／無直飛</div>
+</div>
+
+<script>
+const fmt = n => "NT$" + n.toLocaleString();
+let DATA, mode = "all", barChart;
+
+fetch("data/latest.json?" + Date.now()).then(r => r.json()).then(d => {
+  DATA = d;
+  document.getElementById("meta").textContent = `更新：${d.updated_at.replace("T", " ")}｜桃園出發・直飛來回・未來 6 個月`;
+  document.querySelectorAll("#toggle button").forEach(b => b.onclick = () => {
+    mode = b.dataset.k;
+    document.querySelectorAll("#toggle button").forEach(x => x.classList.toggle("on", x === b));
+    render();
+  });
+  render();
+}).catch(() => document.getElementById("meta").textContent = "還沒有資料");
+
+const view = x => mode === "fsc" ? x.fsc : x;
+
+function render() { renderBar(); renderHeatmap(); }
+
+// ---------- B：優惠排行 ----------
+function renderBar() {
+  const rows = DATA.destinations.map(x => ({ x, s: view(x) })).filter(o => o.s.min && o.s.discount != null)
+    .sort((a, b) => b.s.discount - a.s.discount);
+  const kinds = [...new Set(rows.map(o => o.s.baseline_kind))];
+  document.getElementById("barHint").textContent = rows.length
+    ? `長條＝目前最低價比「${kinds.join("／")}」便宜多少 %（越長越划算，負數代表比平常貴）。歷史累積 2 次以上後會自動改用 30 天平均比較。`
+    : "這個模式還沒有資料（傳統航空票價從下次更新開始累積）。";
+  document.getElementById("barWrap").style.height = Math.max(120, rows.length * 22 + 40) + "px";
+  if (barChart) barChart.destroy();
+  if (!rows.length) return;
+  const color = d => d >= 0.2 ? "#2e9d57" : d >= 0.1 ? "#6cc28a" : d >= 0 ? "#b7dfc4" : "#f0a39b";
+  barChart = new Chart(document.getElementById("bar"), {
+    type: "bar",
+    data: {
+      labels: rows.map(o => `${o.x.name}  ${fmt(o.s.min)}`),
+      datasets: [{ data: rows.map(o => +(o.s.discount * 100).toFixed(1)), backgroundColor: rows.map(o => color(o.s.discount)) }]
+    },
+    options: {
+      indexAxis: "y", maintainAspectRatio: false,
+      plugins: { legend: { display: false }, tooltip: { callbacks: {
+        label: c => { const o = rows[c.dataIndex]; return `便宜 ${c.raw}%（基準 ${fmt(o.s.baseline)}，${o.s.baseline_kind}）`; },
+        afterLabel: c => { const b = rows[c.dataIndex].s.best; return `${b.depart} → ${b.return}  ${b.airlines}`; } } } },
+      scales: { x: { ticks: { callback: v => v + "%" } }, y: { ticks: { autoSkip: false, font: { size: 12 } } } },
+      onClick: (e, els) => els.length && window.open(rows[els[0].index].s.best.link, "_blank")
+    }
+  });
+}
+
+// ---------- A：熱度圖（目的地 × 出發週） ----------
+function renderHeatmap() {
+  const all = DATA.destinations.flatMap(x => view(x).samples);
+  const tbl = document.getElementById("hm");
+  if (!all.length) { tbl.innerHTML = "<tr><td style='width:auto'>這個模式還沒有資料</td></tr>"; return; }
+  const day = s => new Date(s + "T00:00:00");
+  const base = new Date(Math.min(...all.map(s => day(s.depart))));
+  const weekOf = s => Math.floor((day(s.depart) - base) / 864e5 / 7);
+  const nWeeks = Math.max(...all.map(weekOf)) + 1;
+  const weekLabel = w => { const d = new Date(+base + w * 7 * 864e5); return `${d.getMonth() + 1}/${d.getDate()}`; };
+
+  let html = "<tr><th class='city'>出發週 →</th>" + [...Array(nWeeks).keys()].map(w => `<th>${weekLabel(w)}</th>`).join("") + "</tr>";
+  let lastRegion = null;
+  DATA.destinations.forEach(x => {
+    if (x.region !== lastRegion) {
+      html += `<tr class="region"><th colspan="${nWeeks + 1}">${x.region_name}</th></tr>`;
+      lastRegion = x.region;
+    }
+    const cells = Array(nWeeks).fill(null);
+    view(x).samples.forEach(s => { const w = weekOf(s); if (!cells[w] || s.price < cells[w].price) cells[w] = s; });
+    const ps = cells.filter(Boolean).map(s => s.price);
+    const lo = Math.min(...ps), hi = Math.max(...ps);
+    html += `<tr><th class="city">${x.name}</th>` + cells.map(s => {
+      if (!s) return `<td class="empty"></td>`;
+      const t = hi > lo ? (s.price - lo) / (hi - lo) : 0;
+      const hue = 130 - t * 125, light = 72 - (t > .5 ? 0 : 0);
+      return `<td style="background:hsl(${hue},${60 + t * 20}%,${light}%)" title="${x.name} ${s.depart} → ${s.return}\n${fmt(s.price)}  ${s.airlines} ${s.flight}"
+        onclick="window.open('${s.link}','_blank')">${(s.price / 1000).toFixed(1)}</td>`;
+    }).join("") + "</tr>";
+  });
+  tbl.innerHTML = html;
+}
+</script>
+</body>
+</html>

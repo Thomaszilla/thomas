@@ -19,44 +19,75 @@ def gf_link(airport: str, dep: str, ret: str) -> str:
     return f"https://www.google.com/travel/flights?hl=zh-TW&curr={C.CURRENCY}&q={quote(q)}"
 
 
+def _stats(runs: dict, day: str, lookback: str, sfx: str) -> dict:
+    """sfx = "" 整體最低；"_fsc" 傳統航空最低。"""
+    series = [(d, r["min" + sfx]) for d, r in sorted(runs.items()) if r.get("min" + sfx)]
+    today = runs.get(day) or (runs[max(runs)] if runs else {})
+    cur = today.get("min" + sfx)
+    before = [m for d, m in series if d < day]
+    recent = [m for d, m in series if lookback <= d < day]
+    low30 = min(recent, default=None)
+    samples = [{**x, "link": gf_link(x["airport"], x["depart"], x["return"])}
+               for x in today.get("samples" + sfx, [])]
+    # 「比平常便宜多少」：有 2 次以上歷史就跟 30 天平均比，不然跟今天各出發日的中位數比
+    if len(recent) >= 2:
+        baseline, baseline_kind = round(sum(recent) / len(recent)), "30 天平均"
+    elif samples:
+        ps = sorted(x["price"] for x in samples)
+        baseline, baseline_kind = ps[len(ps) // 2], "各出發日中位數"
+    else:
+        baseline, baseline_kind = None, None
+    best = today.get("best" + sfx)
+    if best:
+        best = {**best, "link": gf_link(best["airport"], best["depart"], best["return"])}
+    return {
+        "min": cur, "best": best, "prev": before[-1] if before else None, "low30": low30,
+        "all_time_low": min((m for _, m in series), default=None),
+        "dropped": bool(cur and low30 and cur <= low30 * (1 - C.DROP_PCT)),
+        "baseline": baseline, "baseline_kind": baseline_kind,
+        "discount": round(1 - cur / baseline, 4) if cur and baseline else None,
+        "history": [{"date": d, "min": m} for d, m in series],
+        "samples": samples,
+    }
+
+
 def summarize(run_day: date) -> list[dict]:
     rows = []
     day = run_day.isoformat()
     lookback = (run_day - timedelta(days=C.DROP_LOOKBACK_DAYS)).isoformat()
     for dest_id, name, region, airports in C.DESTINATIONS:
         p = HIST / f"{dest_id}.json"
-        h = json.loads(p.read_text()) if p.exists() else {"runs": {}}
-        runs = h["runs"]
-        series = [(d, r["min"]) for d, r in sorted(runs.items()) if r.get("min")]
+        runs = (json.loads(p.read_text()) if p.exists() else {"runs": {}})["runs"]
         today = runs.get(day) or (runs[max(runs)] if runs else {})
-        cur = today.get("min")
-        before = [m for d, m in series if d < day]
-        prev = before[-1] if before else None
-        low30 = min((m for d, m in series if lookback <= d < day), default=None)
-        dropped = bool(cur and low30 and cur <= low30 * (1 - C.DROP_PCT))
-        best = today.get("best")
-        if best:
-            best = {**best, "link": gf_link(best["airport"], best["depart"], best["return"])}
+        allf, fsc = _stats(runs, day, lookback, ""), _stats(runs, day, lookback, "_fsc")
         rows.append({
             "id": dest_id, "name": name, "region": region, "region_name": C.REGION_NAMES[region],
             "airports": airports, "status": today.get("status", "pending"),
-            "source": today.get("source"), "min": cur, "best": best, "prev": prev, "low30": low30,
-            "all_time_low": min((m for _, m in series), default=None),
-            "ever_direct": bool(series), "dropped": dropped,
-            "history": [{"date": d, "min": m} for d, m in series],
-            "samples": [{**s, "link": gf_link(s["airport"], s["depart"], s["return"])}
-                        for s in today.get("samples", [])],
+            "source": today.get("source"), "ever_direct": bool(allf["history"]),
+            "fsc_tracked": "samples_fsc" in today,  # 舊資料沒有傳統航空欄位
+            **allf, "fsc": fsc,
         })
     return rows
 
 
+def _drop_lines(r: dict, s: dict, label: str) -> list[str]:
+    b = s["best"]
+    pct = (1 - s["min"] / s["low30"]) * 100
+    return [f"■ {r['name']}{label}：NT${s['min']:,}（30 天低點 NT${s['low30']:,}，降 {pct:.0f}%）",
+            f"  {b['depart']} → {b['return']}  {b['airlines']} {b['flight']}",
+            f"  {b['link']}", ""]
+
+
 def send_email(rows: list[dict], run_day: date, test: bool = False) -> None:
     drops = [r for r in rows if r["dropped"]]
+    drops_fsc = [r for r in rows if r["fsc"]["dropped"]]
     if test:
-        # 測試信：假裝最便宜的 5 個目的地降價
-        drops = sorted((r for r in rows if r["min"]), key=lambda r: r["min"])[:5]
-        drops = [{**r, "low30": r["low30"] or r["min"]} for r in drops]
-    if not drops:
+        # 測試信：假裝最便宜的幾個目的地降價
+        def fake(s):
+            return {**s, "low30": s["low30"] or s["min"]}
+        drops = [{**r, **fake(r)} for r in sorted((r for r in rows if r["min"]), key=lambda r: r["min"])[:3]]
+        drops_fsc = [{**r, "fsc": fake(r["fsc"])} for r in sorted((r for r in rows if r["fsc"]["min"]), key=lambda r: r["fsc"]["min"])[:3]]
+    if not drops and not drops_fsc:
         print("沒有降價，不寄信")
         return
     user, pw = os.environ.get("GMAIL_USER"), os.environ.get("GMAIL_APP_PASSWORD")
@@ -65,24 +96,27 @@ def send_email(rows: list[dict], run_day: date, test: bool = False) -> None:
         print("未設定 GMAIL_USER / GMAIL_APP_PASSWORD，略過寄信")
         return
     site = os.environ.get("SITE_URL", "")
-    lines = [f"{run_day} 直飛來回機票降價（比過去 {C.DROP_LOOKBACK_DAYS} 天最低再低 {int(C.DROP_PCT*100)}% 以上）：", ""]
-    for r in sorted(drops, key=lambda r: r["min"] / r["low30"]):
-        b = r["best"]
-        pct = (1 - r["min"] / r["low30"]) * 100
-        lines += [f"■ {r['name']}：NT${r['min']:,}（30 天低點 NT${r['low30']:,}，降 {pct:.0f}%）",
-                  f"  {b['depart']} → {b['return']}  {b['airlines']} {b['flight']}",
-                  f"  {b['link']}", ""]
-    if site:
-        lines.append(f"完整走勢：{site}")
-    msg = MIMEText("\n".join(lines), "plain", "utf-8")
+    lines = [f"{run_day} 直飛來回機票降價（比過去 {C.DROP_LOOKBACK_DAYS} 天最低再低 {int(C.DROP_PCT*100)}% 以上）", ""]
     if test:
-        lines.insert(0, "【測試信】這只是確認 Email 設定成功，下面是今天最便宜的 5 個目的地。\n")
-    msg["Subject"] = ("【測試】" if test else "") + f"✈️ 機票降價 {len(drops)} 個目的地：" + "、".join(r["name"] for r in drops[:5])
+        lines.insert(0, "【測試信】這只是確認 Email 設定成功，下面是假裝降價的範例。\n")
+    if drops:
+        lines += ["【整體最便宜】", ""]
+        for r in sorted(drops, key=lambda r: r["min"] / r["low30"]):
+            lines += _drop_lines(r, r, "")
+    if drops_fsc:
+        lines += ["【傳統航空（星宇／長榮／華航／國泰）】", ""]
+        for r in sorted(drops_fsc, key=lambda r: r["fsc"]["min"] / r["fsc"]["low30"]):
+            lines += _drop_lines(r, r["fsc"], "（" + r["fsc"]["best"]["airlines"] + "）")
+    if site:
+        lines.append(f"網頁：{site}　總覽：{site}overview.html")
+    names = list(dict.fromkeys([r["name"] for r in drops] + [r["name"] for r in drops_fsc]))
+    msg = MIMEText("\n".join(lines), "plain", "utf-8")
+    msg["Subject"] = ("【測試】" if test else "") + f"✈️ 機票降價 {len(names)} 個目的地：" + "、".join(names[:5])
     msg["From"], msg["To"] = user, to
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
         s.login(user, pw)
         s.sendmail(user, [a.strip() for a in to.split(",")], msg.as_string())
-    print(f"已寄出降價通知：{len(drops)} 個目的地")
+    print(f"已寄出降價通知：整體 {len(drops)}、傳統航空 {len(drops_fsc)}")
 
 
 def main() -> None:
@@ -90,7 +124,7 @@ def main() -> None:
     rows = summarize(run_day)
     out = {"updated_at": datetime.now(TZ).isoformat(timespec="minutes"), "origin": C.ORIGIN,
            "currency": C.CURRENCY, "drop_pct": C.DROP_PCT, "lookback": C.DROP_LOOKBACK_DAYS,
-           "stay_days": C.STAY_DAYS, "destinations": rows}
+           "stay_days": C.STAY_DAYS, "full_service": C.FULL_SERVICE, "destinations": rows}
     (ROOT / "data" / "latest.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     if "--no-email" not in sys.argv:
         send_email(rows, run_day, test="--test-email" in sys.argv)

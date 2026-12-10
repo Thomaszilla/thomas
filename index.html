@@ -26,16 +26,19 @@
   .charts > div { flex: 1 1 420px; min-width: 300px; height: 260px; }
   .wrap { overflow-x: auto; }
   a { color: #1a73e8; }
+  .nav { font-size: 14px; margin-bottom: 6px; }
+  .fsc { color: #555; } .fsc small { color: #999; }
 </style>
 </head>
 <body>
 <h1>✈️ 桃園出發・直飛來回最低價</h1>
+<div class="nav"><b>明細表</b>｜<a href="overview.html">價格總覽 →</a></div>
 <div class="meta" id="meta">載入中…</div>
 <div class="filters" id="filters"></div>
 <div class="wrap"><table>
   <thead><tr>
     <th data-k="name">目的地</th><th data-k="min">今日最低</th><th>日期</th><th>航空</th>
-    <th data-k="chg">比上次</th><th data-k="low30">30 天低點</th><th data-k="atl">歷史最低</th><th>狀態</th>
+    <th data-k="fsc">傳統航空最低</th><th data-k="chg">比上次</th><th data-k="low30">30 天低點</th><th data-k="atl">歷史最低</th><th>狀態</th>
   </tr></thead>
   <tbody id="tb"></tbody>
 </table></div>
@@ -68,10 +71,20 @@ function status(x) {
   return x.source === "travelpayouts" ? '<span class="badge b-none">備援資料</span>' : "";
 }
 
+function fscCell(x) {
+  const f = x.fsc;
+  if (f.min) {
+    const diff = x.min ? f.min - x.min : 0;
+    return `<a href="${f.best.link}" target="_blank" onclick="event.stopPropagation()">${fmt(f.min)}</a> <small>${f.best.airlines}${diff > 0 ? "，+" + diff.toLocaleString() : ""}</small>`;
+  }
+  if (!x.fsc_tracked) return '<small>下次更新開始</small>';
+  return x.min ? '<small>無（四家都沒直飛）</small>' : "—";
+}
+
 function render() {
   document.querySelectorAll("#filters button").forEach(b => b.classList.toggle("on", b.dataset.k === region));
   let rows = DATA.destinations.filter(x => region === "ALL" || x.region === region);
-  const val = x => ({ name: x.name, min: x.min ?? 1e12, chg: x.min && x.prev ? x.min - x.prev : 1e12,
+  const val = x => ({ name: x.name, min: x.min ?? 1e12, fsc: x.fsc.min ?? 1e12, chg: x.min && x.prev ? x.min - x.prev : 1e12,
                       low30: x.low30 ?? 1e12, atl: x.all_time_low ?? 1e12 })[sortK];
   rows.sort((a, b) => sortK === "name" ? a.name.localeCompare(b.name, "zh-Hant") : val(a) - val(b));
   const tb = document.getElementById("tb");
@@ -84,26 +97,32 @@ function render() {
       <td class="price">${x.best ? `<a href="${x.best.link}" target="_blank" onclick="event.stopPropagation()">${fmt(x.min)}</a>` : "—"}</td>
       <td>${x.best ? x.best.depart.slice(5) + " → " + x.best.return.slice(5) : ""}</td>
       <td>${x.best ? x.best.airlines : ""}</td>
+      <td class="fsc">${fscCell(x)}</td>
       <td class="${chg < 0 ? "down" : chg > 0 ? "up" : ""}">${chg == null ? "—" : (chg > 0 ? "+" : "") + chg.toLocaleString()}</td>
       <td>${fmt(x.low30)}</td><td>${fmt(x.all_time_low)}</td><td>${status(x)}</td>`;
     tr.onclick = () => { open = open === x.id ? null : x.id; render(); };
     tb.appendChild(tr);
     if (open === x.id) {
       const d = document.createElement("tr"); d.className = "detail";
-      d.innerHTML = `<td colspan="8"><div class="charts">
+      d.innerHTML = `<td colspan="9"><div class="charts">
         <div><canvas id="h-${x.id}"></canvas></div><div><canvas id="s-${x.id}"></canvas></div></div>
-        <div style="font-size:12px;color:#666">右圖：今天抓到各出發日的價格（點長條開 Google Flights）。機場：${x.airports.join("、")}</div></td>`;
+        <div style="font-size:12px;color:#666">右圖：最近一次抓到各出發日的價格（藍：整體最低，橘：傳統航空最低）（點長條開 Google Flights）。機場：${x.airports.join("、")}</div></td>`;
       tb.appendChild(d);
       charts.push(new Chart(document.getElementById("h-" + x.id), {
         type: "line",
         data: { labels: x.history.map(p => p.date.slice(5)), datasets: [{ label: "每日最低價走勢", data: x.history.map(p => p.min), tension: .2, borderColor: "#1a73e8" }] },
         options: { maintainAspectRatio: false }
       }));
+      const days = [...new Set([...x.samples, ...x.fsc.samples].map(s => s.depart))].sort();
+      const pick = (arr, d) => arr.find(s => s.depart === d);
+      const ds = [["整體最低", x.samples, "#8ab4f8"], ["傳統航空最低", x.fsc.samples, "#f6ae2d"]];
       charts.push(new Chart(document.getElementById("s-" + x.id), {
         type: "bar",
-        data: { labels: x.samples.map(s => s.depart.slice(5)), datasets: [{ label: "依出發日價格（今天）", data: x.samples.map(s => s.price), backgroundColor: "#8ab4f8" }] },
-        options: { maintainAspectRatio: false, onClick: (e, els) => els.length && window.open(x.samples[els[0].index].link, "_blank"),
-          plugins: { tooltip: { callbacks: { afterLabel: c => x.samples[c.dataIndex].airlines + " " + x.samples[c.dataIndex].flight } } } }
+        data: { labels: days.map(d => d.slice(5)),
+                datasets: ds.map(([label, arr, color]) => ({ label, data: days.map(d => pick(arr, d)?.price ?? null), backgroundColor: color })) },
+        options: { maintainAspectRatio: false,
+          onClick: (e, els) => { if (!els.length) return; const s = pick(ds[els[0].datasetIndex][1], days[els[0].index]); s && window.open(s.link, "_blank"); },
+          plugins: { tooltip: { callbacks: { afterLabel: c => { const s = pick(ds[c.datasetIndex][1], days[c.dataIndex]); return s ? s.airlines + " " + s.flight : ""; } } } } }
       }));
     }
   });
