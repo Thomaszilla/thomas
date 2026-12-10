@@ -1,8 +1,8 @@
-name: daily-prices
+name: daily-prices  # 每 3 天更新
 
 on:
   schedule:
-    - cron: "0 23 * * *"   # 台北時間每天早上 7:00
+    - cron: "17 23 * * *"   # 台北時間每天早上 7:17 醒來，每 3 天才真的更新（見 tracker/config.py）
   workflow_dispatch:
     inputs:
       only:
@@ -28,7 +28,20 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: check
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "run=true" >> $GITHUB_OUTPUT; exit 0; fi
+          python -c "from datetime import datetime, timedelta, timezone; from tracker import config as C; d = datetime.now(timezone(timedelta(hours=8))).date(); print('run=' + str(d.toordinal() % C.UPDATE_EVERY_DAYS == C.UPDATE_PHASE).lower())" >> $GITHUB_OUTPUT
+
   scrape:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     # 6 個地區分開同時跑：更快，也分散到不同機器 IP，比較不會被 Google 限制
     strategy:
       fail-fast: false
@@ -55,8 +68,8 @@ jobs:
           if-no-files-found: ignore
 
   publish:
-    needs: scrape
-    if: always()
+    needs: [gate, scrape]
+    if: always() && needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

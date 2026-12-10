@@ -10,9 +10,13 @@ WEEKS_AHEAD = 26
 # 停留天數（依地區）
 STAY_DAYS = {"JP": 5, "KR": 5, "CN": 5, "US": 10, "EU": 10, "AU": 10}
 
+# 每幾天更新一次（GitHub Actions 每天醒來，不是更新日就直接結束）
+UPDATE_EVERY_DAYS = 3
+UPDATE_PHASE = 1  # 台北日期 ordinal % 3 == 1 的那天更新（2026-12-10 起算）
+
 # 降價通知：今天最低價 <= 過去 N 天最低價 * (1 - DROP_PCT)
 DROP_LOOKBACK_DAYS = 30
-DROP_PCT = 0.05
+DROP_PCT = 0.10
 
 # 每次查詢間隔（秒），避免被 Google 擋
 REQUEST_DELAY = (1.5, 3.5)
