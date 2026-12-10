@@ -212,7 +212,7 @@ function detail(x, tb) {
       plugins: { legend: { display: false }, tooltip: { ...tip, callbacks: {
         label: c => ` ${c.dataset.label} ${fmt(c.raw)}`,
         afterLabel: c => { const s = pick(sets[c.datasetIndex][1], days[c.dataIndex]); return s ? `   ${s.airlines} ${s.flight}` : ""; } } } },
-      scales: { y: money, x: { grid: { display: false }, ticks: { maxRotation: 0, autoSkipPadding: 8 } } } }
+      scales: { y: { ...money, beginAtZero: true }, x: { grid: { display: false }, ticks: { maxRotation: 0, autoSkipPadding: 8 } } } }
   }));
 }
 </script>

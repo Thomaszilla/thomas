@@ -120,7 +120,7 @@ function renderBar() {
     .sort((a, b) => b.s.discount - a.s.discount);
   const kinds = [...new Set(rows.map(o => o.s.baseline_kind))];
   document.getElementById("barHint").textContent = rows.length
-    ? `目前最低價比「${kinds.join("／")}」便宜多少 %。藍色越長越划算，紅色代表比平常貴。`
+    ? `目前最低價比「${kinds.join("／")}」便宜多少 %。藍色越長越划算，紅色代表比平常貴。標「（舊）」的是這次被 Google 限制、沿用上次的資料。`
     : "這個模式還沒有資料（傳統航空票價從下次更新開始累積）。";
   document.getElementById("barWrap").style.height = Math.max(120, rows.length * 24 + 40) + "px";
   if (barChart) barChart.destroy();
@@ -129,7 +129,7 @@ function renderBar() {
   barChart = new Chart(document.getElementById("bar"), {
     type: "bar",
     data: {
-      labels: rows.map(o => o.x.name),
+      labels: rows.map(o => o.x.name + (o.x.stale_from ? "（舊）" : "")),
       datasets: [{ data: rows.map(o => +(o.s.discount * 100).toFixed(1)),
         backgroundColor: rows.map(o => o.s.discount >= 0 ? pos : neg),
         borderRadius: 4, borderSkipped: "start", barPercentage: .7, categoryPercentage: .9 }]

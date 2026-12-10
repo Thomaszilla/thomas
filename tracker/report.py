@@ -32,7 +32,7 @@ def _stats(runs: dict, day: str, lookback: str, sfx: str) -> dict:
     # 「比平常便宜多少」：有 2 次以上歷史就跟 30 天平均比，不然跟今天各出發日的中位數比
     if len(recent) >= 2:
         baseline, baseline_kind = round(sum(recent) / len(recent)), "30 天平均"
-    elif samples:
+    elif len(samples) >= 6:  # 出發日太少時中位數不可靠，不算
         ps = sorted(x["price"] for x in samples)
         baseline, baseline_kind = ps[len(ps) // 2], "各出發日中位數"
     else:
