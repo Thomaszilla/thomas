@@ -43,7 +43,7 @@ def _stats(runs: dict, day: str, lookback: str, sfx: str) -> dict:
     return {
         "min": cur, "best": best, "prev": before[-1] if before else None, "low30": low30,
         "all_time_low": min((m for _, m in series), default=None),
-        "dropped": bool(cur and low30 and cur <= low30 * (1 - C.DROP_PCT)),
+        "dropped": bool(day == max(runs, default=day) and cur and low30 and cur <= low30 * (1 - C.DROP_PCT)),
         "baseline": baseline, "baseline_kind": baseline_kind,
         "discount": round(1 - cur / baseline, 4) if cur and baseline else None,
         "history": [{"date": d, "min": m} for d, m in series],
@@ -59,11 +59,18 @@ def summarize(run_day: date) -> list[dict]:
         p = HIST / f"{dest_id}.json"
         runs = (json.loads(p.read_text()) if p.exists() else {"runs": {}})["runs"]
         today = runs.get(day) or (runs[max(runs)] if runs else {})
-        allf, fsc = _stats(runs, day, lookback, ""), _stats(runs, day, lookback, "_fsc")
+        show_day, stale_from = day, None
+        if today.get("status") in ("throttled", "error", "partial_error"):
+            # 這次被限制或失敗：顯示最近一次有資料的結果
+            good = [d for d, r in sorted(runs.items()) if r.get("min")]
+            if good:
+                show_day = stale_from = good[-1]
+                today = {**runs[good[-1]], "status": today["status"]}
+        allf, fsc = _stats(runs, show_day, lookback, ""), _stats(runs, show_day, lookback, "_fsc")
         rows.append({
             "id": dest_id, "name": name, "region": region, "region_name": C.REGION_NAMES[region],
             "airports": airports, "status": today.get("status", "pending"),
-            "source": today.get("source"), "ever_direct": bool(allf["history"]),
+            "source": today.get("source"), "ever_direct": bool(allf["history"]), "stale_from": stale_from,
             "fsc_tracked": "samples_fsc" in today,  # 舊資料沒有傳統航空欄位
             **allf, "fsc": fsc,
         })

@@ -139,10 +139,19 @@ def cheapest_per_day(items: list[dict]) -> list[dict]:
     return sorted(by_day.values(), key=lambda x: x["depart"])
 
 
-def scrape_destination(dest_id, name, region, airports, run_day) -> dict:
+def had_direct_recently(h: dict, run_day: date) -> bool:
+    since = (run_day - timedelta(days=30)).isoformat()
+    return any(r.get("min") for d, r in h["runs"].items() if since <= d < run_day.isoformat())
+
+
+def scrape_destination(dest_id, name, region, airports, run_day, expect_direct=False) -> dict:
     stay = C.STAY_DAYS[region]
     samples, fsc, ok, err, empty = [], [], 0, 0, 0
-    for dep in departure_dates(run_day):
+    for i, dep in enumerate(departure_dates(run_day)):
+        # 之前有直飛、這次前 6 個出發日卻全空 → 多半是被 Google 暫時限制，先停，稍後重試
+        if expect_direct and i == 6 and not samples:
+            return {"status": "throttled", "min": None, "best": None, "samples": [],
+                    "queries_ok": ok, "queries_err": err, "queries_empty": empty}
         ret = dep + timedelta(days=stay)
         for ap in airports:
             try:
@@ -196,23 +205,34 @@ def main(args: list[str]) -> None:
         region_filter = args[i + 1]
         args = args[:i] + args[i + 2:]
     only = set(args)
-    for dest_id, name, region, airports in C.DESTINATIONS:
-        if (region_filter and region != region_filter) or (only and dest_id not in only):
-            continue
-        t0 = time.time()
-        print(f"[{datetime.now(TZ):%H:%M:%S}] {name} {airports}", flush=True)
-        try:
-            run = scrape_destination(dest_id, name, region, airports, run_day)
-        except Exception:  # noqa: BLE001
-            traceback.print_exc()
-            run = {"status": "error", "min": None, "best": None, "samples": []}
-        print(f"   -> {run['status']} min={run['min']} fsc={run.get('min_fsc')} ok={run.get('queries_ok')} empty={run.get('queries_empty')} "
-              f"err={run.get('queries_err')} {time.time() - t0:.0f}s", flush=True)
-        h = load_hist(dest_id)
-        h.update({"id": dest_id, "name": name, "region": region, "airports": airports})
-        h["runs"][run_day.isoformat()] = run
-        save_hist(dest_id, h)
-
+    todo = [d for d in C.DESTINATIONS
+            if not ((region_filter and d[2] != region_filter) or (only and d[0] not in only))]
+    retry = []
+    for attempt in (1, 2):
+        for dest_id, name, region, airports in todo:
+            t0 = time.time()
+            print(f"[{datetime.now(TZ):%H:%M:%S}] {name} {airports}" + (" (重試)" if attempt == 2 else ""), flush=True)
+            h = load_hist(dest_id)
+            expect = had_direct_recently(h, run_day)
+            try:
+                run = scrape_destination(dest_id, name, region, airports, run_day, expect)
+            except Exception:  # noqa: BLE001
+                traceback.print_exc()
+                run = {"status": "error", "min": None, "best": None, "samples": []}
+            if expect and run["status"] == "no_direct":
+                run["status"] = "throttled"
+            print(f"   -> {run['status']} min={run['min']} fsc={run.get('min_fsc')} ok={run.get('queries_ok')} "
+                  f"empty={run.get('queries_empty')} err={run.get('queries_err')} {time.time() - t0:.0f}s", flush=True)
+            h.update({"id": dest_id, "name": name, "region": region, "airports": airports})
+            h["runs"][run_day.isoformat()] = run
+            save_hist(dest_id, h)
+            if run["status"] in ("throttled", "error", "partial_error"):
+                retry.append((dest_id, name, region, airports))
+        if not retry or attempt == 2:
+            break
+        print(f"等 3 分鐘後重試：{[r[1] for r in retry]}", flush=True)
+        time.sleep(180)
+        todo, retry = retry, []
 
 if __name__ == "__main__":
     main(sys.argv[1:])

@@ -66,7 +66,8 @@ fetch("data/latest.json?" + Date.now()).then(r => r.json()).then(d => {
 function status(x) {
   if (x.dropped) return '<span class="badge b-drop">降價！</span>';
   if (x.status === "no_direct" && !x.ever_direct) return '<span class="badge b-none">無直飛</span>';
-  if (x.status === "error" || x.status === "partial_error") return '<span class="badge b-err">抓取失敗</span>';
+  if (x.stale_from) return `<span class="badge b-none">本次查詢被限制，顯示 ${x.stale_from.slice(5)} 的資料</span>`;
+  if (x.status === "error" || x.status === "partial_error" || x.status === "throttled") return '<span class="badge b-err">抓取失敗</span>';
   if (x.status === "pending") return '<span class="badge b-none">尚未抓取</span>';
   return x.source === "travelpayouts" ? '<span class="badge b-none">備援資料</span>' : "";
 }
