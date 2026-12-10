@@ -252,6 +252,259 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 0
+  },
+  "2026-12-10": {
+   "status": "ok",
+   "source": "google",
+   "min": 6212,
+   "best": {
+    "depart": "2027-06-14",
+    "return": "2027-06-19",
+    "price": 6212,
+    "airport": "PUS",
+    "airlines": "台灣虎航",
+    "flight": "IT606",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-21",
+     "return": "2026-12-26",
+     "price": 6920,
+     "airport": "PUS",
+     "airlines": "真航空",
+     "flight": "LJ578",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-28",
+     "return": "2027-01-02",
+     "price": 8620,
+     "airport": "PUS",
+     "airlines": "真航空",
+     "flight": "LJ578",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-04",
+     "return": "2027-01-09",
+     "price": 7120,
+     "airport": "PUS",
+     "airlines": "真航空",
+     "flight": "LJ578",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-11",
+     "return": "2027-01-16",
+     "price": 7712,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-18",
+     "return": "2027-01-23",
+     "price": 7560,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-01-30",
+     "price": 11714,
+     "airport": "PUS",
+     "airlines": "濟州航空",
+     "flight": "7C6164",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-01",
+     "return": "2027-02-06",
+     "price": 7673,
+     "airport": "PUS",
+     "airlines": "濟州航空",
+     "flight": "7C6164",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-08",
+     "return": "2027-02-13",
+     "price": 13112,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-20",
+     "price": 6534,
+     "airport": "PUS",
+     "airlines": "釜山航空",
+     "flight": "BX572",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-22",
+     "return": "2027-02-27",
+     "price": 7112,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-06",
+     "price": 8342,
+     "airport": "PUS",
+     "airlines": "濟州航空",
+     "flight": "7C6164",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-13",
+     "price": 6974,
+     "airport": "PUS",
+     "airlines": "釜山航空",
+     "flight": "BX572",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-20",
+     "price": 8232,
+     "airport": "PUS",
+     "airlines": "大韓航空",
+     "flight": "KE2086",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-03-27",
+     "price": 6974,
+     "airport": "PUS",
+     "airlines": "釜山航空",
+     "flight": "BX576",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-03",
+     "price": 10812,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-10",
+     "price": 10269,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-12",
+     "return": "2027-04-17",
+     "price": 7412,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-19",
+     "return": "2027-04-24",
+     "price": 8571,
+     "airport": "PUS",
+     "airlines": "大韓航空",
+     "flight": "KE2086",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-01",
+     "price": 9612,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-03",
+     "return": "2027-05-08",
+     "price": 8112,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-15",
+     "price": 7112,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-17",
+     "return": "2027-05-22",
+     "price": 7112,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-24",
+     "return": "2027-05-29",
+     "price": 7112,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-31",
+     "return": "2027-06-05",
+     "price": 6912,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-07",
+     "return": "2027-06-12",
+     "price": 7012,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-19",
+     "price": 6212,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 0
   }
  },
  "id": "busan",

@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-09T22:58+08:00",
+ "updated_at": "2026-12-10T12:54+08:00",
  "origin": "TPE",
  "currency": "TWD",
- "drop_pct": 0.05,
+ "drop_pct": 0.1,
  "lookback": 30,
  "stay_days": {
   "JP": 5,
@@ -24,108 +24,292 @@
    ],
    "status": "ok",
    "source": "google",
-   "min": 9140,
+   "min": 8105,
    "best": {
-    "depart": "2027-03-20",
-    "return": "2027-03-25",
-    "price": 9140,
+    "depart": "2027-05-17",
+    "return": "2027-05-22",
+    "price": 8105,
     "airport": "NRT",
     "airlines": "酷航",
-    "flight": "TR874",
+    "flight": "TR866",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-03-20%20through%202027-03-25%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-05-17%20through%202027-05-22%20nonstop"
    },
-   "prev": null,
-   "low30": null,
-   "all_time_low": 9140,
+   "prev": 9140,
+   "low30": 9140,
+   "all_time_low": 8105,
    "ever_direct": true,
-   "dropped": false,
+   "dropped": true,
    "history": [
     {
      "date": "2026-12-09",
      "min": 9140
+    },
+    {
+     "date": "2026-12-10",
+     "min": 8105
     }
    ],
    "samples": [
     {
-     "depart": "2027-01-30",
-     "return": "2027-02-04",
-     "price": 13974,
+     "depart": "2026-12-21",
+     "return": "2026-12-26",
+     "price": 19212,
      "airport": "NRT",
-     "airlines": "樂桃航空",
-     "flight": "MM628",
+     "airlines": "酷航",
+     "flight": "TR866",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-01-30%20through%202027-02-04%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202026-12-21%20through%202026-12-26%20nonstop"
     },
     {
-     "depart": "2027-02-13",
-     "return": "2027-02-18",
-     "price": 11140,
-     "airport": "HND",
-     "airlines": "樂桃航空",
-     "flight": "MM860",
+     "depart": "2026-12-28",
+     "return": "2027-01-02",
+     "price": 8863,
+     "airport": "NRT",
+     "airlines": "泰國獅航",
+     "flight": "SL394",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20HND%20on%202027-02-13%20through%202027-02-18%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202026-12-28%20through%202027-01-02%20nonstop"
     },
     {
-     "depart": "2027-03-06",
-     "return": "2027-03-11",
-     "price": 12653,
-     "airport": "HND",
-     "airlines": "樂桃航空",
-     "flight": "MM860",
+     "depart": "2027-01-04",
+     "return": "2027-01-09",
+     "price": 11716,
+     "airport": "NRT",
+     "airlines": "捷星日本航空",
+     "flight": "GK16",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20HND%20on%202027-03-06%20through%202027-03-11%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-01-04%20through%202027-01-09%20nonstop"
     },
     {
-     "depart": "2027-03-20",
-     "return": "2027-03-25",
-     "price": 9140,
+     "depart": "2027-01-11",
+     "return": "2027-01-16",
+     "price": 12794,
+     "airport": "NRT",
+     "airlines": "酷航",
+     "flight": "TR866",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-01-11%20through%202027-01-16%20nonstop"
+    },
+    {
+     "depart": "2027-01-18",
+     "return": "2027-01-23",
+     "price": 10946,
      "airport": "NRT",
      "airlines": "酷航",
      "flight": "TR874",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-03-20%20through%202027-03-25%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-01-18%20through%202027-01-23%20nonstop"
     },
     {
-     "depart": "2027-04-10",
-     "return": "2027-04-15",
-     "price": 10613,
+     "depart": "2027-01-25",
+     "return": "2027-01-30",
+     "price": 15122,
      "airport": "HND",
-     "airlines": "台灣虎航",
-     "flight": "IT216",
+     "airlines": "樂桃航空",
+     "flight": "MM860",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20HND%20on%202027-04-10%20through%202027-04-15%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20HND%20on%202027-01-25%20through%202027-01-30%20nonstop"
     },
     {
-     "depart": "2027-04-24",
-     "return": "2027-04-29",
-     "price": 10396,
+     "depart": "2027-02-01",
+     "return": "2027-02-06",
+     "price": 10741,
+     "airport": "NRT",
+     "airlines": "樂桃航空",
+     "flight": "MM628",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-01%20through%202027-02-06%20nonstop"
+    },
+    {
+     "depart": "2027-02-08",
+     "return": "2027-02-13",
+     "price": 13600,
+     "airport": "NRT",
+     "airlines": "酷航",
+     "flight": "TR874",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-08%20through%202027-02-13%20nonstop"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-20",
+     "price": 11313,
+     "airport": "NRT",
+     "airlines": "酷航",
+     "flight": "TR866",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-15%20through%202027-02-20%20nonstop"
+    },
+    {
+     "depart": "2027-02-22",
+     "return": "2027-02-27",
+     "price": 9366,
+     "airport": "NRT",
+     "airlines": "酷航",
+     "flight": "TR866",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-02-22%20through%202027-02-27%20nonstop"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-06",
+     "price": 10369,
+     "airport": "NRT",
+     "airlines": "酷航",
+     "flight": "TR866",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-03-01%20through%202027-03-06%20nonstop"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-13",
+     "price": 9939,
+     "airport": "NRT",
+     "airlines": "酷航",
+     "flight": "TR866",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-03-08%20through%202027-03-13%20nonstop"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-20",
+     "price": 8279,
+     "airport": "NRT",
+     "airlines": "酷航",
+     "flight": "TR866",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-03-15%20through%202027-03-20%20nonstop"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-03-27",
+     "price": 9010,
      "airport": "NRT",
      "airlines": "台灣虎航",
      "flight": "IT200",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-04-24%20through%202027-04-29%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-03-22%20through%202027-03-27%20nonstop"
     },
     {
-     "depart": "2027-05-08",
-     "return": "2027-05-13",
-     "price": 9281,
+     "depart": "2027-03-29",
+     "return": "2027-04-03",
+     "price": 11402,
      "airport": "NRT",
      "airlines": "台灣虎航",
-     "flight": "IT202",
+     "flight": "IT200",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-05-08%20through%202027-05-13%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-03-29%20through%202027-04-03%20nonstop"
     },
     {
-     "depart": "2027-05-29",
-     "return": "2027-06-03",
-     "price": 9913,
+     "depart": "2027-04-05",
+     "return": "2027-04-10",
+     "price": 11903,
+     "airport": "NRT",
+     "airlines": "泰國獅航",
+     "flight": "SL394",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-04-05%20through%202027-04-10%20nonstop"
+    },
+    {
+     "depart": "2027-04-12",
+     "return": "2027-04-17",
+     "price": 9413,
      "airport": "HND",
      "airlines": "台灣虎航",
      "flight": "IT216",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20HND%20on%202027-05-29%20through%202027-06-03%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20HND%20on%202027-04-12%20through%202027-04-17%20nonstop"
+    },
+    {
+     "depart": "2027-04-19",
+     "return": "2027-04-24",
+     "price": 9402,
+     "airport": "NRT",
+     "airlines": "台灣虎航",
+     "flight": "IT202",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-04-19%20through%202027-04-24%20nonstop"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-01",
+     "price": 12049,
+     "airport": "NRT",
+     "airlines": "酷航",
+     "flight": "TR866",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-04-26%20through%202027-05-01%20nonstop"
+    },
+    {
+     "depart": "2027-05-03",
+     "return": "2027-05-08",
+     "price": 9787,
+     "airport": "NRT",
+     "airlines": "台灣虎航",
+     "flight": "IT200",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-05-03%20through%202027-05-08%20nonstop"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-15",
+     "price": 9305,
+     "airport": "NRT",
+     "airlines": "台灣虎航",
+     "flight": "IT202",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-05-10%20through%202027-05-15%20nonstop"
+    },
+    {
+     "depart": "2027-05-17",
+     "return": "2027-05-22",
+     "price": 8105,
+     "airport": "NRT",
+     "airlines": "酷航",
+     "flight": "TR866",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-05-17%20through%202027-05-22%20nonstop"
+    },
+    {
+     "depart": "2027-05-24",
+     "return": "2027-05-29",
+     "price": 8105,
+     "airport": "NRT",
+     "airlines": "酷航",
+     "flight": "TR866",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-05-24%20through%202027-05-29%20nonstop"
+    },
+    {
+     "depart": "2027-05-31",
+     "return": "2027-06-05",
+     "price": 8186,
+     "airport": "NRT",
+     "airlines": "台灣虎航",
+     "flight": "IT200",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-05-31%20through%202027-06-05%20nonstop"
+    },
+    {
+     "depart": "2027-06-07",
+     "return": "2027-06-12",
+     "price": 9313,
+     "airport": "HND",
+     "airlines": "台灣虎航",
+     "flight": "IT216",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20HND%20on%202027-06-07%20through%202027-06-12%20nonstop"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-19",
+     "price": 9113,
+     "airport": "HND",
+     "airlines": "台灣虎航",
+     "flight": "IT216",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20HND%20on%202027-06-14%20through%202027-06-19%20nonstop"
     }
    ]
   },
@@ -139,19 +323,19 @@
    ],
    "status": "ok",
    "source": "google",
-   "min": 7406,
+   "min": 7806,
    "best": {
-    "depart": "2027-05-29",
-    "return": "2027-06-03",
-    "price": 7406,
+    "depart": "2027-05-24",
+    "return": "2027-05-29",
+    "price": 7806,
     "airport": "KIX",
     "airlines": "台灣虎航",
     "flight": "IT212",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-05-29%20through%202027-06-03%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-05-24%20through%202027-05-29%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 7406,
+   "low30": 7406,
    "all_time_low": 7406,
    "ever_direct": true,
    "dropped": false,
@@ -159,258 +343,272 @@
     {
      "date": "2026-12-09",
      "min": 7406
+    },
+    {
+     "date": "2026-12-10",
+     "min": 7806
     }
    ],
    "samples": [
     {
-     "depart": "2026-12-19",
-     "return": "2026-12-24",
-     "price": 9558,
+     "depart": "2026-12-21",
+     "return": "2026-12-26",
+     "price": 14625,
      "airport": "KIX",
-     "airlines": "捷星日本航空",
-     "flight": "GK54",
+     "airlines": "亞洲航空",
+     "flight": "AK178",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202026-12-19%20through%202026-12-24%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202026-12-21%20through%202026-12-26%20nonstop"
     },
     {
-     "depart": "2026-12-26",
-     "return": "2026-12-31",
-     "price": 8648,
-     "airport": "KIX",
-     "airlines": "泰國獅航",
-     "flight": "SL396",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202026-12-26%20through%202026-12-31%20nonstop"
-    },
-    {
-     "depart": "2027-01-02",
-     "return": "2027-01-07",
-     "price": 8116,
+     "depart": "2026-12-28",
+     "return": "2027-01-02",
+     "price": 10586,
      "airport": "KIX",
      "airlines": "捷星日本航空",
      "flight": "GK50",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-01-02%20through%202027-01-07%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202026-12-28%20through%202027-01-02%20nonstop"
     },
     {
-     "depart": "2027-01-09",
-     "return": "2027-01-14",
-     "price": 8083,
-     "airport": "KIX",
-     "airlines": "捷星日本航空",
-     "flight": "GK54",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-01-09%20through%202027-01-14%20nonstop"
-    },
-    {
-     "depart": "2027-01-16",
-     "return": "2027-01-21",
-     "price": 9200,
-     "airport": "KIX",
-     "airlines": "捷星日本航空",
-     "flight": "GK54",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-01-16%20through%202027-01-21%20nonstop"
-    },
-    {
-     "depart": "2027-01-30",
-     "return": "2027-02-04",
-     "price": 13974,
-     "airport": "KIX",
-     "airlines": "捷星日本航空",
-     "flight": "GK54",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-01-30%20through%202027-02-04%20nonstop"
-    },
-    {
-     "depart": "2027-02-06",
-     "return": "2027-02-11",
-     "price": 15449,
-     "airport": "KIX",
-     "airlines": "捷星日本航空",
-     "flight": "GK54",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-02-06%20through%202027-02-11%20nonstop"
-    },
-    {
-     "depart": "2027-02-13",
-     "return": "2027-02-18",
-     "price": 8925,
+     "depart": "2027-01-04",
+     "return": "2027-01-09",
+     "price": 10750,
      "airport": "KIX",
      "airlines": "樂桃航空",
      "flight": "MM24",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-02-13%20through%202027-02-18%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-01-04%20through%202027-01-09%20nonstop"
     },
     {
-     "depart": "2027-02-20",
-     "return": "2027-02-25",
-     "price": 8236,
+     "depart": "2027-01-11",
+     "return": "2027-01-16",
+     "price": 9442,
      "airport": "KIX",
-     "airlines": "台灣虎航",
-     "flight": "IT212",
+     "airlines": "捷星日本航空",
+     "flight": "GK50",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-02-20%20through%202027-02-25%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-01-11%20through%202027-01-16%20nonstop"
     },
     {
-     "depart": "2027-02-27",
-     "return": "2027-03-04",
-     "price": 10903,
+     "depart": "2027-01-18",
+     "return": "2027-01-23",
+     "price": 9206,
+     "airport": "KIX",
+     "airlines": "捷星日本航空",
+     "flight": "GK54",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-01-18%20through%202027-01-23%20nonstop"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-01-30",
+     "price": 12869,
+     "airport": "KIX",
+     "airlines": "捷星日本航空",
+     "flight": "GK50",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-01-25%20through%202027-01-30%20nonstop"
+    },
+    {
+     "depart": "2027-02-01",
+     "return": "2027-02-06",
+     "price": 9450,
      "airport": "KIX",
      "airlines": "樂桃航空",
-     "flight": "MM24",
+     "flight": "MM28",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-02-27%20through%202027-03-04%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-02-01%20through%202027-02-06%20nonstop"
     },
     {
-     "depart": "2027-03-06",
-     "return": "2027-03-11",
-     "price": 9034,
+     "depart": "2027-02-08",
+     "return": "2027-02-13",
+     "price": 11641,
+     "airport": "KIX",
+     "airlines": "樂桃航空",
+     "flight": "MM28",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-02-08%20through%202027-02-13%20nonstop"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-20",
+     "price": 8636,
      "airport": "KIX",
      "airlines": "捷星日本航空",
      "flight": "GK54",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-03-06%20through%202027-03-11%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-02-15%20through%202027-02-20%20nonstop"
     },
     {
-     "depart": "2027-03-13",
-     "return": "2027-03-18",
-     "price": 8866,
+     "depart": "2027-02-22",
+     "return": "2027-02-27",
+     "price": 8599,
      "airport": "KIX",
-     "airlines": "捷星日本航空",
-     "flight": "GK54",
+     "airlines": "台灣虎航",
+     "flight": "IT210",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-03-13%20through%202027-03-18%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-02-22%20through%202027-02-27%20nonstop"
     },
     {
-     "depart": "2027-03-20",
-     "return": "2027-03-25",
-     "price": 9340,
-     "airport": "KIX",
-     "airlines": "泰國獅航",
-     "flight": "SL396",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-03-20%20through%202027-03-25%20nonstop"
-    },
-    {
-     "depart": "2027-03-27",
-     "return": "2027-04-01",
-     "price": 10257,
-     "airport": "KIX",
-     "airlines": "泰國獅航",
-     "flight": "SL396",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-03-27%20through%202027-04-01%20nonstop"
-    },
-    {
-     "depart": "2027-04-03",
-     "return": "2027-04-08",
-     "price": 18806,
+     "depart": "2027-03-01",
+     "return": "2027-03-06",
+     "price": 10006,
      "airport": "KIX",
      "airlines": "台灣虎航",
      "flight": "IT212",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-04-03%20through%202027-04-08%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-03-01%20through%202027-03-06%20nonstop"
     },
     {
-     "depart": "2027-04-10",
-     "return": "2027-04-15",
+     "depart": "2027-03-08",
+     "return": "2027-03-13",
+     "price": 10006,
+     "airport": "KIX",
+     "airlines": "台灣虎航",
+     "flight": "IT210",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-03-08%20through%202027-03-13%20nonstop"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-20",
+     "price": 9906,
+     "airport": "KIX",
+     "airlines": "捷星日本航空",
+     "flight": "GK54",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-03-15%20through%202027-03-20%20nonstop"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-03-27",
+     "price": 11105,
+     "airport": "KIX",
+     "airlines": "捷星日本航空",
+     "flight": "GK50",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-03-22%20through%202027-03-27%20nonstop"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-03",
+     "price": 12814,
+     "airport": "KIX",
+     "airlines": "捷星日本航空",
+     "flight": "GK50",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-03-29%20through%202027-04-03%20nonstop"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-10",
+     "price": 12902,
+     "airport": "KIX",
+     "airlines": "台灣虎航",
+     "flight": "IT212",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-04-05%20through%202027-04-10%20nonstop"
+    },
+    {
+     "depart": "2027-04-12",
+     "return": "2027-04-17",
+     "price": 9069,
+     "airport": "KIX",
+     "airlines": "台灣虎航",
+     "flight": "IT212",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-04-12%20through%202027-04-17%20nonstop"
+    },
+    {
+     "depart": "2027-04-19",
+     "return": "2027-04-24",
+     "price": 8206,
+     "airport": "KIX",
+     "airlines": "台灣虎航",
+     "flight": "IT212",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-04-19%20through%202027-04-24%20nonstop"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-01",
+     "price": 10606,
+     "airport": "KIX",
+     "airlines": "台灣虎航",
+     "flight": "IT212",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-04-26%20through%202027-05-01%20nonstop"
+    },
+    {
+     "depart": "2027-05-03",
+     "return": "2027-05-08",
+     "price": 8429,
+     "airport": "KIX",
+     "airlines": "捷星日本航空",
+     "flight": "GK50",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-05-03%20through%202027-05-08%20nonstop"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-15",
      "price": 8706,
      "airport": "KIX",
      "airlines": "台灣虎航",
      "flight": "IT212",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-04-10%20through%202027-04-15%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-05-10%20through%202027-05-15%20nonstop"
     },
     {
-     "depart": "2027-04-17",
-     "return": "2027-04-22",
+     "depart": "2027-05-17",
+     "return": "2027-05-22",
      "price": 8606,
      "airport": "KIX",
      "airlines": "台灣虎航",
      "flight": "IT212",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-04-17%20through%202027-04-22%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-05-17%20through%202027-05-22%20nonstop"
     },
     {
-     "depart": "2027-04-24",
-     "return": "2027-04-29",
-     "price": 9106,
-     "airport": "KIX",
-     "airlines": "台灣虎航",
-     "flight": "IT212",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-04-24%20through%202027-04-29%20nonstop"
-    },
-    {
-     "depart": "2027-05-01",
-     "return": "2027-05-06",
-     "price": 8406,
-     "airport": "KIX",
-     "airlines": "台灣虎航",
-     "flight": "IT212",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-05-01%20through%202027-05-06%20nonstop"
-    },
-    {
-     "depart": "2027-05-08",
-     "return": "2027-05-13",
-     "price": 8306,
-     "airport": "KIX",
-     "airlines": "台灣虎航",
-     "flight": "IT212",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-05-08%20through%202027-05-13%20nonstop"
-    },
-    {
-     "depart": "2027-05-15",
-     "return": "2027-05-20",
+     "depart": "2027-05-24",
+     "return": "2027-05-29",
      "price": 7806,
      "airport": "KIX",
      "airlines": "台灣虎航",
      "flight": "IT212",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-05-15%20through%202027-05-20%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-05-24%20through%202027-05-29%20nonstop"
     },
     {
-     "depart": "2027-05-22",
-     "return": "2027-05-27",
-     "price": 7506,
-     "airport": "KIX",
-     "airlines": "台灣虎航",
-     "flight": "IT212",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-05-22%20through%202027-05-27%20nonstop"
-    },
-    {
-     "depart": "2027-05-29",
-     "return": "2027-06-03",
-     "price": 7406,
-     "airport": "KIX",
-     "airlines": "台灣虎航",
-     "flight": "IT212",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-05-29%20through%202027-06-03%20nonstop"
-    },
-    {
-     "depart": "2027-06-05",
-     "return": "2027-06-10",
-     "price": 9840,
+     "depart": "2027-05-31",
+     "return": "2027-06-05",
+     "price": 7906,
      "airport": "KIX",
      "airlines": "台灣虎航",
      "flight": "IT210",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-06-05%20through%202027-06-10%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-05-31%20through%202027-06-05%20nonstop"
     },
     {
-     "depart": "2027-06-12",
-     "return": "2027-06-17",
-     "price": 8976,
+     "depart": "2027-06-07",
+     "return": "2027-06-12",
+     "price": 8607,
+     "airport": "KIX",
+     "airlines": "台灣虎航",
+     "flight": "IT212",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-06-07%20through%202027-06-12%20nonstop"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-19",
+     "price": 8313,
      "airport": "KIX",
      "airlines": "捷星日本航空",
      "flight": "GK50",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-06-12%20through%202027-06-17%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-06-14%20through%202027-06-19%20nonstop"
     }
    ]
   },
@@ -424,19 +622,19 @@
    ],
    "status": "ok",
    "source": "google",
-   "min": 8940,
+   "min": 9240,
    "best": {
-    "depart": "2026-12-26",
-    "return": "2026-12-31",
-    "price": 8940,
+    "depart": "2027-05-10",
+    "return": "2027-05-15",
+    "price": 9240,
     "airport": "NGO",
     "airlines": "樂桃航空",
     "flight": "MM724",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202026-12-26%20through%202026-12-31%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-05-10%20through%202027-05-15%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 8940,
+   "low30": 8940,
    "all_time_low": 8940,
    "ever_direct": true,
    "dropped": false,
@@ -444,268 +642,272 @@
     {
      "date": "2026-12-09",
      "min": 8940
+    },
+    {
+     "date": "2026-12-10",
+     "min": 9240
     }
    ],
    "samples": [
     {
-     "depart": "2026-12-19",
-     "return": "2026-12-24",
-     "price": 15432,
-     "airport": "NGO",
-     "airlines": "樂桃航空",
-     "flight": "MM724",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202026-12-19%20through%202026-12-24%20nonstop"
-    },
-    {
-     "depart": "2026-12-26",
-     "return": "2026-12-31",
-     "price": 8940,
-     "airport": "NGO",
-     "airlines": "樂桃航空",
-     "flight": "MM724",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202026-12-26%20through%202026-12-31%20nonstop"
-    },
-    {
-     "depart": "2027-01-02",
-     "return": "2027-01-07",
-     "price": 12720,
-     "airport": "NGO",
-     "airlines": "樂桃航空",
-     "flight": "MM724",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-01-02%20through%202027-01-07%20nonstop"
-    },
-    {
-     "depart": "2027-01-09",
-     "return": "2027-01-14",
-     "price": 11776,
-     "airport": "NGO",
-     "airlines": "中華航空",
-     "flight": "CI150",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-01-09%20through%202027-01-14%20nonstop"
-    },
-    {
-     "depart": "2027-01-16",
-     "return": "2027-01-21",
-     "price": 14920,
-     "airport": "NGO",
-     "airlines": "樂桃航空",
-     "flight": "MM724",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-01-16%20through%202027-01-21%20nonstop"
-    },
-    {
-     "depart": "2027-01-23",
-     "return": "2027-01-28",
-     "price": 18990,
-     "airport": "NGO",
-     "airlines": "樂桃航空",
-     "flight": "MM724",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-01-23%20through%202027-01-28%20nonstop"
-    },
-    {
-     "depart": "2027-01-30",
-     "return": "2027-02-04",
-     "price": 19000,
-     "airport": "NGO",
-     "airlines": "樂桃航空",
-     "flight": "MM724",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-01-30%20through%202027-02-04%20nonstop"
-    },
-    {
-     "depart": "2027-02-06",
-     "return": "2027-02-11",
-     "price": 27544,
-     "airport": "NGO",
-     "airlines": "中華航空",
-     "flight": "CI150",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-02-06%20through%202027-02-11%20nonstop"
-    },
-    {
-     "depart": "2027-02-13",
-     "return": "2027-02-18",
-     "price": 10991,
-     "airport": "NGO",
-     "airlines": "樂桃航空",
-     "flight": "MM724",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-02-13%20through%202027-02-18%20nonstop"
-    },
-    {
-     "depart": "2027-02-20",
-     "return": "2027-02-25",
-     "price": 12047,
+     "depart": "2026-12-21",
+     "return": "2026-12-26",
+     "price": 19234,
      "airport": "NGO",
      "airlines": "台灣虎航",
      "flight": "IT206",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-02-20%20through%202027-02-25%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202026-12-21%20through%202026-12-26%20nonstop"
     },
     {
-     "depart": "2027-02-27",
-     "return": "2027-03-04",
-     "price": 14709,
-     "airport": "NGO",
-     "airlines": "台灣虎航",
-     "flight": "IT206",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-02-27%20through%202027-03-04%20nonstop"
-    },
-    {
-     "depart": "2027-03-06",
-     "return": "2027-03-11",
-     "price": 11609,
-     "airport": "NGO",
-     "airlines": "台灣虎航",
-     "flight": "IT206",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-03-06%20through%202027-03-11%20nonstop"
-    },
-    {
-     "depart": "2027-03-13",
-     "return": "2027-03-18",
-     "price": 11709,
-     "airport": "NGO",
-     "airlines": "台灣虎航",
-     "flight": "IT206",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-03-13%20through%202027-03-18%20nonstop"
-    },
-    {
-     "depart": "2027-03-20",
-     "return": "2027-03-25",
-     "price": 10301,
-     "airport": "NGO",
-     "airlines": "台灣虎航",
-     "flight": "IT206",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-03-20%20through%202027-03-25%20nonstop"
-    },
-    {
-     "depart": "2027-03-27",
-     "return": "2027-04-01",
-     "price": 13076,
-     "airport": "NGO",
-     "airlines": "台灣虎航",
-     "flight": "IT206",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-03-27%20through%202027-04-01%20nonstop"
-    },
-    {
-     "depart": "2027-04-03",
-     "return": "2027-04-08",
-     "price": 19060,
-     "airport": "NGO",
-     "airlines": "樂桃航空",
-     "flight": "MM724",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-04-03%20through%202027-04-08%20nonstop"
-    },
-    {
-     "depart": "2027-04-10",
-     "return": "2027-04-15",
+     "depart": "2026-12-28",
+     "return": "2027-01-02",
      "price": 9640,
      "airport": "NGO",
      "airlines": "樂桃航空",
      "flight": "MM724",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-04-10%20through%202027-04-15%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202026-12-28%20through%202027-01-02%20nonstop"
     },
     {
-     "depart": "2027-04-17",
-     "return": "2027-04-22",
-     "price": 10060,
+     "depart": "2027-01-04",
+     "return": "2027-01-09",
+     "price": 11810,
      "airport": "NGO",
      "airlines": "樂桃航空",
      "flight": "MM724",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-04-17%20through%202027-04-22%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-01-04%20through%202027-01-09%20nonstop"
     },
     {
-     "depart": "2027-04-24",
-     "return": "2027-04-29",
-     "price": 10240,
-     "airport": "NGO",
-     "airlines": "樂桃航空",
-     "flight": "MM724",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-04-24%20through%202027-04-29%20nonstop"
-    },
-    {
-     "depart": "2027-05-01",
-     "return": "2027-05-06",
-     "price": 8940,
-     "airport": "NGO",
-     "airlines": "樂桃航空",
-     "flight": "MM724",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-05-01%20through%202027-05-06%20nonstop"
-    },
-    {
-     "depart": "2027-05-08",
-     "return": "2027-05-13",
-     "price": 11510,
-     "airport": "NGO",
-     "airlines": "樂桃航空",
-     "flight": "MM724",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-05-08%20through%202027-05-13%20nonstop"
-    },
-    {
-     "depart": "2027-05-15",
-     "return": "2027-05-20",
-     "price": 11010,
-     "airport": "NGO",
-     "airlines": "樂桃航空",
-     "flight": "MM724",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-05-15%20through%202027-05-20%20nonstop"
-    },
-    {
-     "depart": "2027-05-22",
-     "return": "2027-05-27",
-     "price": 10909,
+     "depart": "2027-01-11",
+     "return": "2027-01-16",
+     "price": 17109,
      "airport": "NGO",
      "airlines": "台灣虎航",
      "flight": "IT206",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-05-22%20through%202027-05-27%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-01-11%20through%202027-01-16%20nonstop"
     },
     {
-     "depart": "2027-05-29",
-     "return": "2027-06-03",
-     "price": 10809,
+     "depart": "2027-01-18",
+     "return": "2027-01-23",
+     "price": 14520,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-01-18%20through%202027-01-23%20nonstop"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-01-30",
+     "price": 19900,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-01-25%20through%202027-01-30%20nonstop"
+    },
+    {
+     "depart": "2027-02-01",
+     "return": "2027-02-06",
+     "price": 16909,
      "airport": "NGO",
      "airlines": "台灣虎航",
      "flight": "IT206",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-05-29%20through%202027-06-03%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-02-01%20through%202027-02-06%20nonstop"
     },
     {
-     "depart": "2027-06-05",
-     "return": "2027-06-10",
-     "price": 10060,
+     "depart": "2027-02-08",
+     "return": "2027-02-13",
+     "price": 18086,
+     "airport": "NGO",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-02-08%20through%202027-02-13%20nonstop"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-20",
+     "price": 11593,
      "airport": "NGO",
      "airlines": "樂桃航空",
      "flight": "MM724",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-06-05%20through%202027-06-10%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-02-15%20through%202027-02-20%20nonstop"
     },
     {
-     "depart": "2027-06-12",
-     "return": "2027-06-17",
-     "price": 9716,
+     "depart": "2027-02-22",
+     "return": "2027-02-27",
+     "price": 10660,
      "airport": "NGO",
      "airlines": "樂桃航空",
      "flight": "MM724",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-06-12%20through%202027-06-17%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-02-22%20through%202027-02-27%20nonstop"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-06",
+     "price": 12241,
+     "airport": "NGO",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-03-01%20through%202027-03-06%20nonstop"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-13",
+     "price": 11109,
+     "airport": "NGO",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-03-08%20through%202027-03-13%20nonstop"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-20",
+     "price": 12209,
+     "airport": "NGO",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-03-15%20through%202027-03-20%20nonstop"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-03-27",
+     "price": 12809,
+     "airport": "NGO",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-03-22%20through%202027-03-27%20nonstop"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-03",
+     "price": 10540,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-03-29%20through%202027-04-03%20nonstop"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-10",
+     "price": 12810,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-04-05%20through%202027-04-10%20nonstop"
+    },
+    {
+     "depart": "2027-04-12",
+     "return": "2027-04-17",
+     "price": 9540,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-04-12%20through%202027-04-17%20nonstop"
+    },
+    {
+     "depart": "2027-04-19",
+     "return": "2027-04-24",
+     "price": 9840,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-04-19%20through%202027-04-24%20nonstop"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-01",
+     "price": 12710,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-04-26%20through%202027-05-01%20nonstop"
+    },
+    {
+     "depart": "2027-05-03",
+     "return": "2027-05-08",
+     "price": 9940,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-05-03%20through%202027-05-08%20nonstop"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-15",
+     "price": 9240,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-05-10%20through%202027-05-15%20nonstop"
+    },
+    {
+     "depart": "2027-05-17",
+     "return": "2027-05-22",
+     "price": 9240,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-05-17%20through%202027-05-22%20nonstop"
+    },
+    {
+     "depart": "2027-05-24",
+     "return": "2027-05-29",
+     "price": 9240,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-05-24%20through%202027-05-29%20nonstop"
+    },
+    {
+     "depart": "2027-05-31",
+     "return": "2027-06-05",
+     "price": 9809,
+     "airport": "NGO",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-05-31%20through%202027-06-05%20nonstop"
+    },
+    {
+     "depart": "2027-06-07",
+     "return": "2027-06-12",
+     "price": 10509,
+     "airport": "NGO",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-06-07%20through%202027-06-12%20nonstop"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-19",
+     "price": 9240,
+     "airport": "NGO",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-06-14%20through%202027-06-19%20nonstop"
     }
    ]
   },
@@ -719,19 +921,19 @@
    ],
    "status": "ok",
    "source": "google",
-   "min": 8080,
+   "min": 8754,
    "best": {
-    "depart": "2027-01-02",
-    "return": "2027-01-07",
-    "price": 8080,
+    "depart": "2027-01-04",
+    "return": "2027-01-09",
+    "price": 8754,
     "airport": "FUK",
     "airlines": "台灣虎航",
-    "flight": "IT240",
+    "flight": "IT720",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-01-02%20through%202027-01-07%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-01-04%20through%202027-01-09%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 8080,
+   "low30": 8080,
    "all_time_low": 8080,
    "ever_direct": true,
    "dropped": false,
@@ -739,268 +941,272 @@
     {
      "date": "2026-12-09",
      "min": 8080
+    },
+    {
+     "date": "2026-12-10",
+     "min": 8754
     }
    ],
    "samples": [
     {
-     "depart": "2026-12-19",
-     "return": "2026-12-24",
-     "price": 11880,
+     "depart": "2026-12-21",
+     "return": "2026-12-26",
+     "price": 10380,
      "airport": "FUK",
      "airlines": "台灣虎航",
      "flight": "IT240",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202026-12-19%20through%202026-12-24%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202026-12-21%20through%202026-12-26%20nonstop"
     },
     {
-     "depart": "2026-12-26",
-     "return": "2026-12-31",
-     "price": 8180,
+     "depart": "2026-12-28",
+     "return": "2027-01-02",
+     "price": 9180,
      "airport": "FUK",
      "airlines": "台灣虎航",
      "flight": "IT240",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202026-12-26%20through%202026-12-31%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202026-12-28%20through%202027-01-02%20nonstop"
     },
     {
-     "depart": "2027-01-02",
-     "return": "2027-01-07",
-     "price": 8080,
+     "depart": "2027-01-04",
+     "return": "2027-01-09",
+     "price": 8754,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT720",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-01-04%20through%202027-01-09%20nonstop"
+    },
+    {
+     "depart": "2027-01-11",
+     "return": "2027-01-16",
+     "price": 10680,
      "airport": "FUK",
      "airlines": "台灣虎航",
      "flight": "IT240",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-01-02%20through%202027-01-07%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-01-11%20through%202027-01-16%20nonstop"
     },
     {
-     "depart": "2027-01-09",
-     "return": "2027-01-14",
-     "price": 8653,
-     "airport": "FUK",
-     "airlines": "亞洲航空",
-     "flight": "AK1510",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-01-09%20through%202027-01-14%20nonstop"
-    },
-    {
-     "depart": "2027-01-16",
-     "return": "2027-01-21",
-     "price": 10341,
-     "airport": "FUK",
-     "airlines": "亞洲航空",
-     "flight": "AK1510",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-01-16%20through%202027-01-21%20nonstop"
-    },
-    {
-     "depart": "2027-01-23",
-     "return": "2027-01-28",
-     "price": 17880,
+     "depart": "2027-01-18",
+     "return": "2027-01-23",
+     "price": 10680,
      "airport": "FUK",
      "airlines": "台灣虎航",
      "flight": "IT240",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-01-23%20through%202027-01-28%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-01-18%20through%202027-01-23%20nonstop"
     },
     {
-     "depart": "2027-01-30",
-     "return": "2027-02-04",
-     "price": 18080,
+     "depart": "2027-01-25",
+     "return": "2027-01-30",
+     "price": 15831,
      "airport": "FUK",
-     "airlines": "台灣虎航",
-     "flight": "IT240",
+     "airlines": "星宇航空",
+     "flight": "JX842",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-01-30%20through%202027-02-04%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-01-25%20through%202027-01-30%20nonstop"
     },
     {
-     "depart": "2027-02-06",
-     "return": "2027-02-11",
-     "price": 20780,
-     "airport": "FUK",
-     "airlines": "台灣虎航",
-     "flight": "IT240",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-02-06%20through%202027-02-11%20nonstop"
-    },
-    {
-     "depart": "2027-02-13",
-     "return": "2027-02-18",
-     "price": 9380,
-     "airport": "FUK",
-     "airlines": "台灣虎航",
-     "flight": "IT240",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-02-13%20through%202027-02-18%20nonstop"
-    },
-    {
-     "depart": "2027-02-20",
-     "return": "2027-02-25",
-     "price": 10780,
-     "airport": "FUK",
-     "airlines": "台灣虎航",
-     "flight": "IT240",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-02-20%20through%202027-02-25%20nonstop"
-    },
-    {
-     "depart": "2027-02-27",
-     "return": "2027-03-04",
-     "price": 14280,
-     "airport": "FUK",
-     "airlines": "台灣虎航",
-     "flight": "IT240",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-02-27%20through%202027-03-04%20nonstop"
-    },
-    {
-     "depart": "2027-03-06",
-     "return": "2027-03-11",
-     "price": 12680,
-     "airport": "FUK",
-     "airlines": "台灣虎航",
-     "flight": "IT240",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-03-06%20through%202027-03-11%20nonstop"
-    },
-    {
-     "depart": "2027-03-13",
-     "return": "2027-03-18",
-     "price": 12780,
-     "airport": "FUK",
-     "airlines": "台灣虎航",
-     "flight": "IT240",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-03-13%20through%202027-03-18%20nonstop"
-    },
-    {
-     "depart": "2027-03-20",
-     "return": "2027-03-25",
+     "depart": "2027-02-01",
+     "return": "2027-02-06",
      "price": 12880,
      "airport": "FUK",
      "airlines": "台灣虎航",
      "flight": "IT240",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-03-20%20through%202027-03-25%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-02-01%20through%202027-02-06%20nonstop"
     },
     {
-     "depart": "2027-03-27",
-     "return": "2027-04-01",
-     "price": 14417,
-     "airport": "FUK",
-     "airlines": "亞洲航空",
-     "flight": "AK1510",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-03-27%20through%202027-04-01%20nonstop"
-    },
-    {
-     "depart": "2027-04-03",
-     "return": "2027-04-08",
-     "price": 21761,
-     "airport": "FUK",
-     "airlines": "中華航空",
-     "flight": "CI128",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-04-03%20through%202027-04-08%20nonstop"
-    },
-    {
-     "depart": "2027-04-10",
-     "return": "2027-04-15",
-     "price": 11477,
-     "airport": "FUK",
-     "airlines": "亞洲航空",
-     "flight": "AK1510",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-04-10%20through%202027-04-15%20nonstop"
-    },
-    {
-     "depart": "2027-04-17",
-     "return": "2027-04-22",
-     "price": 11977,
-     "airport": "FUK",
-     "airlines": "亞洲航空",
-     "flight": "AK1510",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-04-17%20through%202027-04-22%20nonstop"
-    },
-    {
-     "depart": "2027-04-24",
-     "return": "2027-04-29",
-     "price": 12527,
+     "depart": "2027-02-08",
+     "return": "2027-02-13",
+     "price": 17690,
      "airport": "FUK",
      "airlines": "台灣虎航",
      "flight": "IT240",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-04-24%20through%202027-04-29%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-02-08%20through%202027-02-13%20nonstop"
     },
     {
-     "depart": "2027-05-01",
-     "return": "2027-05-06",
-     "price": 10980,
+     "depart": "2027-02-15",
+     "return": "2027-02-20",
+     "price": 9827,
      "airport": "FUK",
      "airlines": "台灣虎航",
      "flight": "IT240",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-05-01%20through%202027-05-06%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-02-15%20through%202027-02-20%20nonstop"
     },
     {
-     "depart": "2027-05-08",
-     "return": "2027-05-13",
-     "price": 10880,
-     "airport": "FUK",
-     "airlines": "台灣虎航",
-     "flight": "IT240",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-05-08%20through%202027-05-13%20nonstop"
-    },
-    {
-     "depart": "2027-05-15",
-     "return": "2027-05-20",
-     "price": 10780,
-     "airport": "FUK",
-     "airlines": "台灣虎航",
-     "flight": "IT240",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-05-15%20through%202027-05-20%20nonstop"
-    },
-    {
-     "depart": "2027-05-22",
-     "return": "2027-05-27",
-     "price": 10780,
-     "airport": "FUK",
-     "airlines": "台灣虎航",
-     "flight": "IT240",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-05-22%20through%202027-05-27%20nonstop"
-    },
-    {
-     "depart": "2027-05-29",
-     "return": "2027-06-03",
+     "depart": "2027-02-22",
+     "return": "2027-02-27",
      "price": 11280,
      "airport": "FUK",
      "airlines": "台灣虎航",
      "flight": "IT240",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-05-29%20through%202027-06-03%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-02-22%20through%202027-02-27%20nonstop"
     },
     {
-     "depart": "2027-06-05",
-     "return": "2027-06-10",
-     "price": 12577,
-     "airport": "FUK",
-     "airlines": "亞洲航空",
-     "flight": "AK1510",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-06-05%20through%202027-06-10%20nonstop"
-    },
-    {
-     "depart": "2027-06-12",
-     "return": "2027-06-17",
-     "price": 10880,
+     "depart": "2027-03-01",
+     "return": "2027-03-06",
+     "price": 13280,
      "airport": "FUK",
      "airlines": "台灣虎航",
      "flight": "IT240",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-06-12%20through%202027-06-17%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-03-01%20through%202027-03-06%20nonstop"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-13",
+     "price": 12937,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT720",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-03-08%20through%202027-03-13%20nonstop"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-20",
+     "price": 13258,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-03-15%20through%202027-03-20%20nonstop"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-03-27",
+     "price": 13380,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-03-22%20through%202027-03-27%20nonstop"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-03",
+     "price": 14099,
+     "airport": "FUK",
+     "airlines": "亞洲航空",
+     "flight": "AK1510",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-03-29%20through%202027-04-03%20nonstop"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-10",
+     "price": 17358,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT720",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-04-05%20through%202027-04-10%20nonstop"
+    },
+    {
+     "depart": "2027-04-12",
+     "return": "2027-04-17",
+     "price": 12380,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-04-12%20through%202027-04-17%20nonstop"
+    },
+    {
+     "depart": "2027-04-19",
+     "return": "2027-04-24",
+     "price": 12067,
+     "airport": "FUK",
+     "airlines": "亞洲航空",
+     "flight": "AK1510",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-04-19%20through%202027-04-24%20nonstop"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-01",
+     "price": 14177,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-04-26%20through%202027-05-01%20nonstop"
+    },
+    {
+     "depart": "2027-05-03",
+     "return": "2027-05-08",
+     "price": 10817,
+     "airport": "FUK",
+     "airlines": "亞洲航空",
+     "flight": "AK1510",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-05-03%20through%202027-05-08%20nonstop"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-15",
+     "price": 11480,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-05-10%20through%202027-05-15%20nonstop"
+    },
+    {
+     "depart": "2027-05-17",
+     "return": "2027-05-22",
+     "price": 10780,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-05-17%20through%202027-05-22%20nonstop"
+    },
+    {
+     "depart": "2027-05-24",
+     "return": "2027-05-29",
+     "price": 10780,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-05-24%20through%202027-05-29%20nonstop"
+    },
+    {
+     "depart": "2027-05-31",
+     "return": "2027-06-05",
+     "price": 9780,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-05-31%20through%202027-06-05%20nonstop"
+    },
+    {
+     "depart": "2027-06-07",
+     "return": "2027-06-12",
+     "price": 13180,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT720",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-06-07%20through%202027-06-12%20nonstop"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-19",
+     "price": 10280,
+     "airport": "FUK",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-06-14%20through%202027-06-19%20nonstop"
     }
    ]
   },
@@ -1014,288 +1220,292 @@
    ],
    "status": "ok",
    "source": "google",
-   "min": 10486,
+   "min": 10421,
    "best": {
-    "depart": "2027-03-27",
-    "return": "2027-04-01",
-    "price": 10486,
+    "depart": "2027-05-31",
+    "return": "2027-06-05",
+    "price": 10421,
     "airport": "CTS",
-    "airlines": "酷航",
-    "flight": "TR892",
+    "airlines": "台灣虎航",
+    "flight": "IT234",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-03-27%20through%202027-04-01%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-05-31%20through%202027-06-05%20nonstop"
    },
-   "prev": null,
-   "low30": null,
-   "all_time_low": 10486,
+   "prev": 10486,
+   "low30": 10486,
+   "all_time_low": 10421,
    "ever_direct": true,
    "dropped": false,
    "history": [
     {
      "date": "2026-12-09",
      "min": 10486
+    },
+    {
+     "date": "2026-12-10",
+     "min": 10421
     }
    ],
    "samples": [
     {
-     "depart": "2026-12-19",
-     "return": "2026-12-24",
-     "price": 14187,
+     "depart": "2026-12-21",
+     "return": "2026-12-26",
+     "price": 19346,
      "airport": "CTS",
      "airlines": "酷航",
      "flight": "TR892",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202026-12-19%20through%202026-12-24%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202026-12-21%20through%202026-12-26%20nonstop"
     },
     {
-     "depart": "2026-12-26",
-     "return": "2026-12-31",
-     "price": 11844,
+     "depart": "2026-12-28",
+     "return": "2027-01-02",
+     "price": 16375,
      "airport": "CTS",
      "airlines": "酷航",
      "flight": "TR892",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202026-12-26%20through%202026-12-31%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202026-12-28%20through%202027-01-02%20nonstop"
     },
     {
-     "depart": "2027-01-02",
-     "return": "2027-01-07",
-     "price": 11522,
-     "airport": "CTS",
-     "airlines": "泰國亞洲航空",
-     "flight": "FD242",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-01-02%20through%202027-01-07%20nonstop"
-    },
-    {
-     "depart": "2027-01-09",
-     "return": "2027-01-14",
-     "price": 13379,
+     "depart": "2027-01-04",
+     "return": "2027-01-09",
+     "price": 12586,
      "airport": "CTS",
      "airlines": "酷航",
      "flight": "TR892",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-01-09%20through%202027-01-14%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-01-04%20through%202027-01-09%20nonstop"
     },
     {
-     "depart": "2027-01-16",
-     "return": "2027-01-21",
-     "price": 16878,
+     "depart": "2027-01-11",
+     "return": "2027-01-16",
+     "price": 12075,
      "airport": "CTS",
      "airlines": "酷航",
      "flight": "TR892",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-01-16%20through%202027-01-21%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-01-11%20through%202027-01-16%20nonstop"
     },
     {
-     "depart": "2027-01-23",
-     "return": "2027-01-28",
-     "price": 23053,
+     "depart": "2027-01-18",
+     "return": "2027-01-23",
+     "price": 15710,
      "airport": "CTS",
      "airlines": "酷航",
      "flight": "TR892",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-01-23%20through%202027-01-28%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-01-18%20through%202027-01-23%20nonstop"
     },
     {
-     "depart": "2027-01-30",
-     "return": "2027-02-04",
-     "price": 23490,
+     "depart": "2027-01-25",
+     "return": "2027-01-30",
+     "price": 18470,
      "airport": "CTS",
      "airlines": "酷航",
      "flight": "TR892",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-01-30%20through%202027-02-04%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-01-25%20through%202027-01-30%20nonstop"
     },
     {
-     "depart": "2027-02-06",
-     "return": "2027-02-11",
-     "price": 22525,
+     "depart": "2027-02-01",
+     "return": "2027-02-06",
+     "price": 12254,
      "airport": "CTS",
      "airlines": "酷航",
      "flight": "TR892",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-02-06%20through%202027-02-11%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-02-01%20through%202027-02-06%20nonstop"
     },
     {
-     "depart": "2027-02-13",
-     "return": "2027-02-18",
-     "price": 15171,
+     "depart": "2027-02-08",
+     "return": "2027-02-13",
+     "price": 23996,
      "airport": "CTS",
      "airlines": "酷航",
      "flight": "TR892",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-02-13%20through%202027-02-18%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-02-08%20through%202027-02-13%20nonstop"
     },
     {
-     "depart": "2027-02-20",
-     "return": "2027-02-25",
-     "price": 14577,
+     "depart": "2027-02-15",
+     "return": "2027-02-20",
+     "price": 16629,
      "airport": "CTS",
      "airlines": "酷航",
      "flight": "TR892",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-02-20%20through%202027-02-25%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-02-15%20through%202027-02-20%20nonstop"
     },
     {
-     "depart": "2027-02-27",
-     "return": "2027-03-04",
-     "price": 18511,
+     "depart": "2027-02-22",
+     "return": "2027-02-27",
+     "price": 16109,
+     "airport": "CTS",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-02-22%20through%202027-02-27%20nonstop"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-06",
+     "price": 16628,
      "airport": "CTS",
      "airlines": "酷航",
      "flight": "TR892",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-02-27%20through%202027-03-04%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-03-01%20through%202027-03-06%20nonstop"
     },
     {
-     "depart": "2027-03-06",
-     "return": "2027-03-11",
-     "price": 15890,
+     "depart": "2027-03-08",
+     "return": "2027-03-13",
+     "price": 13476,
      "airport": "CTS",
      "airlines": "酷航",
      "flight": "TR892",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-03-06%20through%202027-03-11%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-03-08%20through%202027-03-13%20nonstop"
     },
     {
-     "depart": "2027-03-13",
-     "return": "2027-03-18",
-     "price": 15434,
+     "depart": "2027-03-15",
+     "return": "2027-03-20",
+     "price": 12486,
      "airport": "CTS",
      "airlines": "酷航",
      "flight": "TR892",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-03-13%20through%202027-03-18%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-03-15%20through%202027-03-20%20nonstop"
     },
     {
-     "depart": "2027-03-20",
-     "return": "2027-03-25",
-     "price": 13113,
-     "airport": "CTS",
-     "airlines": "泰國亞洲航空",
-     "flight": "FD242",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-03-20%20through%202027-03-25%20nonstop"
-    },
-    {
-     "depart": "2027-03-27",
-     "return": "2027-04-01",
-     "price": 10486,
+     "depart": "2027-03-22",
+     "return": "2027-03-27",
+     "price": 11028,
      "airport": "CTS",
      "airlines": "酷航",
      "flight": "TR892",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-03-27%20through%202027-04-01%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-03-22%20through%202027-03-27%20nonstop"
     },
     {
-     "depart": "2027-04-03",
-     "return": "2027-04-08",
-     "price": 19513,
+     "depart": "2027-03-29",
+     "return": "2027-04-03",
+     "price": 12809,
      "airport": "CTS",
-     "airlines": "酷航",
-     "flight": "TR892",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-04-03%20through%202027-04-08%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-03-29%20through%202027-04-03%20nonstop"
     },
     {
-     "depart": "2027-04-10",
-     "return": "2027-04-15",
+     "depart": "2027-04-05",
+     "return": "2027-04-10",
+     "price": 14733,
+     "airport": "CTS",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-04-05%20through%202027-04-10%20nonstop"
+    },
+    {
+     "depart": "2027-04-12",
+     "return": "2027-04-17",
+     "price": 11209,
+     "airport": "CTS",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-04-12%20through%202027-04-17%20nonstop"
+    },
+    {
+     "depart": "2027-04-19",
+     "return": "2027-04-24",
+     "price": 12609,
+     "airport": "CTS",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-04-19%20through%202027-04-24%20nonstop"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-01",
+     "price": 14409,
+     "airport": "CTS",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-04-26%20through%202027-05-01%20nonstop"
+    },
+    {
+     "depart": "2027-05-03",
+     "return": "2027-05-08",
+     "price": 10809,
+     "airport": "CTS",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-05-03%20through%202027-05-08%20nonstop"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-15",
+     "price": 10521,
+     "airport": "CTS",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-05-10%20through%202027-05-15%20nonstop"
+    },
+    {
+     "depart": "2027-05-17",
+     "return": "2027-05-22",
+     "price": 11209,
+     "airport": "CTS",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-05-17%20through%202027-05-22%20nonstop"
+    },
+    {
+     "depart": "2027-05-24",
+     "return": "2027-05-29",
+     "price": 11209,
+     "airport": "CTS",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-05-24%20through%202027-05-29%20nonstop"
+    },
+    {
+     "depart": "2027-05-31",
+     "return": "2027-06-05",
+     "price": 10421,
+     "airport": "CTS",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-05-31%20through%202027-06-05%20nonstop"
+    },
+    {
+     "depart": "2027-06-07",
+     "return": "2027-06-12",
+     "price": 12809,
+     "airport": "CTS",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-06-07%20through%202027-06-12%20nonstop"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-19",
      "price": 12109,
      "airport": "CTS",
      "airlines": "台灣虎航",
      "flight": "IT234",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-04-10%20through%202027-04-15%20nonstop"
-    },
-    {
-     "depart": "2027-04-17",
-     "return": "2027-04-22",
-     "price": 13237,
-     "airport": "CTS",
-     "airlines": "酷航",
-     "flight": "TR892",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-04-17%20through%202027-04-22%20nonstop"
-    },
-    {
-     "depart": "2027-04-24",
-     "return": "2027-04-29",
-     "price": 14209,
-     "airport": "CTS",
-     "airlines": "台灣虎航",
-     "flight": "IT234",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-04-24%20through%202027-04-29%20nonstop"
-    },
-    {
-     "depart": "2027-05-01",
-     "return": "2027-05-06",
-     "price": 11724,
-     "airport": "CTS",
-     "airlines": "酷航",
-     "flight": "TR892",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-05-01%20through%202027-05-06%20nonstop"
-    },
-    {
-     "depart": "2027-05-08",
-     "return": "2027-05-13",
-     "price": 11313,
-     "airport": "CTS",
-     "airlines": "台灣虎航",
-     "flight": "IT234",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-05-08%20through%202027-05-13%20nonstop"
-    },
-    {
-     "depart": "2027-05-15",
-     "return": "2027-05-20",
-     "price": 11119,
-     "airport": "CTS",
-     "airlines": "酷航",
-     "flight": "TR892",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-05-15%20through%202027-05-20%20nonstop"
-    },
-    {
-     "depart": "2027-05-22",
-     "return": "2027-05-27",
-     "price": 11213,
-     "airport": "CTS",
-     "airlines": "台灣虎航",
-     "flight": "IT234",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-05-22%20through%202027-05-27%20nonstop"
-    },
-    {
-     "depart": "2027-05-29",
-     "return": "2027-06-03",
-     "price": 11213,
-     "airport": "CTS",
-     "airlines": "台灣虎航",
-     "flight": "IT234",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-05-29%20through%202027-06-03%20nonstop"
-    },
-    {
-     "depart": "2027-06-05",
-     "return": "2027-06-10",
-     "price": 12394,
-     "airport": "CTS",
-     "airlines": "酷航",
-     "flight": "TR892",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-06-05%20through%202027-06-10%20nonstop"
-    },
-    {
-     "depart": "2027-06-12",
-     "return": "2027-06-17",
-     "price": 11621,
-     "airport": "CTS",
-     "airlines": "酷航",
-     "flight": "TR892",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-06-12%20through%202027-06-17%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-06-14%20through%202027-06-19%20nonstop"
     }
    ]
   },
@@ -1309,19 +1519,19 @@
    ],
    "status": "ok",
    "source": "google",
-   "min": 4714,
+   "min": 5114,
    "best": {
-    "depart": "2027-01-09",
-    "return": "2027-01-14",
-    "price": 4714,
+    "depart": "2027-01-11",
+    "return": "2027-01-16",
+    "price": 5114,
     "airport": "OKA",
     "airlines": "台灣虎航",
     "flight": "IT232",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-09%20through%202027-01-14%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-11%20through%202027-01-16%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 4714,
+   "low30": 4714,
    "all_time_low": 4714,
    "ever_direct": true,
    "dropped": false,
@@ -1329,258 +1539,272 @@
     {
      "date": "2026-12-09",
      "min": 4714
+    },
+    {
+     "date": "2026-12-10",
+     "min": 5114
     }
    ],
    "samples": [
     {
-     "depart": "2026-12-19",
-     "return": "2026-12-24",
+     "depart": "2026-12-21",
+     "return": "2026-12-26",
+     "price": 6714,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202026-12-21%20through%202026-12-26%20nonstop"
+    },
+    {
+     "depart": "2026-12-28",
+     "return": "2027-01-02",
      "price": 6290,
      "airport": "OKA",
      "airlines": "樂桃航空",
-     "flight": "MM926",
+     "flight": "MM930",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202026-12-19%20through%202026-12-24%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202026-12-28%20through%202027-01-02%20nonstop"
     },
     {
-     "depart": "2026-12-26",
-     "return": "2026-12-31",
-     "price": 5590,
+     "depart": "2027-01-04",
+     "return": "2027-01-09",
+     "price": 5214,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT230",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-04%20through%202027-01-09%20nonstop"
+    },
+    {
+     "depart": "2027-01-11",
+     "return": "2027-01-16",
+     "price": 5114,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-11%20through%202027-01-16%20nonstop"
+    },
+    {
+     "depart": "2027-01-18",
+     "return": "2027-01-23",
+     "price": 5514,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT230",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-18%20through%202027-01-23%20nonstop"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-01-30",
+     "price": 8890,
      "airport": "OKA",
      "airlines": "樂桃航空",
-     "flight": "MM926",
+     "flight": "MM930",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202026-12-26%20through%202026-12-31%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-25%20through%202027-01-30%20nonstop"
     },
     {
-     "depart": "2027-01-02",
-     "return": "2027-01-07",
+     "depart": "2027-02-01",
+     "return": "2027-02-06",
+     "price": 6590,
+     "airport": "OKA",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-02-01%20through%202027-02-06%20nonstop"
+    },
+    {
+     "depart": "2027-02-08",
+     "return": "2027-02-13",
+     "price": 8390,
+     "airport": "OKA",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-02-08%20through%202027-02-13%20nonstop"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-20",
      "price": 5214,
      "airport": "OKA",
      "airlines": "台灣虎航",
      "flight": "IT232",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-02%20through%202027-01-07%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-02-15%20through%202027-02-20%20nonstop"
     },
     {
-     "depart": "2027-01-09",
-     "return": "2027-01-14",
-     "price": 4714,
+     "depart": "2027-02-22",
+     "return": "2027-02-27",
+     "price": 5214,
      "airport": "OKA",
      "airlines": "台灣虎航",
      "flight": "IT232",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-09%20through%202027-01-14%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-02-22%20through%202027-02-27%20nonstop"
     },
     {
-     "depart": "2027-01-16",
-     "return": "2027-01-21",
+     "depart": "2027-03-01",
+     "return": "2027-03-06",
+     "price": 5590,
+     "airport": "OKA",
+     "airlines": "樂桃航空",
+     "flight": "MM926",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-03-01%20through%202027-03-06%20nonstop"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-13",
      "price": 5514,
      "airport": "OKA",
      "airlines": "台灣虎航",
      "flight": "IT232",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-16%20through%202027-01-21%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-03-08%20through%202027-03-13%20nonstop"
     },
     {
-     "depart": "2027-01-23",
-     "return": "2027-01-28",
-     "price": 9414,
+     "depart": "2027-03-15",
+     "return": "2027-03-20",
+     "price": 6514,
      "airport": "OKA",
      "airlines": "台灣虎航",
      "flight": "IT232",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-23%20through%202027-01-28%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-03-15%20through%202027-03-20%20nonstop"
     },
     {
-     "depart": "2027-02-06",
-     "return": "2027-02-11",
-     "price": 12370,
-     "airport": "OKA",
-     "airlines": "樂桃航空",
-     "flight": "MM930",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-02-06%20through%202027-02-11%20nonstop"
-    },
-    {
-     "depart": "2027-02-13",
-     "return": "2027-02-18",
-     "price": 5590,
-     "airport": "OKA",
-     "airlines": "樂桃航空",
-     "flight": "MM926",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-02-13%20through%202027-02-18%20nonstop"
-    },
-    {
-     "depart": "2027-02-20",
-     "return": "2027-02-25",
-     "price": 5214,
+     "depart": "2027-03-22",
+     "return": "2027-03-27",
+     "price": 5714,
      "airport": "OKA",
      "airlines": "台灣虎航",
      "flight": "IT232",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-02-20%20through%202027-02-25%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-03-22%20through%202027-03-27%20nonstop"
     },
     {
-     "depart": "2027-02-27",
-     "return": "2027-03-04",
+     "depart": "2027-03-29",
+     "return": "2027-04-03",
+     "price": 6291,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-03-29%20through%202027-04-03%20nonstop"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-10",
+     "price": 7191,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-04-05%20through%202027-04-10%20nonstop"
+    },
+    {
+     "depart": "2027-04-12",
+     "return": "2027-04-17",
+     "price": 6704,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-04-12%20through%202027-04-17%20nonstop"
+    },
+    {
+     "depart": "2027-04-19",
+     "return": "2027-04-24",
+     "price": 6222,
+     "airport": "OKA",
+     "airlines": "泰國獅航",
+     "flight": "SL380",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-04-19%20through%202027-04-24%20nonstop"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-01",
+     "price": 6822,
+     "airport": "OKA",
+     "airlines": "泰國獅航",
+     "flight": "SL380",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-04-26%20through%202027-05-01%20nonstop"
+    },
+    {
+     "depart": "2027-05-03",
+     "return": "2027-05-08",
+     "price": 6291,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-05-03%20through%202027-05-08%20nonstop"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-15",
+     "price": 6291,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-05-10%20through%202027-05-15%20nonstop"
+    },
+    {
+     "depart": "2027-05-17",
+     "return": "2027-05-22",
+     "price": 6190,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-05-17%20through%202027-05-22%20nonstop"
+    },
+    {
+     "depart": "2027-05-24",
+     "return": "2027-05-29",
+     "price": 6190,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-05-24%20through%202027-05-29%20nonstop"
+    },
+    {
+     "depart": "2027-05-31",
+     "return": "2027-06-05",
+     "price": 6190,
+     "airport": "OKA",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-05-31%20through%202027-06-05%20nonstop"
+    },
+    {
+     "depart": "2027-06-07",
+     "return": "2027-06-12",
      "price": 6290,
      "airport": "OKA",
-     "airlines": "樂桃航空",
-     "flight": "MM930",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-02-27%20through%202027-03-04%20nonstop"
-    },
-    {
-     "depart": "2027-03-06",
-     "return": "2027-03-11",
-     "price": 5590,
-     "airport": "OKA",
-     "airlines": "樂桃航空",
-     "flight": "MM926",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-03-06%20through%202027-03-11%20nonstop"
-    },
-    {
-     "depart": "2027-03-13",
-     "return": "2027-03-18",
-     "price": 5590,
-     "airport": "OKA",
-     "airlines": "樂桃航空",
-     "flight": "MM930",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-03-13%20through%202027-03-18%20nonstop"
-    },
-    {
-     "depart": "2027-03-20",
-     "return": "2027-03-25",
-     "price": 5590,
-     "airport": "OKA",
-     "airlines": "樂桃航空",
-     "flight": "MM930",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-03-20%20through%202027-03-25%20nonstop"
-    },
-    {
-     "depart": "2027-03-27",
-     "return": "2027-04-01",
-     "price": 5590,
-     "airport": "OKA",
-     "airlines": "樂桃航空",
-     "flight": "MM926",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-03-27%20through%202027-04-01%20nonstop"
-    },
-    {
-     "depart": "2027-04-03",
-     "return": "2027-04-08",
-     "price": 11886,
-     "airport": "OKA",
      "airlines": "台灣虎航",
      "flight": "IT232",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-04-03%20through%202027-04-08%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-06-07%20through%202027-06-12%20nonstop"
     },
     {
-     "depart": "2027-04-10",
-     "return": "2027-04-15",
-     "price": 6205,
+     "depart": "2027-06-14",
+     "return": "2027-06-19",
+     "price": 6422,
      "airport": "OKA",
      "airlines": "泰國獅航",
-     "flight": "SL382",
+     "flight": "SL380",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-04-10%20through%202027-04-15%20nonstop"
-    },
-    {
-     "depart": "2027-04-17",
-     "return": "2027-04-22",
-     "price": 6705,
-     "airport": "OKA",
-     "airlines": "泰國獅航",
-     "flight": "SL382",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-04-17%20through%202027-04-22%20nonstop"
-    },
-    {
-     "depart": "2027-04-24",
-     "return": "2027-04-29",
-     "price": 6814,
-     "airport": "OKA",
-     "airlines": "台灣虎航",
-     "flight": "IT232",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-04-24%20through%202027-04-29%20nonstop"
-    },
-    {
-     "depart": "2027-05-01",
-     "return": "2027-05-06",
-     "price": 7105,
-     "airport": "OKA",
-     "airlines": "泰國獅航",
-     "flight": "SL382",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-05-01%20through%202027-05-06%20nonstop"
-    },
-    {
-     "depart": "2027-05-08",
-     "return": "2027-05-13",
-     "price": 6814,
-     "airport": "OKA",
-     "airlines": "台灣虎航",
-     "flight": "IT232",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-05-08%20through%202027-05-13%20nonstop"
-    },
-    {
-     "depart": "2027-05-15",
-     "return": "2027-05-20",
-     "price": 7214,
-     "airport": "OKA",
-     "airlines": "台灣虎航",
-     "flight": "IT232",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-05-15%20through%202027-05-20%20nonstop"
-    },
-    {
-     "depart": "2027-05-22",
-     "return": "2027-05-27",
-     "price": 7214,
-     "airport": "OKA",
-     "airlines": "台灣虎航",
-     "flight": "IT232",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-05-22%20through%202027-05-27%20nonstop"
-    },
-    {
-     "depart": "2027-05-29",
-     "return": "2027-06-03",
-     "price": 7214,
-     "airport": "OKA",
-     "airlines": "台灣虎航",
-     "flight": "IT232",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-05-29%20through%202027-06-03%20nonstop"
-    },
-    {
-     "depart": "2027-06-05",
-     "return": "2027-06-10",
-     "price": 7105,
-     "airport": "OKA",
-     "airlines": "泰國獅航",
-     "flight": "SL382",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-06-05%20through%202027-06-10%20nonstop"
-    },
-    {
-     "depart": "2027-06-12",
-     "return": "2027-06-17",
-     "price": 6414,
-     "airport": "OKA",
-     "airlines": "台灣虎航",
-     "flight": "IT232",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-06-12%20through%202027-06-17%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-06-14%20through%202027-06-19%20nonstop"
     }
    ]
   },
@@ -1595,288 +1819,292 @@
    ],
    "status": "ok",
    "source": "google",
-   "min": 5134,
+   "min": 5034,
    "best": {
-    "depart": "2027-06-12",
-    "return": "2027-06-17",
-    "price": 5134,
+    "depart": "2027-06-14",
+    "return": "2027-06-19",
+    "price": 5034,
     "airport": "ICN",
     "airlines": "台灣虎航",
     "flight": "IT602",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-06-12%20through%202027-06-17%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-06-14%20through%202027-06-19%20nonstop"
    },
-   "prev": null,
-   "low30": null,
-   "all_time_low": 5134,
+   "prev": 5134,
+   "low30": 5134,
+   "all_time_low": 5034,
    "ever_direct": true,
    "dropped": false,
    "history": [
     {
      "date": "2026-12-09",
      "min": 5134
+    },
+    {
+     "date": "2026-12-10",
+     "min": 5034
     }
    ],
    "samples": [
     {
-     "depart": "2026-12-19",
-     "return": "2026-12-24",
-     "price": 10853,
+     "depart": "2026-12-21",
+     "return": "2026-12-26",
+     "price": 12566,
      "airport": "ICN",
      "airlines": "酷航",
      "flight": "TR872",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202026-12-19%20through%202026-12-24%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202026-12-21%20through%202026-12-26%20nonstop"
     },
     {
-     "depart": "2026-12-26",
-     "return": "2026-12-31",
-     "price": 10070,
-     "airport": "ICN",
-     "airlines": "酷航",
-     "flight": "TR872",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202026-12-26%20through%202026-12-31%20nonstop"
-    },
-    {
-     "depart": "2027-01-02",
-     "return": "2027-01-07",
-     "price": 10070,
-     "airport": "ICN",
-     "airlines": "酷航",
-     "flight": "TR872",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-01-02%20through%202027-01-07%20nonstop"
-    },
-    {
-     "depart": "2027-01-09",
-     "return": "2027-01-14",
-     "price": 10070,
-     "airport": "ICN",
-     "airlines": "酷航",
-     "flight": "TR872",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-01-09%20through%202027-01-14%20nonstop"
-    },
-    {
-     "depart": "2027-01-16",
-     "return": "2027-01-21",
-     "price": 10480,
-     "airport": "ICN",
-     "airlines": "酷航",
-     "flight": "TR872",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-01-16%20through%202027-01-21%20nonstop"
-    },
-    {
-     "depart": "2027-01-23",
-     "return": "2027-01-28",
-     "price": 14334,
+     "depart": "2026-12-28",
+     "return": "2027-01-02",
+     "price": 11434,
      "airport": "ICN",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-01-23%20through%202027-01-28%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202026-12-28%20through%202027-01-02%20nonstop"
     },
     {
-     "depart": "2027-01-30",
-     "return": "2027-02-04",
-     "price": 12189,
+     "depart": "2027-01-04",
+     "return": "2027-01-09",
+     "price": 10151,
      "airport": "ICN",
-     "airlines": "台灣虎航",
-     "flight": "IT602",
+     "airlines": "大韓航空",
+     "flight": "KE2030",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-01-30%20through%202027-02-04%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-01-04%20through%202027-01-09%20nonstop"
     },
     {
-     "depart": "2027-02-06",
-     "return": "2027-02-11",
-     "price": 11039,
-     "airport": "ICN",
-     "airlines": "台灣虎航",
-     "flight": "IT602",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-02-06%20through%202027-02-11%20nonstop"
-    },
-    {
-     "depart": "2027-02-13",
-     "return": "2027-02-18",
-     "price": 7466,
+     "depart": "2027-01-11",
+     "return": "2027-01-16",
+     "price": 9659,
      "airport": "ICN",
      "airlines": "酷航",
      "flight": "TR872",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-02-13%20through%202027-02-18%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-01-11%20through%202027-01-16%20nonstop"
     },
     {
-     "depart": "2027-02-20",
-     "return": "2027-02-25",
+     "depart": "2027-01-18",
+     "return": "2027-01-23",
+     "price": 10734,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-01-18%20through%202027-01-23%20nonstop"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-01-30",
+     "price": 14034,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-01-25%20through%202027-01-30%20nonstop"
+    },
+    {
+     "depart": "2027-02-01",
+     "return": "2027-02-06",
+     "price": 9287,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-02-01%20through%202027-02-06%20nonstop"
+    },
+    {
+     "depart": "2027-02-08",
+     "return": "2027-02-13",
+     "price": 11234,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-02-08%20through%202027-02-13%20nonstop"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-20",
+     "price": 7056,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-02-15%20through%202027-02-20%20nonstop"
+    },
+    {
+     "depart": "2027-02-22",
+     "return": "2027-02-27",
+     "price": 7531,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-02-22%20through%202027-02-27%20nonstop"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-06",
+     "price": 9231,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-03-01%20through%202027-03-06%20nonstop"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-13",
+     "price": 7055,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-03-08%20through%202027-03-13%20nonstop"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-20",
+     "price": 7055,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-03-15%20through%202027-03-20%20nonstop"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-03-27",
+     "price": 7055,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-03-22%20through%202027-03-27%20nonstop"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-03",
+     "price": 7148,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-03-29%20through%202027-04-03%20nonstop"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-10",
      "price": 7534,
      "airport": "ICN",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-02-20%20through%202027-02-25%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-04-05%20through%202027-04-10%20nonstop"
     },
     {
-     "depart": "2027-02-27",
-     "return": "2027-03-04",
-     "price": 6534,
+     "depart": "2027-04-12",
+     "return": "2027-04-17",
+     "price": 5934,
      "airport": "ICN",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-02-27%20through%202027-03-04%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-04-12%20through%202027-04-17%20nonstop"
     },
     {
-     "depart": "2027-03-06",
-     "return": "2027-03-11",
-     "price": 6491,
-     "airport": "ICN",
-     "airlines": "酷航",
-     "flight": "TR872",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-03-06%20through%202027-03-11%20nonstop"
-    },
-    {
-     "depart": "2027-03-13",
-     "return": "2027-03-18",
-     "price": 7055,
-     "airport": "ICN",
-     "airlines": "酷航",
-     "flight": "TR872",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-03-13%20through%202027-03-18%20nonstop"
-    },
-    {
-     "depart": "2027-03-20",
-     "return": "2027-03-25",
-     "price": 7055,
-     "airport": "ICN",
-     "airlines": "酷航",
-     "flight": "TR872",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-03-20%20through%202027-03-25%20nonstop"
-    },
-    {
-     "depart": "2027-03-27",
-     "return": "2027-04-01",
-     "price": 6464,
-     "airport": "ICN",
-     "airlines": "酷航",
-     "flight": "TR872",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-03-27%20through%202027-04-01%20nonstop"
-    },
-    {
-     "depart": "2027-04-03",
-     "return": "2027-04-08",
-     "price": 10834,
-     "airport": "ICN",
-     "airlines": "台灣虎航",
-     "flight": "IT602",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-04-03%20through%202027-04-08%20nonstop"
-    },
-    {
-     "depart": "2027-04-10",
-     "return": "2027-04-15",
-     "price": 6134,
-     "airport": "ICN",
-     "airlines": "台灣虎航",
-     "flight": "IT602",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-04-10%20through%202027-04-15%20nonstop"
-    },
-    {
-     "depart": "2027-04-17",
-     "return": "2027-04-22",
-     "price": 6014,
-     "airport": "ICN",
-     "airlines": "酷航",
-     "flight": "TR872",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-04-17%20through%202027-04-22%20nonstop"
-    },
-    {
-     "depart": "2027-04-24",
-     "return": "2027-04-29",
-     "price": 7234,
-     "airport": "ICN",
-     "airlines": "台灣虎航",
-     "flight": "IT602",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-04-24%20through%202027-04-29%20nonstop"
-    },
-    {
-     "depart": "2027-05-01",
-     "return": "2027-05-06",
-     "price": 5735,
-     "airport": "ICN",
-     "airlines": "酷航",
-     "flight": "TR872",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-05-01%20through%202027-05-06%20nonstop"
-    },
-    {
-     "depart": "2027-05-08",
-     "return": "2027-05-13",
+     "depart": "2027-04-19",
+     "return": "2027-04-24",
      "price": 6834,
      "airport": "ICN",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-05-08%20through%202027-05-13%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-04-19%20through%202027-04-24%20nonstop"
     },
     {
-     "depart": "2027-05-15",
-     "return": "2027-05-20",
-     "price": 5634,
+     "depart": "2027-04-26",
+     "return": "2027-05-01",
+     "price": 8093,
      "airport": "ICN",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-05-15%20through%202027-05-20%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-04-26%20through%202027-05-01%20nonstop"
     },
     {
-     "depart": "2027-05-22",
-     "return": "2027-05-27",
+     "depart": "2027-05-03",
+     "return": "2027-05-08",
+     "price": 6491,
+     "airport": "ICN",
+     "airlines": "酷航",
+     "flight": "TR872",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-05-03%20through%202027-05-08%20nonstop"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-15",
      "price": 5534,
      "airport": "ICN",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-05-22%20through%202027-05-27%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-05-10%20through%202027-05-15%20nonstop"
     },
     {
-     "depart": "2027-05-29",
-     "return": "2027-06-03",
+     "depart": "2027-05-17",
+     "return": "2027-05-22",
+     "price": 5534,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-05-17%20through%202027-05-22%20nonstop"
+    },
+    {
+     "depart": "2027-05-24",
+     "return": "2027-05-29",
      "price": 5234,
      "airport": "ICN",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-05-29%20through%202027-06-03%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-05-24%20through%202027-05-29%20nonstop"
     },
     {
-     "depart": "2027-06-05",
-     "return": "2027-06-10",
-     "price": 7234,
+     "depart": "2027-05-31",
+     "return": "2027-06-05",
+     "price": 5334,
      "airport": "ICN",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-06-05%20through%202027-06-10%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-05-31%20through%202027-06-05%20nonstop"
     },
     {
-     "depart": "2027-06-12",
-     "return": "2027-06-17",
-     "price": 5134,
+     "depart": "2027-06-07",
+     "return": "2027-06-12",
+     "price": 5234,
      "airport": "ICN",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-06-12%20through%202027-06-17%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-06-07%20through%202027-06-12%20nonstop"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-19",
+     "price": 5034,
+     "airport": "ICN",
+     "airlines": "台灣虎航",
+     "flight": "IT602",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-06-14%20through%202027-06-19%20nonstop"
     }
    ]
   },
@@ -1890,288 +2118,292 @@
    ],
    "status": "ok",
    "source": "google",
-   "min": 6412,
+   "min": 6212,
    "best": {
-    "depart": "2027-02-20",
-    "return": "2027-02-25",
-    "price": 6412,
+    "depart": "2027-06-14",
+    "return": "2027-06-19",
+    "price": 6212,
     "airport": "PUS",
     "airlines": "台灣虎航",
     "flight": "IT606",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-02-20%20through%202027-02-25%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-06-14%20through%202027-06-19%20nonstop"
    },
-   "prev": null,
-   "low30": null,
-   "all_time_low": 6412,
+   "prev": 6412,
+   "low30": 6412,
+   "all_time_low": 6212,
    "ever_direct": true,
    "dropped": false,
    "history": [
     {
      "date": "2026-12-09",
      "min": 6412
+    },
+    {
+     "date": "2026-12-10",
+     "min": 6212
     }
    ],
    "samples": [
     {
-     "depart": "2026-12-19",
-     "return": "2026-12-24",
-     "price": 7146,
-     "airport": "PUS",
-     "airlines": "釜山航空",
-     "flight": "BX576",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202026-12-19%20through%202026-12-24%20nonstop"
-    },
-    {
-     "depart": "2026-12-26",
-     "return": "2026-12-31",
-     "price": 8062,
-     "airport": "PUS",
-     "airlines": "濟州航空",
-     "flight": "7C6164",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202026-12-26%20through%202026-12-31%20nonstop"
-    },
-    {
-     "depart": "2027-01-02",
-     "return": "2027-01-07",
-     "price": 6441,
-     "airport": "PUS",
-     "airlines": "濟州航空",
-     "flight": "7C6164",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-01-02%20through%202027-01-07%20nonstop"
-    },
-    {
-     "depart": "2027-01-09",
-     "return": "2027-01-14",
-     "price": 7012,
-     "airport": "PUS",
-     "airlines": "台灣虎航",
-     "flight": "IT606",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-01-09%20through%202027-01-14%20nonstop"
-    },
-    {
-     "depart": "2027-01-16",
-     "return": "2027-01-21",
-     "price": 8468,
+     "depart": "2026-12-21",
+     "return": "2026-12-26",
+     "price": 6920,
      "airport": "PUS",
      "airlines": "真航空",
      "flight": "LJ578",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-01-16%20through%202027-01-21%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202026-12-21%20through%202026-12-26%20nonstop"
     },
     {
-     "depart": "2027-01-23",
-     "return": "2027-01-28",
-     "price": 12712,
+     "depart": "2026-12-28",
+     "return": "2027-01-02",
+     "price": 8620,
      "airport": "PUS",
-     "airlines": "台灣虎航",
-     "flight": "IT606",
+     "airlines": "真航空",
+     "flight": "LJ578",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-01-23%20through%202027-01-28%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202026-12-28%20through%202027-01-02%20nonstop"
     },
     {
-     "depart": "2027-01-30",
-     "return": "2027-02-04",
-     "price": 10836,
+     "depart": "2027-01-04",
+     "return": "2027-01-09",
+     "price": 7120,
      "airport": "PUS",
-     "airlines": "釜山航空",
-     "flight": "BX576",
+     "airlines": "真航空",
+     "flight": "LJ578",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-01-30%20through%202027-02-04%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-01-04%20through%202027-01-09%20nonstop"
     },
     {
-     "depart": "2027-02-06",
-     "return": "2027-02-11",
-     "price": 12312,
-     "airport": "PUS",
-     "airlines": "台灣虎航",
-     "flight": "IT606",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-02-06%20through%202027-02-11%20nonstop"
-    },
-    {
-     "depart": "2027-02-13",
-     "return": "2027-02-18",
-     "price": 6912,
-     "airport": "PUS",
-     "airlines": "台灣虎航",
-     "flight": "IT606",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-02-13%20through%202027-02-18%20nonstop"
-    },
-    {
-     "depart": "2027-02-20",
-     "return": "2027-02-25",
-     "price": 6412,
-     "airport": "PUS",
-     "airlines": "台灣虎航",
-     "flight": "IT606",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-02-20%20through%202027-02-25%20nonstop"
-    },
-    {
-     "depart": "2027-02-27",
-     "return": "2027-03-04",
+     "depart": "2027-01-11",
+     "return": "2027-01-16",
      "price": 7712,
      "airport": "PUS",
      "airlines": "台灣虎航",
      "flight": "IT606",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-02-27%20through%202027-03-04%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-01-11%20through%202027-01-16%20nonstop"
     },
     {
-     "depart": "2027-03-06",
-     "return": "2027-03-11",
-     "price": 7812,
+     "depart": "2027-01-18",
+     "return": "2027-01-23",
+     "price": 7560,
      "airport": "PUS",
      "airlines": "台灣虎航",
      "flight": "IT606",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-03-06%20through%202027-03-11%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-01-18%20through%202027-01-23%20nonstop"
     },
     {
-     "depart": "2027-03-13",
-     "return": "2027-03-18",
-     "price": 7866,
+     "depart": "2027-01-25",
+     "return": "2027-01-30",
+     "price": 11714,
+     "airport": "PUS",
+     "airlines": "濟州航空",
+     "flight": "7C6164",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-01-25%20through%202027-01-30%20nonstop"
+    },
+    {
+     "depart": "2027-02-01",
+     "return": "2027-02-06",
+     "price": 7673,
+     "airport": "PUS",
+     "airlines": "濟州航空",
+     "flight": "7C6164",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-02-01%20through%202027-02-06%20nonstop"
+    },
+    {
+     "depart": "2027-02-08",
+     "return": "2027-02-13",
+     "price": 13112,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-02-08%20through%202027-02-13%20nonstop"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-20",
+     "price": 6534,
      "airport": "PUS",
      "airlines": "釜山航空",
      "flight": "BX572",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-03-13%20through%202027-03-18%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-02-15%20through%202027-02-20%20nonstop"
     },
     {
-     "depart": "2027-03-20",
-     "return": "2027-03-25",
-     "price": 6976,
+     "depart": "2027-02-22",
+     "return": "2027-02-27",
+     "price": 7112,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-02-22%20through%202027-02-27%20nonstop"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-06",
+     "price": 8342,
+     "airport": "PUS",
+     "airlines": "濟州航空",
+     "flight": "7C6164",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-03-01%20through%202027-03-06%20nonstop"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-13",
+     "price": 6974,
      "airport": "PUS",
      "airlines": "釜山航空",
-     "flight": "BX576",
+     "flight": "BX572",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-03-20%20through%202027-03-25%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-03-08%20through%202027-03-13%20nonstop"
     },
     {
-     "depart": "2027-03-27",
-     "return": "2027-04-01",
-     "price": 8940,
-     "airport": "PUS",
-     "airlines": "釜山航空",
-     "flight": "BX576",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-03-27%20through%202027-04-01%20nonstop"
-    },
-    {
-     "depart": "2027-04-03",
-     "return": "2027-04-08",
-     "price": 15065,
-     "airport": "PUS",
-     "airlines": "台灣虎航",
-     "flight": "IT606",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-04-03%20through%202027-04-08%20nonstop"
-    },
-    {
-     "depart": "2027-04-10",
-     "return": "2027-04-15",
-     "price": 7512,
-     "airport": "PUS",
-     "airlines": "台灣虎航",
-     "flight": "IT606",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-04-10%20through%202027-04-15%20nonstop"
-    },
-    {
-     "depart": "2027-04-17",
-     "return": "2027-04-22",
-     "price": 7812,
-     "airport": "PUS",
-     "airlines": "台灣虎航",
-     "flight": "IT606",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-04-17%20through%202027-04-22%20nonstop"
-    },
-    {
-     "depart": "2027-04-24",
-     "return": "2027-04-29",
-     "price": 8575,
+     "depart": "2027-03-15",
+     "return": "2027-03-20",
+     "price": 8232,
      "airport": "PUS",
      "airlines": "大韓航空",
      "flight": "KE2086",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-04-24%20through%202027-04-29%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-03-15%20through%202027-03-20%20nonstop"
     },
     {
-     "depart": "2027-05-01",
-     "return": "2027-05-06",
-     "price": 6712,
+     "depart": "2027-03-22",
+     "return": "2027-03-27",
+     "price": 6974,
+     "airport": "PUS",
+     "airlines": "釜山航空",
+     "flight": "BX576",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-03-22%20through%202027-03-27%20nonstop"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-03",
+     "price": 10812,
      "airport": "PUS",
      "airlines": "台灣虎航",
      "flight": "IT606",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-05-01%20through%202027-05-06%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-03-29%20through%202027-04-03%20nonstop"
     },
     {
-     "depart": "2027-05-08",
-     "return": "2027-05-13",
-     "price": 8212,
+     "depart": "2027-04-05",
+     "return": "2027-04-10",
+     "price": 10269,
      "airport": "PUS",
      "airlines": "台灣虎航",
      "flight": "IT606",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-05-08%20through%202027-05-13%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-04-05%20through%202027-04-10%20nonstop"
     },
     {
-     "depart": "2027-05-15",
-     "return": "2027-05-20",
-     "price": 6812,
+     "depart": "2027-04-12",
+     "return": "2027-04-17",
+     "price": 7412,
      "airport": "PUS",
      "airlines": "台灣虎航",
      "flight": "IT606",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-05-15%20through%202027-05-20%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-04-12%20through%202027-04-17%20nonstop"
     },
     {
-     "depart": "2027-05-22",
-     "return": "2027-05-27",
-     "price": 6812,
+     "depart": "2027-04-19",
+     "return": "2027-04-24",
+     "price": 8571,
+     "airport": "PUS",
+     "airlines": "大韓航空",
+     "flight": "KE2086",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-04-19%20through%202027-04-24%20nonstop"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-01",
+     "price": 9612,
      "airport": "PUS",
      "airlines": "台灣虎航",
      "flight": "IT606",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-05-22%20through%202027-05-27%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-04-26%20through%202027-05-01%20nonstop"
     },
     {
-     "depart": "2027-05-29",
-     "return": "2027-06-03",
-     "price": 6512,
+     "depart": "2027-05-03",
+     "return": "2027-05-08",
+     "price": 8112,
      "airport": "PUS",
      "airlines": "台灣虎航",
      "flight": "IT606",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-05-29%20through%202027-06-03%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-05-03%20through%202027-05-08%20nonstop"
     },
     {
-     "depart": "2027-06-05",
-     "return": "2027-06-10",
-     "price": 7812,
+     "depart": "2027-05-10",
+     "return": "2027-05-15",
+     "price": 7112,
      "airport": "PUS",
      "airlines": "台灣虎航",
      "flight": "IT606",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-06-05%20through%202027-06-10%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-05-10%20through%202027-05-15%20nonstop"
     },
     {
-     "depart": "2027-06-12",
-     "return": "2027-06-17",
-     "price": 7212,
+     "depart": "2027-05-17",
+     "return": "2027-05-22",
+     "price": 7112,
      "airport": "PUS",
      "airlines": "台灣虎航",
      "flight": "IT606",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-06-12%20through%202027-06-17%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-05-17%20through%202027-05-22%20nonstop"
+    },
+    {
+     "depart": "2027-05-24",
+     "return": "2027-05-29",
+     "price": 7112,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-05-24%20through%202027-05-29%20nonstop"
+    },
+    {
+     "depart": "2027-05-31",
+     "return": "2027-06-05",
+     "price": 6912,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-05-31%20through%202027-06-05%20nonstop"
+    },
+    {
+     "depart": "2027-06-07",
+     "return": "2027-06-12",
+     "price": 7012,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-06-07%20through%202027-06-12%20nonstop"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-19",
+     "price": 6212,
+     "airport": "PUS",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-06-14%20through%202027-06-19%20nonstop"
     }
    ]
   },
@@ -2185,48 +2417,232 @@
    ],
    "status": "ok",
    "source": "google",
-   "min": 9828,
+   "min": 7026,
    "best": {
-    "depart": "2027-01-16",
-    "return": "2027-01-21",
-    "price": 9828,
+    "depart": "2027-05-31",
+    "return": "2027-06-05",
+    "price": 7026,
     "airport": "TAE",
     "airlines": "泰赫航空",
     "flight": "TW664",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-01-16%20through%202027-01-21%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-05-31%20through%202027-06-05%20nonstop"
    },
-   "prev": null,
-   "low30": null,
-   "all_time_low": 9828,
+   "prev": 9828,
+   "low30": 9828,
+   "all_time_low": 7026,
    "ever_direct": true,
-   "dropped": false,
+   "dropped": true,
    "history": [
     {
      "date": "2026-12-09",
      "min": 9828
+    },
+    {
+     "date": "2026-12-10",
+     "min": 7026
     }
    ],
    "samples": [
     {
-     "depart": "2027-01-16",
-     "return": "2027-01-21",
-     "price": 9828,
+     "depart": "2026-12-21",
+     "return": "2026-12-26",
+     "price": 9526,
      "airport": "TAE",
      "airlines": "泰赫航空",
      "flight": "TW664",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-01-16%20through%202027-01-21%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202026-12-21%20through%202026-12-26%20nonstop"
     },
     {
-     "depart": "2027-02-20",
-     "return": "2027-02-25",
-     "price": 11528,
+     "depart": "2027-01-04",
+     "return": "2027-01-09",
+     "price": 8026,
      "airport": "TAE",
      "airlines": "泰赫航空",
      "flight": "TW664",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-02-20%20through%202027-02-25%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-01-04%20through%202027-01-09%20nonstop"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-01-30",
+     "price": 13726,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-01-25%20through%202027-01-30%20nonstop"
+    },
+    {
+     "depart": "2027-02-08",
+     "return": "2027-02-13",
+     "price": 13726,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-02-08%20through%202027-02-13%20nonstop"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-20",
+     "price": 7126,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-02-15%20through%202027-02-20%20nonstop"
+    },
+    {
+     "depart": "2027-02-22",
+     "return": "2027-02-27",
+     "price": 11626,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-02-22%20through%202027-02-27%20nonstop"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-06",
+     "price": 9526,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-03-01%20through%202027-03-06%20nonstop"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-13",
+     "price": 10326,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-03-08%20through%202027-03-13%20nonstop"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-20",
+     "price": 9526,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-03-15%20through%202027-03-20%20nonstop"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-03-27",
+     "price": 10326,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-03-22%20through%202027-03-27%20nonstop"
+    },
+    {
+     "depart": "2027-04-12",
+     "return": "2027-04-17",
+     "price": 8026,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-04-12%20through%202027-04-17%20nonstop"
+    },
+    {
+     "depart": "2027-04-19",
+     "return": "2027-04-24",
+     "price": 7526,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-04-19%20through%202027-04-24%20nonstop"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-01",
+     "price": 9826,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-04-26%20through%202027-05-01%20nonstop"
+    },
+    {
+     "depart": "2027-05-03",
+     "return": "2027-05-08",
+     "price": 8526,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-05-03%20through%202027-05-08%20nonstop"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-15",
+     "price": 7526,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-05-10%20through%202027-05-15%20nonstop"
+    },
+    {
+     "depart": "2027-05-17",
+     "return": "2027-05-22",
+     "price": 7526,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-05-17%20through%202027-05-22%20nonstop"
+    },
+    {
+     "depart": "2027-05-24",
+     "return": "2027-05-29",
+     "price": 7526,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-05-24%20through%202027-05-29%20nonstop"
+    },
+    {
+     "depart": "2027-05-31",
+     "return": "2027-06-05",
+     "price": 7026,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-05-31%20through%202027-06-05%20nonstop"
+    },
+    {
+     "depart": "2027-06-07",
+     "return": "2027-06-12",
+     "price": 7026,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-06-07%20through%202027-06-12%20nonstop"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-19",
+     "price": 7026,
+     "airport": "TAE",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-06-14%20through%202027-06-19%20nonstop"
     }
    ]
   },
@@ -2240,88 +2656,292 @@
    ],
    "status": "ok",
    "source": "google",
-   "min": 5478,
+   "min": 4980,
    "best": {
-    "depart": "2027-01-02",
-    "return": "2027-01-07",
-    "price": 5478,
+    "depart": "2027-01-11",
+    "return": "2027-01-16",
+    "price": 4980,
     "airport": "CJU",
     "airlines": "真航空",
     "flight": "LJ942",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-01-02%20through%202027-01-07%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-01-11%20through%202027-01-16%20nonstop"
    },
-   "prev": null,
-   "low30": null,
-   "all_time_low": 5478,
+   "prev": 5478,
+   "low30": 5478,
+   "all_time_low": 4980,
    "ever_direct": true,
    "dropped": false,
    "history": [
     {
      "date": "2026-12-09",
      "min": 5478
+    },
+    {
+     "date": "2026-12-10",
+     "min": 4980
     }
    ],
    "samples": [
     {
-     "depart": "2027-01-02",
-     "return": "2027-01-07",
-     "price": 5478,
+     "depart": "2026-12-21",
+     "return": "2026-12-26",
+     "price": 6426,
+     "airport": "CJU",
+     "airlines": "泰赫航空",
+     "flight": "TW688",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202026-12-21%20through%202026-12-26%20nonstop"
+    },
+    {
+     "depart": "2026-12-28",
+     "return": "2027-01-02",
+     "price": 7712,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202026-12-28%20through%202027-01-02%20nonstop"
+    },
+    {
+     "depart": "2027-01-04",
+     "return": "2027-01-09",
+     "price": 5612,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-01-04%20through%202027-01-09%20nonstop"
+    },
+    {
+     "depart": "2027-01-11",
+     "return": "2027-01-16",
+     "price": 4980,
      "airport": "CJU",
      "airlines": "真航空",
      "flight": "LJ942",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-01-02%20through%202027-01-07%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-01-11%20through%202027-01-16%20nonstop"
     },
     {
-     "depart": "2027-02-20",
-     "return": "2027-02-25",
-     "price": 5812,
+     "depart": "2027-01-18",
+     "return": "2027-01-23",
+     "price": 5912,
      "airport": "CJU",
      "airlines": "台灣虎航",
      "flight": "IT654",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-02-20%20through%202027-02-25%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-01-18%20through%202027-01-23%20nonstop"
     },
     {
-     "depart": "2027-04-03",
-     "return": "2027-04-08",
-     "price": 18112,
+     "depart": "2027-01-25",
+     "return": "2027-01-30",
+     "price": 7720,
+     "airport": "CJU",
+     "airlines": "真航空",
+     "flight": "LJ942",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-01-25%20through%202027-01-30%20nonstop"
+    },
+    {
+     "depart": "2027-02-01",
+     "return": "2027-02-06",
+     "price": 7612,
      "airport": "CJU",
      "airlines": "台灣虎航",
      "flight": "IT654",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-04-03%20through%202027-04-08%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-02-01%20through%202027-02-06%20nonstop"
     },
     {
-     "depart": "2027-04-10",
-     "return": "2027-04-15",
-     "price": 8512,
+     "depart": "2027-02-08",
+     "return": "2027-02-13",
+     "price": 8012,
      "airport": "CJU",
      "airlines": "台灣虎航",
      "flight": "IT654",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-04-10%20through%202027-04-15%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-02-08%20through%202027-02-13%20nonstop"
     },
     {
-     "depart": "2027-05-15",
-     "return": "2027-05-20",
-     "price": 9312,
+     "depart": "2027-02-15",
+     "return": "2027-02-20",
+     "price": 5612,
      "airport": "CJU",
      "airlines": "台灣虎航",
      "flight": "IT654",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-05-15%20through%202027-05-20%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-02-15%20through%202027-02-20%20nonstop"
     },
     {
-     "depart": "2027-05-29",
-     "return": "2027-06-03",
-     "price": 8512,
+     "depart": "2027-02-22",
+     "return": "2027-02-27",
+     "price": 5212,
      "airport": "CJU",
      "airlines": "台灣虎航",
      "flight": "IT654",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-05-29%20through%202027-06-03%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-02-22%20through%202027-02-27%20nonstop"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-06",
+     "price": 7426,
+     "airport": "CJU",
+     "airlines": "真航空",
+     "flight": "LJ942",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-03-01%20through%202027-03-06%20nonstop"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-13",
+     "price": 8870,
+     "airport": "CJU",
+     "airlines": "真航空",
+     "flight": "LJ942",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-03-08%20through%202027-03-13%20nonstop"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-20",
+     "price": 10020,
+     "airport": "CJU",
+     "airlines": "真航空",
+     "flight": "LJ942",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-03-15%20through%202027-03-20%20nonstop"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-03-27",
+     "price": 9770,
+     "airport": "CJU",
+     "airlines": "真航空",
+     "flight": "LJ942",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-03-22%20through%202027-03-27%20nonstop"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-03",
+     "price": 9412,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-03-29%20through%202027-04-03%20nonstop"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-10",
+     "price": 12443,
+     "airport": "CJU",
+     "airlines": "泰赫航空",
+     "flight": "TW688",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-04-05%20through%202027-04-10%20nonstop"
+    },
+    {
+     "depart": "2027-04-12",
+     "return": "2027-04-17",
+     "price": 7912,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-04-12%20through%202027-04-17%20nonstop"
+    },
+    {
+     "depart": "2027-04-19",
+     "return": "2027-04-24",
+     "price": 8712,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-04-19%20through%202027-04-24%20nonstop"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-01",
+     "price": 11212,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-04-26%20through%202027-05-01%20nonstop"
+    },
+    {
+     "depart": "2027-05-03",
+     "return": "2027-05-08",
+     "price": 10229,
+     "airport": "CJU",
+     "airlines": "泰赫航空",
+     "flight": "TW688",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-05-03%20through%202027-05-08%20nonstop"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-15",
+     "price": 7812,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-05-10%20through%202027-05-15%20nonstop"
+    },
+    {
+     "depart": "2027-05-17",
+     "return": "2027-05-22",
+     "price": 8812,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-05-17%20through%202027-05-22%20nonstop"
+    },
+    {
+     "depart": "2027-05-24",
+     "return": "2027-05-29",
+     "price": 8812,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-05-24%20through%202027-05-29%20nonstop"
+    },
+    {
+     "depart": "2027-05-31",
+     "return": "2027-06-05",
+     "price": 8212,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-05-31%20through%202027-06-05%20nonstop"
+    },
+    {
+     "depart": "2027-06-07",
+     "return": "2027-06-12",
+     "price": 7512,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-06-07%20through%202027-06-12%20nonstop"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-19",
+     "price": 7812,
+     "airport": "CJU",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-06-14%20through%202027-06-19%20nonstop"
     }
    ]
   },
@@ -2347,8 +2967,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PVG%20on%202026-12-19%20through%202026-12-24%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 7353,
+   "low30": 7353,
    "all_time_low": 7353,
    "ever_direct": true,
    "dropped": false,
@@ -2643,8 +3263,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PEK%20on%202027-01-02%20through%202027-01-07%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 12112,
+   "low30": 12112,
    "all_time_low": 12112,
    "ever_direct": true,
    "dropped": false,
@@ -2928,8 +3548,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CAN%20on%202026-12-26%20through%202026-12-31%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 9987,
+   "low30": 9987,
    "all_time_low": 9987,
    "ever_direct": true,
    "dropped": false,
@@ -3223,8 +3843,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SZX%20on%202027-01-02%20through%202027-01-07%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 11187,
+   "low30": 11187,
    "all_time_low": 11187,
    "ever_direct": true,
    "dropped": false,
@@ -3538,8 +4158,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LAX%20on%202027-01-23%20through%202027-02-02%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 29712,
+   "low30": 29712,
    "all_time_low": 29712,
    "ever_direct": true,
    "dropped": false,
@@ -3833,8 +4453,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SFO%20on%202026-12-19%20through%202026-12-29%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 26823,
+   "low30": 26823,
    "all_time_low": 26823,
    "ever_direct": true,
    "dropped": false,
@@ -4128,8 +4748,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20JFK%20on%202027-02-13%20through%202027-02-23%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 38894,
+   "low30": 38894,
    "all_time_low": 38894,
    "ever_direct": true,
    "dropped": false,
@@ -4423,8 +5043,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SEA%20on%202026-12-19%20through%202026-12-29%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 23579,
+   "low30": 23579,
    "all_time_low": 23579,
    "ever_direct": true,
    "dropped": false,
@@ -4718,8 +5338,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ORD%20on%202027-04-17%20through%202027-04-27%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 46660,
+   "low30": 46660,
    "all_time_low": 46660,
    "ever_direct": true,
    "dropped": false,
@@ -5013,8 +5633,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20IAH%20on%202027-04-03%20through%202027-04-13%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 47910,
+   "low30": 47910,
    "all_time_low": 47910,
    "ever_direct": true,
    "dropped": false,
@@ -5328,8 +5948,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-02-13%20through%202027-02-23%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 36358,
+   "low30": 36358,
    "all_time_low": 36358,
    "ever_direct": true,
    "dropped": false,
@@ -5613,8 +6233,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202026-12-26%20through%202027-01-05%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 38422,
+   "low30": 38422,
    "all_time_low": 38422,
    "ever_direct": true,
    "dropped": false,
@@ -5908,8 +6528,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20AMS%20on%202026-12-26%20through%202027-01-05%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 33663,
+   "low30": 33663,
    "all_time_low": 33663,
    "ever_direct": true,
    "dropped": false,
@@ -6093,8 +6713,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-13%20through%202027-02-23%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 35504,
+   "low30": 35504,
    "all_time_low": 35504,
    "ever_direct": true,
    "dropped": false,
@@ -6378,8 +6998,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-03-13%20through%202027-03-23%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 36121,
+   "low30": 36121,
    "all_time_low": 36121,
    "ever_direct": true,
    "dropped": false,
@@ -6423,8 +7043,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PRG%20on%202027-01-09%20through%202027-01-19%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 41629,
+   "low30": 41629,
    "all_time_low": 41629,
    "ever_direct": true,
    "dropped": false,
@@ -6478,8 +7098,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-02-13%20through%202027-02-23%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 34483,
+   "low30": 34483,
    "all_time_low": 34483,
    "ever_direct": true,
    "dropped": false,
@@ -6653,8 +7273,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-02-13%20through%202027-02-23%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 28253,
+   "low30": 28253,
    "all_time_low": 28253,
    "ever_direct": true,
    "dropped": false,
@@ -6948,8 +7568,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-06%20through%202027-03-16%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 28713,
+   "low30": 28713,
    "all_time_low": 28713,
    "ever_direct": true,
    "dropped": false,
@@ -7213,8 +7833,8 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-02-27%20through%202027-03-09%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 26027,
+   "low30": 26027,
    "all_time_low": 26027,
    "ever_direct": true,
    "dropped": false,
