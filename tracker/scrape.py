@@ -204,11 +204,18 @@ def main(args: list[str]) -> None:
         i = args.index("--region")
         region_filter = args[i + 1]
         args = args[:i] + args[i + 2:]
+    retry_mode = "--retry-throttled" in args
+    args = [a for a in args if a != "--retry-throttled"]
     only = set(args)
     todo = [d for d in C.DESTINATIONS
             if not ((region_filter and d[2] != region_filter) or (only and d[0] not in only))]
+    if retry_mode:
+        # 補抓模式：只跑今天被限制／失敗的目的地（換一台新機器、新 IP）
+        bad = ("throttled", "error", "partial_error")
+        todo = [d for d in todo if load_hist(d[0])["runs"].get(run_day.isoformat(), {}).get("status") in bad]
+        print("補抓：", [d[1] for d in todo] or "沒有需要補抓的", flush=True)
     retry = []
-    for attempt in (1, 2):
+    for attempt in (1,):  # 同一台機器重試沒用（同一個 IP），改由稍後的「補抓」排程換機器重跑
         for dest_id, name, region, airports in todo:
             t0 = time.time()
             print(f"[{datetime.now(TZ):%H:%M:%S}] {name} {airports}" + (" (重試)" if attempt == 2 else ""), flush=True)
@@ -228,11 +235,8 @@ def main(args: list[str]) -> None:
             save_hist(dest_id, h)
             if run["status"] in ("throttled", "error", "partial_error"):
                 retry.append((dest_id, name, region, airports))
-        if not retry or attempt == 2:
-            break
-        print(f"等 3 分鐘後重試：{[r[1] for r in retry]}", flush=True)
-        time.sleep(180)
-        todo, retry = retry, []
+    if retry:
+        print(f"今天被限制／失敗：{[r[1] for r in retry]}（稍後補抓排程會再試）", flush=True)
 
 if __name__ == "__main__":
     main(sys.argv[1:])

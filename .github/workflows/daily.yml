@@ -3,6 +3,7 @@ name: daily-prices  # 每 3 天更新
 on:
   schedule:
     - cron: "17 23 * * *"   # 台北時間每天早上 7:17 醒來，每 3 天才真的更新（見 tracker/config.py）
+    - cron: "47 1 * * *"    # 台北時間 9:47：補抓早上被 Google 限制的目的地（換新機器）
   workflow_dispatch:
     inputs:
       only:
@@ -13,6 +14,10 @@ on:
         description: "寄降價通知"
         type: boolean
         default: true
+      retry_only:
+        description: "只補抓今天被限制／失敗的目的地"
+        type: boolean
+        default: false
       test_email:
         description: "寄一封測試信（不管有沒有降價）"
         type: boolean
@@ -32,10 +37,12 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       run: ${{ steps.check.outputs.run }}
+      retry: ${{ steps.check.outputs.retry }}
     steps:
       - uses: actions/checkout@v4
       - id: check
         run: |
+          if [ "${{ github.event.schedule }}" = "47 1 * * *" ] || [ "${{ github.event.inputs.retry_only }}" = "true" ]; then echo "retry=--retry-throttled" >> $GITHUB_OUTPUT; fi
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "run=true" >> $GITHUB_OUTPUT; exit 0; fi
           python -c "from datetime import datetime, timedelta, timezone; from tracker import config as C; d = datetime.now(timezone(timedelta(hours=8))).date(); print('run=' + str(d.toordinal() % C.UPDATE_EVERY_DAYS == C.UPDATE_PHASE).lower())" >> $GITHUB_OUTPUT
 
@@ -57,7 +64,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: 抓價格
-        run: python -m tracker.scrape --region ${{ matrix.region }} ${{ github.event.inputs.only }}
+        run: python -m tracker.scrape --region ${{ matrix.region }} ${{ needs.gate.outputs.retry }} ${{ github.event.inputs.only }}
         env:
           TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
       - uses: actions/upload-artifact@v4
@@ -87,7 +94,7 @@ jobs:
           path: data/history/
           merge-multiple: true
       - name: 整理資料 + 降價通知
-        run: python -m tracker.report ${{ github.event.inputs.email == 'false' && '--no-email' || '' }} ${{ github.event.inputs.test_email == 'true' && '--test-email' || '' }}
+        run: python -m tracker.report ${{ (github.event.inputs.email == 'false' || needs.gate.outputs.retry != '') && '--no-email' || '' }} ${{ github.event.inputs.test_email == 'true' && '--test-email' || '' }}
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
