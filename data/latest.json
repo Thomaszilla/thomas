@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T15:09+08:00",
+ "updated_at": "2026-12-10T15:53+08:00",
  "origin": "TPE",
  "currency": "TWD",
  "drop_pct": 0.1,
@@ -11059,299 +11059,334 @@
    "airports": [
     "LHR"
    ],
-   "status": "throttled",
+   "status": "ok",
    "source": "google",
    "ever_direct": true,
-   "stale_from": "2026-12-09",
-   "fsc_tracked": false,
-   "min": 36358,
+   "stale_from": null,
+   "fsc_tracked": true,
+   "min": 40415,
    "best": {
-    "depart": "2027-02-13",
-    "return": "2027-02-23",
-    "price": 36358,
+    "depart": "2026-12-28",
+    "return": "2027-01-07",
+    "price": 40415,
     "airport": "LHR",
+    "code": "CI",
     "airlines": "中華航空",
     "flight": "CI81",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-02-13%20through%202027-02-23%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202026-12-28%20through%202027-01-07%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 36358,
+   "low30": 36358,
    "all_time_low": 36358,
    "dropped": false,
-   "baseline": 39056,
+   "baseline": 43236,
    "baseline_kind": "各出發日中位數",
-   "discount": 0.0691,
+   "discount": 0.0652,
    "history": [
     {
      "date": "2026-12-09",
      "min": 36358
+    },
+    {
+     "date": "2026-12-10",
+     "min": 40415
     }
    ],
    "samples": [
     {
-     "depart": "2026-12-19",
-     "return": "2026-12-29",
-     "price": 43229,
+     "depart": "2026-12-28",
+     "return": "2027-01-07",
+     "price": 40415,
      "airport": "LHR",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI81",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202026-12-19%20through%202026-12-29%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202026-12-28%20through%202027-01-07%20nonstop"
     },
     {
-     "depart": "2026-12-26",
-     "return": "2027-01-05",
-     "price": 38908,
+     "depart": "2027-01-04",
+     "return": "2027-01-14",
+     "price": 49415,
      "airport": "LHR",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI81",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202026-12-26%20through%202027-01-05%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-01-04%20through%202027-01-14%20nonstop"
     },
     {
-     "depart": "2027-01-02",
-     "return": "2027-01-12",
-     "price": 50918,
+     "depart": "2027-01-11",
+     "return": "2027-01-21",
+     "price": 55230,
      "airport": "LHR",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI81",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-01-02%20through%202027-01-12%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-01-11%20through%202027-01-21%20nonstop"
     },
     {
-     "depart": "2027-01-09",
-     "return": "2027-01-19",
-     "price": 59648,
+     "depart": "2027-01-18",
+     "return": "2027-01-28",
+     "price": 42715,
      "airport": "LHR",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI81",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-01-09%20through%202027-01-19%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-01-18%20through%202027-01-28%20nonstop"
     },
     {
-     "depart": "2027-01-16",
-     "return": "2027-01-26",
-     "price": 39772,
+     "depart": "2027-01-25",
+     "return": "2027-02-04",
+     "price": 45883,
      "airport": "LHR",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI81",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-01-16%20through%202027-01-26%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-01-25%20through%202027-02-04%20nonstop"
     },
     {
-     "depart": "2027-01-23",
-     "return": "2027-02-02",
-     "price": 38908,
+     "depart": "2027-02-15",
+     "return": "2027-02-25",
+     "price": 40949,
      "airport": "LHR",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI81",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-01-23%20through%202027-02-02%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-02-15%20through%202027-02-25%20nonstop"
     },
     {
-     "depart": "2027-01-30",
-     "return": "2027-02-09",
-     "price": 45052,
+     "depart": "2027-02-22",
+     "return": "2027-03-04",
+     "price": 43236,
      "airport": "LHR",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI81",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-01-30%20through%202027-02-09%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-02-22%20through%202027-03-04%20nonstop"
     },
     {
-     "depart": "2027-02-13",
-     "return": "2027-02-23",
-     "price": 36358,
+     "depart": "2027-03-01",
+     "return": "2027-03-11",
+     "price": 43236,
      "airport": "LHR",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI81",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-02-13%20through%202027-02-23%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-03-01%20through%202027-03-11%20nonstop"
     },
     {
-     "depart": "2027-02-20",
-     "return": "2027-03-02",
-     "price": 36358,
+     "depart": "2027-03-08",
+     "return": "2027-03-18",
+     "price": 43222,
      "airport": "LHR",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI81",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-02-20%20through%202027-03-02%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-03-08%20through%202027-03-18%20nonstop"
     },
     {
-     "depart": "2027-02-27",
-     "return": "2027-03-09",
-     "price": 36358,
+     "depart": "2027-03-15",
+     "return": "2027-03-25",
+     "price": 51486,
      "airport": "LHR",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI81",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-02-27%20through%202027-03-09%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-03-15%20through%202027-03-25%20nonstop"
     },
     {
-     "depart": "2027-03-06",
-     "return": "2027-03-16",
-     "price": 38908,
+     "depart": "2027-05-03",
+     "return": "2027-05-13",
+     "price": 40436,
      "airport": "LHR",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI81",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-03-06%20through%202027-03-16%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-05-03%20through%202027-05-13%20nonstop"
     },
     {
-     "depart": "2027-03-13",
-     "return": "2027-03-23",
-     "price": 38908,
+     "depart": "2027-06-14",
+     "return": "2027-06-24",
+     "price": 43473,
      "airport": "LHR",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI81",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-03-13%20through%202027-03-23%20nonstop"
-    },
-    {
-     "depart": "2027-03-20",
-     "return": "2027-03-30",
-     "price": 38908,
-     "airport": "LHR",
-     "airlines": "中華航空",
-     "flight": "CI81",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-03-20%20through%202027-03-30%20nonstop"
-    },
-    {
-     "depart": "2027-03-27",
-     "return": "2027-04-06",
-     "price": 39056,
-     "airport": "LHR",
-     "airlines": "中華航空",
-     "flight": "CI81",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-03-27%20through%202027-04-06%20nonstop"
-    },
-    {
-     "depart": "2027-04-03",
-     "return": "2027-04-13",
-     "price": 42896,
-     "airport": "LHR",
-     "airlines": "中華航空",
-     "flight": "CI81",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-04-03%20through%202027-04-13%20nonstop"
-    },
-    {
-     "depart": "2027-04-10",
-     "return": "2027-04-20",
-     "price": 51066,
-     "airport": "LHR",
-     "airlines": "中華航空",
-     "flight": "CI81",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-04-10%20through%202027-04-20%20nonstop"
-    },
-    {
-     "depart": "2027-04-17",
-     "return": "2027-04-27",
-     "price": 39056,
-     "airport": "LHR",
-     "airlines": "中華航空",
-     "flight": "CI81",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-04-17%20through%202027-04-27%20nonstop"
-    },
-    {
-     "depart": "2027-04-24",
-     "return": "2027-05-04",
-     "price": 39056,
-     "airport": "LHR",
-     "airlines": "中華航空",
-     "flight": "CI81",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-04-24%20through%202027-05-04%20nonstop"
-    },
-    {
-     "depart": "2027-05-01",
-     "return": "2027-05-11",
-     "price": 39056,
-     "airport": "LHR",
-     "airlines": "中華航空",
-     "flight": "CI81",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-05-01%20through%202027-05-11%20nonstop"
-    },
-    {
-     "depart": "2027-05-08",
-     "return": "2027-05-18",
-     "price": 39056,
-     "airport": "LHR",
-     "airlines": "中華航空",
-     "flight": "CI81",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-05-08%20through%202027-05-18%20nonstop"
-    },
-    {
-     "depart": "2027-05-15",
-     "return": "2027-05-25",
-     "price": 39056,
-     "airport": "LHR",
-     "airlines": "中華航空",
-     "flight": "CI81",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-05-15%20through%202027-05-25%20nonstop"
-    },
-    {
-     "depart": "2027-05-22",
-     "return": "2027-06-01",
-     "price": 39056,
-     "airport": "LHR",
-     "airlines": "中華航空",
-     "flight": "CI81",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-05-22%20through%202027-06-01%20nonstop"
-    },
-    {
-     "depart": "2027-05-29",
-     "return": "2027-06-08",
-     "price": 39056,
-     "airport": "LHR",
-     "airlines": "中華航空",
-     "flight": "CI81",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-05-29%20through%202027-06-08%20nonstop"
-    },
-    {
-     "depart": "2027-06-05",
-     "return": "2027-06-15",
-     "price": 39920,
-     "airport": "LHR",
-     "airlines": "中華航空",
-     "flight": "CI81",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-06-05%20through%202027-06-15%20nonstop"
-    },
-    {
-     "depart": "2027-06-12",
-     "return": "2027-06-22",
-     "price": 39056,
-     "airport": "LHR",
-     "airlines": "中華航空",
-     "flight": "CI81",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-06-12%20through%202027-06-22%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-06-14%20through%202027-06-24%20nonstop"
     }
    ],
    "fsc": {
-    "min": null,
-    "best": null,
+    "min": 40415,
+    "best": {
+     "depart": "2026-12-28",
+     "return": "2027-01-07",
+     "price": 40415,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202026-12-28%20through%202027-01-07%20nonstop"
+    },
     "prev": null,
     "low30": null,
-    "all_time_low": null,
+    "all_time_low": 40415,
     "dropped": false,
-    "baseline": null,
-    "baseline_kind": null,
-    "discount": null,
-    "history": [],
-    "samples": []
+    "baseline": 43236,
+    "baseline_kind": "各出發日中位數",
+    "discount": 0.0652,
+    "history": [
+     {
+      "date": "2026-12-10",
+      "min": 40415
+     }
+    ],
+    "samples": [
+     {
+      "depart": "2026-12-28",
+      "return": "2027-01-07",
+      "price": 40415,
+      "airport": "LHR",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI81",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202026-12-28%20through%202027-01-07%20nonstop"
+     },
+     {
+      "depart": "2027-01-04",
+      "return": "2027-01-14",
+      "price": 49415,
+      "airport": "LHR",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI81",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-01-04%20through%202027-01-14%20nonstop"
+     },
+     {
+      "depart": "2027-01-11",
+      "return": "2027-01-21",
+      "price": 55230,
+      "airport": "LHR",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI81",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-01-11%20through%202027-01-21%20nonstop"
+     },
+     {
+      "depart": "2027-01-18",
+      "return": "2027-01-28",
+      "price": 42715,
+      "airport": "LHR",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI81",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-01-18%20through%202027-01-28%20nonstop"
+     },
+     {
+      "depart": "2027-01-25",
+      "return": "2027-02-04",
+      "price": 45883,
+      "airport": "LHR",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI81",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-01-25%20through%202027-02-04%20nonstop"
+     },
+     {
+      "depart": "2027-02-15",
+      "return": "2027-02-25",
+      "price": 40949,
+      "airport": "LHR",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI81",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-02-15%20through%202027-02-25%20nonstop"
+     },
+     {
+      "depart": "2027-02-22",
+      "return": "2027-03-04",
+      "price": 43236,
+      "airport": "LHR",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI81",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-02-22%20through%202027-03-04%20nonstop"
+     },
+     {
+      "depart": "2027-03-01",
+      "return": "2027-03-11",
+      "price": 43236,
+      "airport": "LHR",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI81",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-03-01%20through%202027-03-11%20nonstop"
+     },
+     {
+      "depart": "2027-03-08",
+      "return": "2027-03-18",
+      "price": 43222,
+      "airport": "LHR",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI81",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-03-08%20through%202027-03-18%20nonstop"
+     },
+     {
+      "depart": "2027-03-15",
+      "return": "2027-03-25",
+      "price": 51486,
+      "airport": "LHR",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI81",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-03-15%20through%202027-03-25%20nonstop"
+     },
+     {
+      "depart": "2027-05-03",
+      "return": "2027-05-13",
+      "price": 40436,
+      "airport": "LHR",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI81",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-05-03%20through%202027-05-13%20nonstop"
+     },
+     {
+      "depart": "2027-06-14",
+      "return": "2027-06-24",
+      "price": 43473,
+      "airport": "LHR",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI81",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202027-06-14%20through%202027-06-24%20nonstop"
+     }
+    ]
    }
   },
   {
@@ -11362,309 +11397,378 @@
    "airports": [
     "CDG"
    ],
-   "status": "throttled",
+   "status": "ok",
    "source": "google",
    "ever_direct": true,
-   "stale_from": "2026-12-09",
-   "fsc_tracked": false,
-   "min": 38422,
+   "stale_from": null,
+   "fsc_tracked": true,
+   "min": 38418,
    "best": {
-    "depart": "2026-12-26",
-    "return": "2027-01-05",
-    "price": 38422,
+    "depart": "2026-12-28",
+    "return": "2027-01-07",
+    "price": 38418,
     "airport": "CDG",
+    "code": "BR",
     "airlines": "長榮航空",
     "flight": "BR87",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202026-12-26%20through%202027-01-05%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202026-12-28%20through%202027-01-07%20nonstop"
    },
-   "prev": null,
-   "low30": null,
-   "all_time_low": 38422,
+   "prev": 38422,
+   "low30": 38422,
+   "all_time_low": 38418,
    "dropped": false,
-   "baseline": 41865,
+   "baseline": 41861,
    "baseline_kind": "各出發日中位數",
    "discount": 0.0822,
    "history": [
     {
      "date": "2026-12-09",
      "min": 38422
+    },
+    {
+     "date": "2026-12-10",
+     "min": 38418
     }
    ],
    "samples": [
     {
-     "depart": "2026-12-19",
-     "return": "2026-12-29",
-     "price": 46230,
+     "depart": "2026-12-28",
+     "return": "2027-01-07",
+     "price": 38418,
      "airport": "CDG",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR87",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202026-12-19%20through%202026-12-29%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202026-12-28%20through%202027-01-07%20nonstop"
     },
     {
-     "depart": "2026-12-26",
-     "return": "2027-01-05",
-     "price": 38422,
+     "depart": "2027-03-08",
+     "return": "2027-03-18",
+     "price": 44335,
      "airport": "CDG",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR87",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202026-12-26%20through%202027-01-05%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-03-08%20through%202027-03-18%20nonstop"
     },
     {
-     "depart": "2027-01-02",
-     "return": "2027-01-12",
-     "price": 41865,
+     "depart": "2027-03-15",
+     "return": "2027-03-25",
+     "price": 44771,
      "airport": "CDG",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR87",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-01-02%20through%202027-01-12%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-03-15%20through%202027-03-25%20nonstop"
     },
     {
-     "depart": "2027-01-09",
-     "return": "2027-01-19",
-     "price": 40895,
+     "depart": "2027-03-22",
+     "return": "2027-04-01",
+     "price": 48953,
      "airport": "CDG",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR87",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-01-09%20through%202027-01-19%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-03-22%20through%202027-04-01%20nonstop"
     },
     {
-     "depart": "2027-01-16",
-     "return": "2027-01-26",
-     "price": 38422,
+     "depart": "2027-03-29",
+     "return": "2027-04-08",
+     "price": 44335,
      "airport": "CDG",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR87",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-01-16%20through%202027-01-26%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-03-29%20through%202027-04-08%20nonstop"
     },
     {
-     "depart": "2027-01-23",
-     "return": "2027-02-02",
-     "price": 46230,
+     "depart": "2027-04-05",
+     "return": "2027-04-15",
+     "price": 41861,
      "airport": "CDG",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR87",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-01-23%20through%202027-02-02%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-04-05%20through%202027-04-15%20nonstop"
     },
     {
-     "depart": "2027-01-30",
-     "return": "2027-02-09",
-     "price": 46230,
+     "depart": "2027-04-12",
+     "return": "2027-04-22",
+     "price": 41861,
      "airport": "CDG",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR87",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-01-30%20through%202027-02-09%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-04-12%20through%202027-04-22%20nonstop"
     },
     {
-     "depart": "2027-02-06",
-     "return": "2027-02-16",
-     "price": 54680,
+     "depart": "2027-04-19",
+     "return": "2027-04-29",
+     "price": 46226,
      "airport": "CDG",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR87",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-02-06%20through%202027-02-16%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-04-19%20through%202027-04-29%20nonstop"
     },
     {
-     "depart": "2027-02-13",
-     "return": "2027-02-23",
-     "price": 38422,
+     "depart": "2027-05-03",
+     "return": "2027-05-13",
+     "price": 38418,
      "airport": "CDG",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR87",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-02-13%20through%202027-02-23%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-05-03%20through%202027-05-13%20nonstop"
     },
     {
-     "depart": "2027-02-20",
-     "return": "2027-03-02",
-     "price": 46230,
+     "depart": "2027-05-10",
+     "return": "2027-05-20",
+     "price": 38418,
      "airport": "CDG",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR87",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-02-20%20through%202027-03-02%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-05-10%20through%202027-05-20%20nonstop"
     },
     {
-     "depart": "2027-02-27",
-     "return": "2027-03-09",
-     "price": 40895,
+     "depart": "2027-05-17",
+     "return": "2027-05-27",
+     "price": 38418,
      "airport": "CDG",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR87",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-02-27%20through%202027-03-09%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-05-17%20through%202027-05-27%20nonstop"
     },
     {
-     "depart": "2027-03-06",
-     "return": "2027-03-16",
-     "price": 49674,
+     "depart": "2027-05-31",
+     "return": "2027-06-10",
+     "price": 38418,
      "airport": "CDG",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR87",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-03-06%20through%202027-03-16%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-05-31%20through%202027-06-10%20nonstop"
     },
     {
-     "depart": "2027-03-13",
-     "return": "2027-03-23",
-     "price": 41865,
+     "depart": "2027-06-07",
+     "return": "2027-06-17",
+     "price": 38418,
      "airport": "CDG",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR87",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-03-13%20through%202027-03-23%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-06-07%20through%202027-06-17%20nonstop"
     },
     {
-     "depart": "2027-03-20",
-     "return": "2027-03-30",
-     "price": 41865,
+     "depart": "2027-06-14",
+     "return": "2027-06-24",
+     "price": 38418,
      "airport": "CDG",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR87",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-03-20%20through%202027-03-30%20nonstop"
-    },
-    {
-     "depart": "2027-03-27",
-     "return": "2027-04-06",
-     "price": 44972,
-     "airport": "CDG",
-     "airlines": "長榮航空",
-     "flight": "BR87",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-03-27%20through%202027-04-06%20nonstop"
-    },
-    {
-     "depart": "2027-04-03",
-     "return": "2027-04-13",
-     "price": 46230,
-     "airport": "CDG",
-     "airlines": "長榮航空",
-     "flight": "BR87",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-04-03%20through%202027-04-13%20nonstop"
-    },
-    {
-     "depart": "2027-04-10",
-     "return": "2027-04-20",
-     "price": 48704,
-     "airport": "CDG",
-     "airlines": "長榮航空",
-     "flight": "BR87",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-04-10%20through%202027-04-20%20nonstop"
-    },
-    {
-     "depart": "2027-04-17",
-     "return": "2027-04-27",
-     "price": 48704,
-     "airport": "CDG",
-     "airlines": "長榮航空",
-     "flight": "BR87",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-04-17%20through%202027-04-27%20nonstop"
-    },
-    {
-     "depart": "2027-04-24",
-     "return": "2027-05-04",
-     "price": 46230,
-     "airport": "CDG",
-     "airlines": "長榮航空",
-     "flight": "BR87",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-04-24%20through%202027-05-04%20nonstop"
-    },
-    {
-     "depart": "2027-05-01",
-     "return": "2027-05-11",
-     "price": 50111,
-     "airport": "CDG",
-     "airlines": "長榮航空",
-     "flight": "BR87",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-05-01%20through%202027-05-11%20nonstop"
-    },
-    {
-     "depart": "2027-05-08",
-     "return": "2027-05-18",
-     "price": 38422,
-     "airport": "CDG",
-     "airlines": "長榮航空",
-     "flight": "BR87",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-05-08%20through%202027-05-18%20nonstop"
-    },
-    {
-     "depart": "2027-05-15",
-     "return": "2027-05-25",
-     "price": 38422,
-     "airport": "CDG",
-     "airlines": "長榮航空",
-     "flight": "BR87",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-05-15%20through%202027-05-25%20nonstop"
-    },
-    {
-     "depart": "2027-05-22",
-     "return": "2027-06-01",
-     "price": 38422,
-     "airport": "CDG",
-     "airlines": "長榮航空",
-     "flight": "BR87",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-05-22%20through%202027-06-01%20nonstop"
-    },
-    {
-     "depart": "2027-05-29",
-     "return": "2027-06-08",
-     "price": 38422,
-     "airport": "CDG",
-     "airlines": "長榮航空",
-     "flight": "BR87",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-05-29%20through%202027-06-08%20nonstop"
-    },
-    {
-     "depart": "2027-06-05",
-     "return": "2027-06-15",
-     "price": 40895,
-     "airport": "CDG",
-     "airlines": "長榮航空",
-     "flight": "BR87",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-06-05%20through%202027-06-15%20nonstop"
-    },
-    {
-     "depart": "2027-06-12",
-     "return": "2027-06-22",
-     "price": 38422,
-     "airport": "CDG",
-     "airlines": "長榮航空",
-     "flight": "BR87",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-06-12%20through%202027-06-22%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-06-14%20through%202027-06-24%20nonstop"
     }
    ],
    "fsc": {
-    "min": null,
-    "best": null,
+    "min": 38418,
+    "best": {
+     "depart": "2026-12-28",
+     "return": "2027-01-07",
+     "price": 38418,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202026-12-28%20through%202027-01-07%20nonstop"
+    },
     "prev": null,
     "low30": null,
-    "all_time_low": null,
+    "all_time_low": 38418,
     "dropped": false,
-    "baseline": null,
-    "baseline_kind": null,
-    "discount": null,
-    "history": [],
-    "samples": []
+    "baseline": 41861,
+    "baseline_kind": "各出發日中位數",
+    "discount": 0.0822,
+    "history": [
+     {
+      "date": "2026-12-10",
+      "min": 38418
+     }
+    ],
+    "samples": [
+     {
+      "depart": "2026-12-28",
+      "return": "2027-01-07",
+      "price": 38418,
+      "airport": "CDG",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR87",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202026-12-28%20through%202027-01-07%20nonstop"
+     },
+     {
+      "depart": "2027-03-08",
+      "return": "2027-03-18",
+      "price": 44335,
+      "airport": "CDG",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR87",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-03-08%20through%202027-03-18%20nonstop"
+     },
+     {
+      "depart": "2027-03-15",
+      "return": "2027-03-25",
+      "price": 44771,
+      "airport": "CDG",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR87",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-03-15%20through%202027-03-25%20nonstop"
+     },
+     {
+      "depart": "2027-03-22",
+      "return": "2027-04-01",
+      "price": 48953,
+      "airport": "CDG",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR87",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-03-22%20through%202027-04-01%20nonstop"
+     },
+     {
+      "depart": "2027-03-29",
+      "return": "2027-04-08",
+      "price": 44335,
+      "airport": "CDG",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR87",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-03-29%20through%202027-04-08%20nonstop"
+     },
+     {
+      "depart": "2027-04-05",
+      "return": "2027-04-15",
+      "price": 41861,
+      "airport": "CDG",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR87",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-04-05%20through%202027-04-15%20nonstop"
+     },
+     {
+      "depart": "2027-04-12",
+      "return": "2027-04-22",
+      "price": 41861,
+      "airport": "CDG",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR87",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-04-12%20through%202027-04-22%20nonstop"
+     },
+     {
+      "depart": "2027-04-19",
+      "return": "2027-04-29",
+      "price": 46226,
+      "airport": "CDG",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR87",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-04-19%20through%202027-04-29%20nonstop"
+     },
+     {
+      "depart": "2027-05-03",
+      "return": "2027-05-13",
+      "price": 38418,
+      "airport": "CDG",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR87",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-05-03%20through%202027-05-13%20nonstop"
+     },
+     {
+      "depart": "2027-05-10",
+      "return": "2027-05-20",
+      "price": 38418,
+      "airport": "CDG",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR87",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-05-10%20through%202027-05-20%20nonstop"
+     },
+     {
+      "depart": "2027-05-17",
+      "return": "2027-05-27",
+      "price": 38418,
+      "airport": "CDG",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR87",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-05-17%20through%202027-05-27%20nonstop"
+     },
+     {
+      "depart": "2027-05-31",
+      "return": "2027-06-10",
+      "price": 38418,
+      "airport": "CDG",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR87",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-05-31%20through%202027-06-10%20nonstop"
+     },
+     {
+      "depart": "2027-06-07",
+      "return": "2027-06-17",
+      "price": 38418,
+      "airport": "CDG",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR87",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-06-07%20through%202027-06-17%20nonstop"
+     },
+     {
+      "depart": "2027-06-14",
+      "return": "2027-06-24",
+      "price": 38418,
+      "airport": "CDG",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR87",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202027-06-14%20through%202027-06-24%20nonstop"
+     }
+    ]
    }
   },
   {
@@ -11878,279 +11982,510 @@
    "airports": [
     "FRA"
    ],
-   "status": "throttled",
+   "status": "ok",
    "source": "google",
    "ever_direct": true,
-   "stale_from": "2026-12-09",
-   "fsc_tracked": false,
-   "min": 35504,
+   "stale_from": null,
+   "fsc_tracked": true,
+   "min": 35553,
    "best": {
-    "depart": "2027-02-13",
-    "return": "2027-02-23",
-    "price": 35504,
+    "depart": "2027-02-08",
+    "return": "2027-02-18",
+    "price": 35553,
     "airport": "FRA",
+    "code": "CI",
     "airlines": "中華航空",
     "flight": "CI61",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-13%20through%202027-02-23%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-08%20through%202027-02-18%20nonstop"
    },
-   "prev": null,
-   "low30": null,
+   "prev": 35504,
+   "low30": 35504,
    "all_time_low": 35504,
    "dropped": false,
-   "baseline": 39580,
+   "baseline": 38333,
    "baseline_kind": "各出發日中位數",
-   "discount": 0.103,
+   "discount": 0.0725,
    "history": [
     {
      "date": "2026-12-09",
      "min": 35504
+    },
+    {
+     "date": "2026-12-10",
+     "min": 35553
     }
    ],
    "samples": [
     {
-     "depart": "2026-12-19",
-     "return": "2026-12-29",
-     "price": 50675,
+     "depart": "2026-12-21",
+     "return": "2026-12-31",
+     "price": 38259,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202026-12-19%20through%202026-12-29%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202026-12-21%20through%202026-12-31%20nonstop"
     },
     {
-     "depart": "2026-12-26",
-     "return": "2027-01-05",
-     "price": 38284,
+     "depart": "2027-01-04",
+     "return": "2027-01-14",
+     "price": 41021,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202026-12-26%20through%202027-01-05%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-01-04%20through%202027-01-14%20nonstop"
     },
     {
-     "depart": "2027-01-02",
-     "return": "2027-01-12",
-     "price": 40972,
+     "depart": "2027-01-11",
+     "return": "2027-01-21",
+     "price": 56029,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-01-02%20through%202027-01-12%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-01-11%20through%202027-01-21%20nonstop"
     },
     {
-     "depart": "2027-01-09",
-     "return": "2027-01-19",
-     "price": 45552,
+     "depart": "2027-01-18",
+     "return": "2027-01-28",
+     "price": 43957,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-01-09%20through%202027-01-19%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-01-18%20through%202027-01-28%20nonstop"
     },
     {
-     "depart": "2027-01-16",
-     "return": "2027-01-26",
-     "price": 40972,
+     "depart": "2027-01-25",
+     "return": "2027-02-04",
+     "price": 38333,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-01-16%20through%202027-01-26%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-01-25%20through%202027-02-04%20nonstop"
     },
     {
-     "depart": "2027-01-23",
-     "return": "2027-02-02",
-     "price": 38284,
+     "depart": "2027-02-01",
+     "return": "2027-02-11",
+     "price": 38333,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-01-23%20through%202027-02-02%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-01%20through%202027-02-11%20nonstop"
     },
     {
-     "depart": "2027-01-30",
-     "return": "2027-02-09",
-     "price": 39580,
+     "depart": "2027-02-08",
+     "return": "2027-02-18",
+     "price": 35553,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-01-30%20through%202027-02-09%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-08%20through%202027-02-18%20nonstop"
     },
     {
-     "depart": "2027-02-06",
-     "return": "2027-02-16",
-     "price": 50956,
+     "depart": "2027-02-15",
+     "return": "2027-02-25",
+     "price": 35553,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-06%20through%202027-02-16%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-15%20through%202027-02-25%20nonstop"
     },
     {
-     "depart": "2027-02-13",
-     "return": "2027-02-23",
-     "price": 35504,
+     "depart": "2027-02-22",
+     "return": "2027-03-04",
+     "price": 35553,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-13%20through%202027-02-23%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-22%20through%202027-03-04%20nonstop"
     },
     {
-     "depart": "2027-02-20",
-     "return": "2027-03-02",
-     "price": 35504,
+     "depart": "2027-03-01",
+     "return": "2027-03-11",
+     "price": 38333,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-20%20through%202027-03-02%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-03-01%20through%202027-03-11%20nonstop"
     },
     {
-     "depart": "2027-02-27",
-     "return": "2027-03-09",
-     "price": 35504,
+     "depart": "2027-03-08",
+     "return": "2027-03-18",
+     "price": 41021,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-27%20through%202027-03-09%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-03-08%20through%202027-03-18%20nonstop"
     },
     {
-     "depart": "2027-03-06",
-     "return": "2027-03-16",
-     "price": 38284,
+     "depart": "2027-03-15",
+     "return": "2027-03-25",
+     "price": 38333,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-03-06%20through%202027-03-16%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-03-15%20through%202027-03-25%20nonstop"
     },
     {
-     "depart": "2027-03-13",
-     "return": "2027-03-23",
-     "price": 48705,
+     "depart": "2027-03-22",
+     "return": "2027-04-01",
+     "price": 38333,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-03-13%20through%202027-03-23%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-03-22%20through%202027-04-01%20nonstop"
     },
     {
-     "depart": "2027-03-20",
-     "return": "2027-03-30",
-     "price": 40972,
+     "depart": "2027-03-29",
+     "return": "2027-04-08",
+     "price": 38333,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-03-20%20through%202027-03-30%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-03-29%20through%202027-04-08%20nonstop"
     },
     {
-     "depart": "2027-03-27",
-     "return": "2027-04-06",
-     "price": 42268,
+     "depart": "2027-04-05",
+     "return": "2027-04-15",
+     "price": 42509,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-03-27%20through%202027-04-06%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-04-05%20through%202027-04-15%20nonstop"
     },
     {
-     "depart": "2027-04-03",
-     "return": "2027-04-13",
-     "price": 48705,
+     "depart": "2027-04-12",
+     "return": "2027-04-22",
+     "price": 38333,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-04-03%20through%202027-04-13%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-04-12%20through%202027-04-22%20nonstop"
     },
     {
-     "depart": "2027-04-10",
-     "return": "2027-04-20",
-     "price": 40972,
+     "depart": "2027-04-19",
+     "return": "2027-04-29",
+     "price": 38333,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-04-10%20through%202027-04-20%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-04-19%20through%202027-04-29%20nonstop"
     },
     {
-     "depart": "2027-04-17",
-     "return": "2027-04-27",
-     "price": 39580,
+     "depart": "2027-04-26",
+     "return": "2027-05-06",
+     "price": 38333,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-04-17%20through%202027-04-27%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-04-26%20through%202027-05-06%20nonstop"
     },
     {
-     "depart": "2027-04-24",
-     "return": "2027-05-04",
-     "price": 39580,
+     "depart": "2027-05-03",
+     "return": "2027-05-13",
+     "price": 38333,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-04-24%20through%202027-05-04%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-05-03%20through%202027-05-13%20nonstop"
     },
     {
-     "depart": "2027-05-01",
-     "return": "2027-05-11",
-     "price": 39580,
+     "depart": "2027-05-10",
+     "return": "2027-05-20",
+     "price": 38333,
      "airport": "FRA",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI61",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-05-01%20through%202027-05-11%20nonstop"
-    },
-    {
-     "depart": "2027-05-08",
-     "return": "2027-05-18",
-     "price": 39580,
-     "airport": "FRA",
-     "airlines": "中華航空",
-     "flight": "CI61",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-05-08%20through%202027-05-18%20nonstop"
-    },
-    {
-     "depart": "2027-05-15",
-     "return": "2027-05-25",
-     "price": 38284,
-     "airport": "FRA",
-     "airlines": "中華航空",
-     "flight": "CI61",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-05-15%20through%202027-05-25%20nonstop"
-    },
-    {
-     "depart": "2027-05-22",
-     "return": "2027-06-01",
-     "price": 38284,
-     "airport": "FRA",
-     "airlines": "中華航空",
-     "flight": "CI61",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-05-22%20through%202027-06-01%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-05-10%20through%202027-05-20%20nonstop"
     }
    ],
    "fsc": {
-    "min": null,
-    "best": null,
+    "min": 35553,
+    "best": {
+     "depart": "2027-02-08",
+     "return": "2027-02-18",
+     "price": 35553,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-08%20through%202027-02-18%20nonstop"
+    },
     "prev": null,
     "low30": null,
-    "all_time_low": null,
+    "all_time_low": 35553,
     "dropped": false,
-    "baseline": null,
-    "baseline_kind": null,
-    "discount": null,
-    "history": [],
-    "samples": []
+    "baseline": 38333,
+    "baseline_kind": "各出發日中位數",
+    "discount": 0.0725,
+    "history": [
+     {
+      "date": "2026-12-10",
+      "min": 35553
+     }
+    ],
+    "samples": [
+     {
+      "depart": "2026-12-21",
+      "return": "2026-12-31",
+      "price": 38259,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202026-12-21%20through%202026-12-31%20nonstop"
+     },
+     {
+      "depart": "2027-01-04",
+      "return": "2027-01-14",
+      "price": 41021,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-01-04%20through%202027-01-14%20nonstop"
+     },
+     {
+      "depart": "2027-01-11",
+      "return": "2027-01-21",
+      "price": 56029,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-01-11%20through%202027-01-21%20nonstop"
+     },
+     {
+      "depart": "2027-01-18",
+      "return": "2027-01-28",
+      "price": 43957,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-01-18%20through%202027-01-28%20nonstop"
+     },
+     {
+      "depart": "2027-01-25",
+      "return": "2027-02-04",
+      "price": 38333,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-01-25%20through%202027-02-04%20nonstop"
+     },
+     {
+      "depart": "2027-02-01",
+      "return": "2027-02-11",
+      "price": 38333,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-01%20through%202027-02-11%20nonstop"
+     },
+     {
+      "depart": "2027-02-08",
+      "return": "2027-02-18",
+      "price": 35553,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-08%20through%202027-02-18%20nonstop"
+     },
+     {
+      "depart": "2027-02-15",
+      "return": "2027-02-25",
+      "price": 35553,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-15%20through%202027-02-25%20nonstop"
+     },
+     {
+      "depart": "2027-02-22",
+      "return": "2027-03-04",
+      "price": 35553,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-22%20through%202027-03-04%20nonstop"
+     },
+     {
+      "depart": "2027-03-01",
+      "return": "2027-03-11",
+      "price": 38333,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-03-01%20through%202027-03-11%20nonstop"
+     },
+     {
+      "depart": "2027-03-08",
+      "return": "2027-03-18",
+      "price": 41021,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-03-08%20through%202027-03-18%20nonstop"
+     },
+     {
+      "depart": "2027-03-15",
+      "return": "2027-03-25",
+      "price": 38333,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-03-15%20through%202027-03-25%20nonstop"
+     },
+     {
+      "depart": "2027-03-22",
+      "return": "2027-04-01",
+      "price": 38333,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-03-22%20through%202027-04-01%20nonstop"
+     },
+     {
+      "depart": "2027-03-29",
+      "return": "2027-04-08",
+      "price": 38333,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-03-29%20through%202027-04-08%20nonstop"
+     },
+     {
+      "depart": "2027-04-05",
+      "return": "2027-04-15",
+      "price": 42509,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-04-05%20through%202027-04-15%20nonstop"
+     },
+     {
+      "depart": "2027-04-12",
+      "return": "2027-04-22",
+      "price": 38333,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-04-12%20through%202027-04-22%20nonstop"
+     },
+     {
+      "depart": "2027-04-19",
+      "return": "2027-04-29",
+      "price": 38333,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-04-19%20through%202027-04-29%20nonstop"
+     },
+     {
+      "depart": "2027-04-26",
+      "return": "2027-05-06",
+      "price": 38333,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-04-26%20through%202027-05-06%20nonstop"
+     },
+     {
+      "depart": "2027-05-03",
+      "return": "2027-05-13",
+      "price": 38333,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-05-03%20through%202027-05-13%20nonstop"
+     },
+     {
+      "depart": "2027-05-10",
+      "return": "2027-05-20",
+      "price": 38333,
+      "airport": "FRA",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI61",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-05-10%20through%202027-05-20%20nonstop"
+     }
+    ]
    }
   },
   {
@@ -12199,59 +12534,422 @@
    "airports": [
     "VIE"
    ],
-   "status": "throttled",
+   "status": "ok",
    "source": "google",
    "ever_direct": true,
-   "stale_from": "2026-12-09",
-   "fsc_tracked": false,
-   "min": 36121,
+   "stale_from": null,
+   "fsc_tracked": true,
+   "min": 31158,
    "best": {
-    "depart": "2027-03-13",
-    "return": "2027-03-23",
-    "price": 36121,
+    "depart": "2027-02-08",
+    "return": "2027-02-18",
+    "price": 31158,
     "airport": "VIE",
+    "code": "CI",
     "airlines": "中華航空",
-    "flight": "CI2063",
+    "flight": "CI63",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-03-13%20through%202027-03-23%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-02-08%20through%202027-02-18%20nonstop"
    },
-   "prev": null,
-   "low30": null,
-   "all_time_low": 36121,
-   "dropped": false,
-   "baseline": 36121,
+   "prev": 36121,
+   "low30": 36121,
+   "all_time_low": 31158,
+   "dropped": true,
+   "baseline": 35253,
    "baseline_kind": "各出發日中位數",
-   "discount": 0.0,
+   "discount": 0.1162,
    "history": [
     {
      "date": "2026-12-09",
      "min": 36121
+    },
+    {
+     "date": "2026-12-10",
+     "min": 31158
     }
    ],
    "samples": [
     {
-     "depart": "2027-03-13",
-     "return": "2027-03-23",
-     "price": 36121,
+     "depart": "2026-12-21",
+     "return": "2026-12-31",
+     "price": 40993,
      "airport": "VIE",
+     "code": "CI",
      "airlines": "中華航空",
-     "flight": "CI2063",
+     "flight": "CI63",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-03-13%20through%202027-03-23%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202026-12-21%20through%202026-12-31%20nonstop"
+    },
+    {
+     "depart": "2026-12-28",
+     "return": "2027-01-07",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202026-12-28%20through%202027-01-07%20nonstop"
+    },
+    {
+     "depart": "2027-01-04",
+     "return": "2027-01-14",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-01-04%20through%202027-01-14%20nonstop"
+    },
+    {
+     "depart": "2027-01-11",
+     "return": "2027-01-21",
+     "price": 36117,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-01-11%20through%202027-01-21%20nonstop"
+    },
+    {
+     "depart": "2027-01-18",
+     "return": "2027-01-28",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-01-18%20through%202027-01-28%20nonstop"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-02-04",
+     "price": 37461,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-01-25%20through%202027-02-04%20nonstop"
+    },
+    {
+     "depart": "2027-02-01",
+     "return": "2027-02-11",
+     "price": 42898,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-02-01%20through%202027-02-11%20nonstop"
+    },
+    {
+     "depart": "2027-02-08",
+     "return": "2027-02-18",
+     "price": 31158,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-02-08%20through%202027-02-18%20nonstop"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-25",
+     "price": 31158,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-02-15%20through%202027-02-25%20nonstop"
+    },
+    {
+     "depart": "2027-02-22",
+     "return": "2027-03-04",
+     "price": 31158,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-02-22%20through%202027-03-04%20nonstop"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-11",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-03-01%20through%202027-03-11%20nonstop"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-18",
+     "price": 36117,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-03-08%20through%202027-03-18%20nonstop"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-25",
+     "price": 40149,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-03-15%20through%202027-03-25%20nonstop"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-04-01",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-03-22%20through%202027-04-01%20nonstop"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-08",
+     "price": 37461,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-03-29%20through%202027-04-08%20nonstop"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-15",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-04-05%20through%202027-04-15%20nonstop"
     }
    ],
    "fsc": {
-    "min": null,
-    "best": null,
+    "min": 31158,
+    "best": {
+     "depart": "2027-02-08",
+     "return": "2027-02-18",
+     "price": 31158,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-02-08%20through%202027-02-18%20nonstop"
+    },
     "prev": null,
     "low30": null,
-    "all_time_low": null,
+    "all_time_low": 31158,
     "dropped": false,
-    "baseline": null,
-    "baseline_kind": null,
-    "discount": null,
-    "history": [],
-    "samples": []
+    "baseline": 35253,
+    "baseline_kind": "各出發日中位數",
+    "discount": 0.1162,
+    "history": [
+     {
+      "date": "2026-12-10",
+      "min": 31158
+     }
+    ],
+    "samples": [
+     {
+      "depart": "2026-12-21",
+      "return": "2026-12-31",
+      "price": 40993,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202026-12-21%20through%202026-12-31%20nonstop"
+     },
+     {
+      "depart": "2026-12-28",
+      "return": "2027-01-07",
+      "price": 35253,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202026-12-28%20through%202027-01-07%20nonstop"
+     },
+     {
+      "depart": "2027-01-04",
+      "return": "2027-01-14",
+      "price": 35253,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-01-04%20through%202027-01-14%20nonstop"
+     },
+     {
+      "depart": "2027-01-11",
+      "return": "2027-01-21",
+      "price": 36117,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-01-11%20through%202027-01-21%20nonstop"
+     },
+     {
+      "depart": "2027-01-18",
+      "return": "2027-01-28",
+      "price": 35253,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-01-18%20through%202027-01-28%20nonstop"
+     },
+     {
+      "depart": "2027-01-25",
+      "return": "2027-02-04",
+      "price": 37461,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-01-25%20through%202027-02-04%20nonstop"
+     },
+     {
+      "depart": "2027-02-01",
+      "return": "2027-02-11",
+      "price": 42898,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-02-01%20through%202027-02-11%20nonstop"
+     },
+     {
+      "depart": "2027-02-08",
+      "return": "2027-02-18",
+      "price": 31158,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-02-08%20through%202027-02-18%20nonstop"
+     },
+     {
+      "depart": "2027-02-15",
+      "return": "2027-02-25",
+      "price": 31158,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-02-15%20through%202027-02-25%20nonstop"
+     },
+     {
+      "depart": "2027-02-22",
+      "return": "2027-03-04",
+      "price": 31158,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-02-22%20through%202027-03-04%20nonstop"
+     },
+     {
+      "depart": "2027-03-01",
+      "return": "2027-03-11",
+      "price": 35253,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-03-01%20through%202027-03-11%20nonstop"
+     },
+     {
+      "depart": "2027-03-08",
+      "return": "2027-03-18",
+      "price": 36117,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-03-08%20through%202027-03-18%20nonstop"
+     },
+     {
+      "depart": "2027-03-15",
+      "return": "2027-03-25",
+      "price": 40149,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-03-15%20through%202027-03-25%20nonstop"
+     },
+     {
+      "depart": "2027-03-22",
+      "return": "2027-04-01",
+      "price": 35253,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-03-22%20through%202027-04-01%20nonstop"
+     },
+     {
+      "depart": "2027-03-29",
+      "return": "2027-04-08",
+      "price": 37461,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-03-29%20through%202027-04-08%20nonstop"
+     },
+     {
+      "depart": "2027-04-05",
+      "return": "2027-04-15",
+      "price": 35253,
+      "airport": "VIE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI63",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-04-05%20through%202027-04-15%20nonstop"
+     }
+    ]
    }
   },
   {
@@ -12335,189 +13033,180 @@
    "airports": [
     "MXP"
    ],
-   "status": "throttled",
+   "status": "ok",
    "source": "google",
    "ever_direct": true,
-   "stale_from": "2026-12-09",
-   "fsc_tracked": false,
-   "min": 34483,
+   "stale_from": null,
+   "fsc_tracked": true,
+   "min": 34479,
    "best": {
-    "depart": "2027-02-13",
-    "return": "2027-02-23",
-    "price": 34483,
+    "depart": "2027-03-01",
+    "return": "2027-03-11",
+    "price": 34479,
     "airport": "MXP",
+    "code": "BR",
     "airlines": "長榮航空",
     "flight": "BR95",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-02-13%20through%202027-02-23%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-03-01%20through%202027-03-11%20nonstop"
    },
-   "prev": null,
-   "low30": null,
-   "all_time_low": 34483,
+   "prev": 34483,
+   "low30": 34483,
+   "all_time_low": 34479,
    "dropped": false,
-   "baseline": 43795,
+   "baseline": 44761,
    "baseline_kind": "各出發日中位數",
-   "discount": 0.2126,
+   "discount": 0.2297,
    "history": [
     {
      "date": "2026-12-09",
      "min": 34483
+    },
+    {
+     "date": "2026-12-10",
+     "min": 34479
     }
    ],
    "samples": [
     {
-     "depart": "2026-12-19",
-     "return": "2026-12-29",
-     "price": 57817,
+     "depart": "2026-12-21",
+     "return": "2026-12-31",
+     "price": 47110,
      "airport": "MXP",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR95",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202026-12-19%20through%202026-12-29%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202026-12-21%20through%202026-12-31%20nonstop"
     },
     {
-     "depart": "2026-12-26",
-     "return": "2027-01-05",
-     "price": 35502,
+     "depart": "2027-01-04",
+     "return": "2027-01-14",
+     "price": 58778,
      "airport": "MXP",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR95",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202026-12-26%20through%202027-01-05%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-01-04%20through%202027-01-14%20nonstop"
     },
     {
-     "depart": "2027-01-02",
-     "return": "2027-01-12",
-     "price": 41564,
+     "depart": "2027-03-01",
+     "return": "2027-03-11",
+     "price": 34479,
      "airport": "MXP",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR95",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-01-02%20through%202027-01-12%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-03-01%20through%202027-03-11%20nonstop"
     },
     {
-     "depart": "2027-01-09",
-     "return": "2027-01-19",
-     "price": 47142,
+     "depart": "2027-03-15",
+     "return": "2027-03-25",
+     "price": 44761,
      "airport": "MXP",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR95",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-01-09%20through%202027-01-19%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-03-15%20through%202027-03-25%20nonstop"
     },
     {
-     "depart": "2027-01-16",
-     "return": "2027-01-26",
-     "price": 47142,
+     "depart": "2027-03-22",
+     "return": "2027-04-01",
+     "price": 34479,
      "airport": "MXP",
+     "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR95",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-01-16%20through%202027-01-26%20nonstop"
-    },
-    {
-     "depart": "2027-01-23",
-     "return": "2027-02-02",
-     "price": 41564,
-     "airport": "MXP",
-     "airlines": "長榮航空",
-     "flight": "BR95",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-01-23%20through%202027-02-02%20nonstop"
-    },
-    {
-     "depart": "2027-02-13",
-     "return": "2027-02-23",
-     "price": 34483,
-     "airport": "MXP",
-     "airlines": "長榮航空",
-     "flight": "BR95",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-02-13%20through%202027-02-23%20nonstop"
-    },
-    {
-     "depart": "2027-02-20",
-     "return": "2027-03-02",
-     "price": 35502,
-     "airport": "MXP",
-     "airlines": "長榮航空",
-     "flight": "BR95",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-02-20%20through%202027-03-02%20nonstop"
-    },
-    {
-     "depart": "2027-02-27",
-     "return": "2027-03-09",
-     "price": 37732,
-     "airport": "MXP",
-     "airlines": "長榮航空",
-     "flight": "BR95",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-02-27%20through%202027-03-09%20nonstop"
-    },
-    {
-     "depart": "2027-03-06",
-     "return": "2027-03-16",
-     "price": 42583,
-     "airport": "MXP",
-     "airlines": "長榮航空",
-     "flight": "BR95",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-03-06%20through%202027-03-16%20nonstop"
-    },
-    {
-     "depart": "2027-03-13",
-     "return": "2027-03-23",
-     "price": 44765,
-     "airport": "MXP",
-     "airlines": "長榮航空",
-     "flight": "BR95",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-03-13%20through%202027-03-23%20nonstop"
-    },
-    {
-     "depart": "2027-03-20",
-     "return": "2027-03-30",
-     "price": 43795,
-     "airport": "MXP",
-     "airlines": "長榮航空",
-     "flight": "BR95",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-03-20%20through%202027-03-30%20nonstop"
-    },
-    {
-     "depart": "2027-03-27",
-     "return": "2027-04-06",
-     "price": 48645,
-     "airport": "MXP",
-     "airlines": "長榮航空",
-     "flight": "BR95",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-03-27%20through%202027-04-06%20nonstop"
-    },
-    {
-     "depart": "2027-04-03",
-     "return": "2027-04-13",
-     "price": 43795,
-     "airport": "MXP",
-     "airlines": "長榮航空",
-     "flight": "BR95",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-04-03%20through%202027-04-13%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-03-22%20through%202027-04-01%20nonstop"
     }
    ],
    "fsc": {
-    "min": null,
-    "best": null,
+    "min": 34479,
+    "best": {
+     "depart": "2027-03-01",
+     "return": "2027-03-11",
+     "price": 34479,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-03-01%20through%202027-03-11%20nonstop"
+    },
     "prev": null,
     "low30": null,
-    "all_time_low": null,
+    "all_time_low": 34479,
     "dropped": false,
-    "baseline": null,
-    "baseline_kind": null,
-    "discount": null,
-    "history": [],
-    "samples": []
+    "baseline": 44761,
+    "baseline_kind": "各出發日中位數",
+    "discount": 0.2297,
+    "history": [
+     {
+      "date": "2026-12-10",
+      "min": 34479
+     }
+    ],
+    "samples": [
+     {
+      "depart": "2026-12-21",
+      "return": "2026-12-31",
+      "price": 47110,
+      "airport": "MXP",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR95",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202026-12-21%20through%202026-12-31%20nonstop"
+     },
+     {
+      "depart": "2027-01-04",
+      "return": "2027-01-14",
+      "price": 58778,
+      "airport": "MXP",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR95",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-01-04%20through%202027-01-14%20nonstop"
+     },
+     {
+      "depart": "2027-03-01",
+      "return": "2027-03-11",
+      "price": 34479,
+      "airport": "MXP",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR95",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-03-01%20through%202027-03-11%20nonstop"
+     },
+     {
+      "depart": "2027-03-15",
+      "return": "2027-03-25",
+      "price": 44761,
+      "airport": "MXP",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR95",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-03-15%20through%202027-03-25%20nonstop"
+     },
+     {
+      "depart": "2027-03-22",
+      "return": "2027-04-01",
+      "price": 34479,
+      "airport": "MXP",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR95",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-03-22%20through%202027-04-01%20nonstop"
+     }
+    ]
    }
   },
   {
@@ -12528,309 +13217,312 @@
    "airports": [
     "SYD"
    ],
-   "status": "throttled",
+   "status": "ok",
    "source": "google",
    "ever_direct": true,
-   "stale_from": "2026-12-09",
-   "fsc_tracked": false,
-   "min": 28253,
+   "stale_from": null,
+   "fsc_tracked": true,
+   "min": 28241,
    "best": {
-    "depart": "2027-02-13",
-    "return": "2027-02-23",
-    "price": 28253,
+    "depart": "2027-02-15",
+    "return": "2027-02-25",
+    "price": 28241,
     "airport": "SYD",
+    "code": "CI",
     "airlines": "中華航空",
     "flight": "CI51",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-02-13%20through%202027-02-23%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-02-15%20through%202027-02-25%20nonstop"
    },
-   "prev": null,
-   "low30": null,
-   "all_time_low": 28253,
+   "prev": 28253,
+   "low30": 28253,
+   "all_time_low": 28241,
    "dropped": false,
-   "baseline": 29630,
+   "baseline": 28241,
    "baseline_kind": "各出發日中位數",
-   "discount": 0.0465,
+   "discount": 0.0,
    "history": [
     {
      "date": "2026-12-09",
      "min": 28253
+    },
+    {
+     "date": "2026-12-10",
+     "min": 28241
     }
    ],
    "samples": [
     {
-     "depart": "2026-12-19",
-     "return": "2026-12-29",
-     "price": 49547,
+     "depart": "2026-12-21",
+     "return": "2026-12-31",
+     "price": 34957,
      "airport": "SYD",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI51",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202026-12-19%20through%202026-12-29%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202026-12-21%20through%202026-12-31%20nonstop"
     },
     {
-     "depart": "2026-12-26",
-     "return": "2027-01-05",
-     "price": 43939,
+     "depart": "2027-01-04",
+     "return": "2027-01-14",
+     "price": 37951,
      "airport": "SYD",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI51",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202026-12-26%20through%202027-01-05%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-01-04%20through%202027-01-14%20nonstop"
     },
     {
-     "depart": "2027-01-02",
-     "return": "2027-01-12",
-     "price": 44789,
+     "depart": "2027-02-01",
+     "return": "2027-02-11",
+     "price": 54765,
      "airport": "SYD",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI51",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-01-02%20through%202027-01-12%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-02-01%20through%202027-02-11%20nonstop"
     },
     {
-     "depart": "2027-01-09",
-     "return": "2027-01-19",
-     "price": 52992,
+     "depart": "2027-02-15",
+     "return": "2027-02-25",
+     "price": 28241,
      "airport": "SYD",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI51",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-01-09%20through%202027-01-19%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-02-15%20through%202027-02-25%20nonstop"
     },
     {
-     "depart": "2027-01-16",
-     "return": "2027-01-26",
-     "price": 52992,
+     "depart": "2027-03-08",
+     "return": "2027-03-18",
+     "price": 28241,
      "airport": "SYD",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI51",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-01-16%20through%202027-01-26%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-03-08%20through%202027-03-18%20nonstop"
     },
     {
-     "depart": "2027-01-23",
-     "return": "2027-02-02",
-     "price": 55667,
+     "depart": "2027-04-05",
+     "return": "2027-04-15",
+     "price": 28241,
      "airport": "SYD",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI51",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-01-23%20through%202027-02-02%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-04-05%20through%202027-04-15%20nonstop"
     },
     {
-     "depart": "2027-01-30",
-     "return": "2027-02-09",
-     "price": 55667,
+     "depart": "2027-04-12",
+     "return": "2027-04-22",
+     "price": 28241,
      "airport": "SYD",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI51",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-01-30%20through%202027-02-09%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-04-12%20through%202027-04-22%20nonstop"
     },
     {
-     "depart": "2027-02-06",
-     "return": "2027-02-16",
-     "price": 57747,
+     "depart": "2027-04-19",
+     "return": "2027-04-29",
+     "price": 28241,
      "airport": "SYD",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI51",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-02-06%20through%202027-02-16%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-04-19%20through%202027-04-29%20nonstop"
     },
     {
-     "depart": "2027-02-13",
-     "return": "2027-02-23",
-     "price": 28253,
+     "depart": "2027-05-24",
+     "return": "2027-06-03",
+     "price": 29618,
      "airport": "SYD",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI51",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-02-13%20through%202027-02-23%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-05-24%20through%202027-06-03%20nonstop"
     },
     {
-     "depart": "2027-02-20",
-     "return": "2027-03-02",
-     "price": 28253,
+     "depart": "2027-06-07",
+     "return": "2027-06-17",
+     "price": 28241,
      "airport": "SYD",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI51",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-02-20%20through%202027-03-02%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-06-07%20through%202027-06-17%20nonstop"
     },
     {
-     "depart": "2027-02-27",
-     "return": "2027-03-09",
-     "price": 28253,
+     "depart": "2027-06-14",
+     "return": "2027-06-24",
+     "price": 28241,
      "airport": "SYD",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI51",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-02-27%20through%202027-03-09%20nonstop"
-    },
-    {
-     "depart": "2027-03-06",
-     "return": "2027-03-16",
-     "price": 28253,
-     "airport": "SYD",
-     "airlines": "中華航空",
-     "flight": "CI51",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-03-06%20through%202027-03-16%20nonstop"
-    },
-    {
-     "depart": "2027-03-13",
-     "return": "2027-03-23",
-     "price": 28253,
-     "airport": "SYD",
-     "airlines": "中華航空",
-     "flight": "CI51",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-03-13%20through%202027-03-23%20nonstop"
-    },
-    {
-     "depart": "2027-03-20",
-     "return": "2027-03-30",
-     "price": 28253,
-     "airport": "SYD",
-     "airlines": "中華航空",
-     "flight": "CI51",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-03-20%20through%202027-03-30%20nonstop"
-    },
-    {
-     "depart": "2027-03-27",
-     "return": "2027-04-06",
-     "price": 30764,
-     "airport": "SYD",
-     "airlines": "中華航空",
-     "flight": "CI51",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-03-27%20through%202027-04-06%20nonstop"
-    },
-    {
-     "depart": "2027-04-03",
-     "return": "2027-04-13",
-     "price": 36110,
-     "airport": "SYD",
-     "airlines": "中華航空",
-     "flight": "CI51",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-04-03%20through%202027-04-13%20nonstop"
-    },
-    {
-     "depart": "2027-04-10",
-     "return": "2027-04-20",
-     "price": 28253,
-     "airport": "SYD",
-     "airlines": "中華航空",
-     "flight": "CI51",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-04-10%20through%202027-04-20%20nonstop"
-    },
-    {
-     "depart": "2027-04-17",
-     "return": "2027-04-27",
-     "price": 28253,
-     "airport": "SYD",
-     "airlines": "中華航空",
-     "flight": "CI51",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-04-17%20through%202027-04-27%20nonstop"
-    },
-    {
-     "depart": "2027-04-24",
-     "return": "2027-05-04",
-     "price": 30764,
-     "airport": "SYD",
-     "airlines": "中華航空",
-     "flight": "CI51",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-04-24%20through%202027-05-04%20nonstop"
-    },
-    {
-     "depart": "2027-05-01",
-     "return": "2027-05-11",
-     "price": 29630,
-     "airport": "SYD",
-     "airlines": "中華航空",
-     "flight": "CI51",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-05-01%20through%202027-05-11%20nonstop"
-    },
-    {
-     "depart": "2027-05-08",
-     "return": "2027-05-18",
-     "price": 28253,
-     "airport": "SYD",
-     "airlines": "中華航空",
-     "flight": "CI51",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-05-08%20through%202027-05-18%20nonstop"
-    },
-    {
-     "depart": "2027-05-15",
-     "return": "2027-05-25",
-     "price": 28253,
-     "airport": "SYD",
-     "airlines": "中華航空",
-     "flight": "CI51",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-05-15%20through%202027-05-25%20nonstop"
-    },
-    {
-     "depart": "2027-05-22",
-     "return": "2027-06-01",
-     "price": 28253,
-     "airport": "SYD",
-     "airlines": "中華航空",
-     "flight": "CI51",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-05-22%20through%202027-06-01%20nonstop"
-    },
-    {
-     "depart": "2027-05-29",
-     "return": "2027-06-08",
-     "price": 29630,
-     "airport": "SYD",
-     "airlines": "中華航空",
-     "flight": "CI51",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-05-29%20through%202027-06-08%20nonstop"
-    },
-    {
-     "depart": "2027-06-05",
-     "return": "2027-06-15",
-     "price": 28253,
-     "airport": "SYD",
-     "airlines": "中華航空",
-     "flight": "CI51",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-06-05%20through%202027-06-15%20nonstop"
-    },
-    {
-     "depart": "2027-06-12",
-     "return": "2027-06-22",
-     "price": 28253,
-     "airport": "SYD",
-     "airlines": "中華航空",
-     "flight": "CI51",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-06-12%20through%202027-06-22%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-06-14%20through%202027-06-24%20nonstop"
     }
    ],
    "fsc": {
-    "min": null,
-    "best": null,
+    "min": 28241,
+    "best": {
+     "depart": "2027-02-15",
+     "return": "2027-02-25",
+     "price": 28241,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-02-15%20through%202027-02-25%20nonstop"
+    },
     "prev": null,
     "low30": null,
-    "all_time_low": null,
+    "all_time_low": 28241,
     "dropped": false,
-    "baseline": null,
-    "baseline_kind": null,
-    "discount": null,
-    "history": [],
-    "samples": []
+    "baseline": 28241,
+    "baseline_kind": "各出發日中位數",
+    "discount": 0.0,
+    "history": [
+     {
+      "date": "2026-12-10",
+      "min": 28241
+     }
+    ],
+    "samples": [
+     {
+      "depart": "2026-12-21",
+      "return": "2026-12-31",
+      "price": 34957,
+      "airport": "SYD",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI51",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202026-12-21%20through%202026-12-31%20nonstop"
+     },
+     {
+      "depart": "2027-01-04",
+      "return": "2027-01-14",
+      "price": 37951,
+      "airport": "SYD",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI51",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-01-04%20through%202027-01-14%20nonstop"
+     },
+     {
+      "depart": "2027-02-01",
+      "return": "2027-02-11",
+      "price": 54765,
+      "airport": "SYD",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI51",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-02-01%20through%202027-02-11%20nonstop"
+     },
+     {
+      "depart": "2027-02-15",
+      "return": "2027-02-25",
+      "price": 28241,
+      "airport": "SYD",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI51",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-02-15%20through%202027-02-25%20nonstop"
+     },
+     {
+      "depart": "2027-03-08",
+      "return": "2027-03-18",
+      "price": 28241,
+      "airport": "SYD",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI51",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-03-08%20through%202027-03-18%20nonstop"
+     },
+     {
+      "depart": "2027-04-05",
+      "return": "2027-04-15",
+      "price": 28241,
+      "airport": "SYD",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI51",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-04-05%20through%202027-04-15%20nonstop"
+     },
+     {
+      "depart": "2027-04-12",
+      "return": "2027-04-22",
+      "price": 28241,
+      "airport": "SYD",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI51",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-04-12%20through%202027-04-22%20nonstop"
+     },
+     {
+      "depart": "2027-04-19",
+      "return": "2027-04-29",
+      "price": 28241,
+      "airport": "SYD",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI51",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-04-19%20through%202027-04-29%20nonstop"
+     },
+     {
+      "depart": "2027-05-24",
+      "return": "2027-06-03",
+      "price": 29618,
+      "airport": "SYD",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI51",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-05-24%20through%202027-06-03%20nonstop"
+     },
+     {
+      "depart": "2027-06-07",
+      "return": "2027-06-17",
+      "price": 28241,
+      "airport": "SYD",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI51",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-06-07%20through%202027-06-17%20nonstop"
+     },
+     {
+      "depart": "2027-06-14",
+      "return": "2027-06-24",
+      "price": 28241,
+      "airport": "SYD",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI51",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-06-14%20through%202027-06-24%20nonstop"
+     }
+    ]
    }
   },
   {
@@ -12841,279 +13533,444 @@
    "airports": [
     "MEL"
    ],
-   "status": "throttled",
+   "status": "ok",
    "source": "google",
    "ever_direct": true,
-   "stale_from": "2026-12-09",
-   "fsc_tracked": false,
-   "min": 28713,
+   "stale_from": null,
+   "fsc_tracked": true,
+   "min": 28700,
    "best": {
-    "depart": "2027-03-06",
-    "return": "2027-03-16",
-    "price": 28713,
+    "depart": "2027-03-08",
+    "return": "2027-03-18",
+    "price": 28700,
     "airport": "MEL",
+    "code": "CI",
     "airlines": "中華航空",
     "flight": "CI57",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-06%20through%202027-03-16%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-08%20through%202027-03-18%20nonstop"
    },
-   "prev": null,
-   "low30": null,
-   "all_time_low": 28713,
+   "prev": 28713,
+   "low30": 28713,
+   "all_time_low": 28700,
    "dropped": false,
-   "baseline": 30141,
+   "baseline": 28700,
    "baseline_kind": "各出發日中位數",
-   "discount": 0.0474,
+   "discount": 0.0,
    "history": [
     {
      "date": "2026-12-09",
      "min": 28713
+    },
+    {
+     "date": "2026-12-10",
+     "min": 28700
     }
    ],
    "samples": [
     {
-     "depart": "2026-12-19",
-     "return": "2026-12-29",
-     "price": 56314,
+     "depart": "2026-12-21",
+     "return": "2026-12-31",
+     "price": 42760,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202026-12-19%20through%202026-12-29%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202026-12-21%20through%202026-12-31%20nonstop"
     },
     {
-     "depart": "2026-12-26",
-     "return": "2027-01-05",
-     "price": 44652,
+     "depart": "2027-01-18",
+     "return": "2027-01-28",
+     "price": 48920,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202026-12-26%20through%202027-01-05%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-01-18%20through%202027-01-28%20nonstop"
     },
     {
-     "depart": "2027-01-02",
-     "return": "2027-01-12",
-     "price": 44052,
+     "depart": "2027-01-25",
+     "return": "2027-02-04",
+     "price": 54191,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-01-02%20through%202027-01-12%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-01-25%20through%202027-02-04%20nonstop"
     },
     {
-     "depart": "2027-01-09",
-     "return": "2027-01-19",
-     "price": 46508,
+     "depart": "2027-03-08",
+     "return": "2027-03-18",
+     "price": 28700,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-01-09%20through%202027-01-19%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-08%20through%202027-03-18%20nonstop"
     },
     {
-     "depart": "2027-01-16",
-     "return": "2027-01-26",
-     "price": 52813,
+     "depart": "2027-03-15",
+     "return": "2027-03-25",
+     "price": 37260,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-01-16%20through%202027-01-26%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-15%20through%202027-03-25%20nonstop"
     },
     {
-     "depart": "2027-01-30",
-     "return": "2027-02-09",
-     "price": 54838,
+     "depart": "2027-03-22",
+     "return": "2027-04-01",
+     "price": 28700,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-01-30%20through%202027-02-09%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-22%20through%202027-04-01%20nonstop"
     },
     {
-     "depart": "2027-02-06",
-     "return": "2027-02-16",
-     "price": 52926,
+     "depart": "2027-03-29",
+     "return": "2027-04-08",
+     "price": 30128,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-02-06%20through%202027-02-16%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-29%20through%202027-04-08%20nonstop"
     },
     {
-     "depart": "2027-02-13",
-     "return": "2027-02-23",
-     "price": 35223,
+     "depart": "2027-04-05",
+     "return": "2027-04-15",
+     "price": 28700,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-02-13%20through%202027-02-23%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-04-05%20through%202027-04-15%20nonstop"
     },
     {
-     "depart": "2027-02-20",
-     "return": "2027-03-02",
-     "price": 30141,
+     "depart": "2027-04-12",
+     "return": "2027-04-22",
+     "price": 32191,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-02-20%20through%202027-03-02%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-04-12%20through%202027-04-22%20nonstop"
     },
     {
-     "depart": "2027-02-27",
-     "return": "2027-03-09",
-     "price": 32967,
+     "depart": "2027-04-19",
+     "return": "2027-04-29",
+     "price": 28700,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-02-27%20through%202027-03-09%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-04-19%20through%202027-04-29%20nonstop"
     },
     {
-     "depart": "2027-03-06",
-     "return": "2027-03-16",
-     "price": 28713,
+     "depart": "2027-04-26",
+     "return": "2027-05-06",
+     "price": 28700,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-06%20through%202027-03-16%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-04-26%20through%202027-05-06%20nonstop"
     },
     {
-     "depart": "2027-03-13",
-     "return": "2027-03-23",
-     "price": 34448,
+     "depart": "2027-05-10",
+     "return": "2027-05-20",
+     "price": 28700,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-13%20through%202027-03-23%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-05-10%20through%202027-05-20%20nonstop"
     },
     {
-     "depart": "2027-03-20",
-     "return": "2027-03-30",
-     "price": 30141,
+     "depart": "2027-05-17",
+     "return": "2027-05-27",
+     "price": 28700,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-20%20through%202027-03-30%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-05-17%20through%202027-05-27%20nonstop"
     },
     {
-     "depart": "2027-03-27",
-     "return": "2027-04-06",
-     "price": 30141,
+     "depart": "2027-05-24",
+     "return": "2027-06-03",
+     "price": 28700,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-27%20through%202027-04-06%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-05-24%20through%202027-06-03%20nonstop"
     },
     {
-     "depart": "2027-04-10",
-     "return": "2027-04-20",
-     "price": 41495,
+     "depart": "2027-05-31",
+     "return": "2027-06-10",
+     "price": 28700,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-04-10%20through%202027-04-20%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-05-31%20through%202027-06-10%20nonstop"
     },
     {
-     "depart": "2027-04-17",
-     "return": "2027-04-27",
-     "price": 30141,
+     "depart": "2027-06-07",
+     "return": "2027-06-17",
+     "price": 29941,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-04-17%20through%202027-04-27%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-06-07%20through%202027-06-17%20nonstop"
     },
     {
-     "depart": "2027-04-24",
-     "return": "2027-05-04",
-     "price": 30141,
+     "depart": "2027-06-14",
+     "return": "2027-06-24",
+     "price": 30128,
      "airport": "MEL",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI57",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-04-24%20through%202027-05-04%20nonstop"
-    },
-    {
-     "depart": "2027-05-01",
-     "return": "2027-05-11",
-     "price": 28713,
-     "airport": "MEL",
-     "airlines": "中華航空",
-     "flight": "CI57",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-05-01%20through%202027-05-11%20nonstop"
-    },
-    {
-     "depart": "2027-05-15",
-     "return": "2027-05-25",
-     "price": 28713,
-     "airport": "MEL",
-     "airlines": "中華航空",
-     "flight": "CI57",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-05-15%20through%202027-05-25%20nonstop"
-    },
-    {
-     "depart": "2027-05-22",
-     "return": "2027-06-01",
-     "price": 28713,
-     "airport": "MEL",
-     "airlines": "中華航空",
-     "flight": "CI57",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-05-22%20through%202027-06-01%20nonstop"
-    },
-    {
-     "depart": "2027-05-29",
-     "return": "2027-06-08",
-     "price": 28713,
-     "airport": "MEL",
-     "airlines": "中華航空",
-     "flight": "CI57",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-05-29%20through%202027-06-08%20nonstop"
-    },
-    {
-     "depart": "2027-06-05",
-     "return": "2027-06-15",
-     "price": 28713,
-     "airport": "MEL",
-     "airlines": "中華航空",
-     "flight": "CI57",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-06-05%20through%202027-06-15%20nonstop"
-    },
-    {
-     "depart": "2027-06-12",
-     "return": "2027-06-22",
-     "price": 30141,
-     "airport": "MEL",
-     "airlines": "中華航空",
-     "flight": "CI57",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-06-12%20through%202027-06-22%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-06-14%20through%202027-06-24%20nonstop"
     }
    ],
    "fsc": {
-    "min": null,
-    "best": null,
+    "min": 28700,
+    "best": {
+     "depart": "2027-03-08",
+     "return": "2027-03-18",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-08%20through%202027-03-18%20nonstop"
+    },
     "prev": null,
     "low30": null,
-    "all_time_low": null,
+    "all_time_low": 28700,
     "dropped": false,
-    "baseline": null,
-    "baseline_kind": null,
-    "discount": null,
-    "history": [],
-    "samples": []
+    "baseline": 28700,
+    "baseline_kind": "各出發日中位數",
+    "discount": 0.0,
+    "history": [
+     {
+      "date": "2026-12-10",
+      "min": 28700
+     }
+    ],
+    "samples": [
+     {
+      "depart": "2026-12-21",
+      "return": "2026-12-31",
+      "price": 42760,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202026-12-21%20through%202026-12-31%20nonstop"
+     },
+     {
+      "depart": "2027-01-18",
+      "return": "2027-01-28",
+      "price": 48920,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-01-18%20through%202027-01-28%20nonstop"
+     },
+     {
+      "depart": "2027-01-25",
+      "return": "2027-02-04",
+      "price": 54191,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-01-25%20through%202027-02-04%20nonstop"
+     },
+     {
+      "depart": "2027-03-08",
+      "return": "2027-03-18",
+      "price": 28700,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-08%20through%202027-03-18%20nonstop"
+     },
+     {
+      "depart": "2027-03-15",
+      "return": "2027-03-25",
+      "price": 37260,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-15%20through%202027-03-25%20nonstop"
+     },
+     {
+      "depart": "2027-03-22",
+      "return": "2027-04-01",
+      "price": 28700,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-22%20through%202027-04-01%20nonstop"
+     },
+     {
+      "depart": "2027-03-29",
+      "return": "2027-04-08",
+      "price": 30128,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-29%20through%202027-04-08%20nonstop"
+     },
+     {
+      "depart": "2027-04-05",
+      "return": "2027-04-15",
+      "price": 28700,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-04-05%20through%202027-04-15%20nonstop"
+     },
+     {
+      "depart": "2027-04-12",
+      "return": "2027-04-22",
+      "price": 32191,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-04-12%20through%202027-04-22%20nonstop"
+     },
+     {
+      "depart": "2027-04-19",
+      "return": "2027-04-29",
+      "price": 28700,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-04-19%20through%202027-04-29%20nonstop"
+     },
+     {
+      "depart": "2027-04-26",
+      "return": "2027-05-06",
+      "price": 28700,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-04-26%20through%202027-05-06%20nonstop"
+     },
+     {
+      "depart": "2027-05-10",
+      "return": "2027-05-20",
+      "price": 28700,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-05-10%20through%202027-05-20%20nonstop"
+     },
+     {
+      "depart": "2027-05-17",
+      "return": "2027-05-27",
+      "price": 28700,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-05-17%20through%202027-05-27%20nonstop"
+     },
+     {
+      "depart": "2027-05-24",
+      "return": "2027-06-03",
+      "price": 28700,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-05-24%20through%202027-06-03%20nonstop"
+     },
+     {
+      "depart": "2027-05-31",
+      "return": "2027-06-10",
+      "price": 28700,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-05-31%20through%202027-06-10%20nonstop"
+     },
+     {
+      "depart": "2027-06-07",
+      "return": "2027-06-17",
+      "price": 29941,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-06-07%20through%202027-06-17%20nonstop"
+     },
+     {
+      "depart": "2027-06-14",
+      "return": "2027-06-24",
+      "price": 30128,
+      "airport": "MEL",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI57",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-06-14%20through%202027-06-24%20nonstop"
+     }
+    ]
    }
   },
   {
@@ -13124,309 +13981,598 @@
    "airports": [
     "BNE"
    ],
-   "status": "throttled",
+   "status": "ok",
    "source": "google",
    "ever_direct": true,
-   "stale_from": "2026-12-09",
-   "fsc_tracked": false,
-   "min": 26027,
+   "stale_from": null,
+   "fsc_tracked": true,
+   "min": 26013,
    "best": {
-    "depart": "2027-02-27",
-    "return": "2027-03-09",
-    "price": 26027,
+    "depart": "2027-04-19",
+    "return": "2027-04-29",
+    "price": 26013,
     "airport": "BNE",
+    "code": "CI",
     "airlines": "中華航空",
     "flight": "CI53",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-02-27%20through%202027-03-09%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-19%20through%202027-04-29%20nonstop"
    },
-   "prev": null,
-   "low30": null,
-   "all_time_low": 26027,
+   "prev": 26027,
+   "low30": 26027,
+   "all_time_low": 26013,
    "dropped": false,
-   "baseline": 30304,
+   "baseline": 29074,
    "baseline_kind": "各出發日中位數",
-   "discount": 0.1411,
+   "discount": 0.1053,
    "history": [
     {
      "date": "2026-12-09",
      "min": 26027
+    },
+    {
+     "date": "2026-12-10",
+     "min": 26013
     }
    ],
    "samples": [
     {
-     "depart": "2026-12-19",
-     "return": "2026-12-29",
-     "price": 44278,
+     "depart": "2026-12-28",
+     "return": "2027-01-07",
+     "price": 38095,
      "airport": "BNE",
-     "airlines": "中華航空",
-     "flight": "CI53",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202026-12-19%20through%202026-12-29%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202026-12-28%20through%202027-01-07%20nonstop"
     },
     {
-     "depart": "2026-12-26",
-     "return": "2027-01-05",
-     "price": 43173,
+     "depart": "2027-01-04",
+     "return": "2027-01-14",
+     "price": 35922,
      "airport": "BNE",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI53",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202026-12-26%20through%202027-01-05%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-01-04%20through%202027-01-14%20nonstop"
     },
     {
-     "depart": "2027-01-02",
-     "return": "2027-01-12",
-     "price": 44717,
+     "depart": "2027-01-11",
+     "return": "2027-01-21",
+     "price": 41926,
      "airport": "BNE",
-     "airlines": "中華航空",
-     "flight": "CI53",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-01-02%20through%202027-01-12%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-01-11%20through%202027-01-21%20nonstop"
     },
     {
-     "depart": "2027-01-09",
-     "return": "2027-01-19",
-     "price": 43621,
+     "depart": "2027-01-18",
+     "return": "2027-01-28",
+     "price": 41926,
      "airport": "BNE",
-     "airlines": "中華航空",
-     "flight": "CI53",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-01-09%20through%202027-01-19%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-01-18%20through%202027-01-28%20nonstop"
     },
     {
-     "depart": "2027-01-16",
-     "return": "2027-01-26",
-     "price": 46046,
+     "depart": "2027-01-25",
+     "return": "2027-02-04",
+     "price": 59762,
      "airport": "BNE",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI53",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-01-16%20through%202027-01-26%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-01-25%20through%202027-02-04%20nonstop"
     },
     {
-     "depart": "2027-01-23",
-     "return": "2027-02-02",
-     "price": 52462,
+     "depart": "2027-02-01",
+     "return": "2027-02-11",
+     "price": 48764,
      "airport": "BNE",
-     "airlines": "中華航空",
-     "flight": "CI53",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-01-23%20through%202027-02-02%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-02-01%20through%202027-02-11%20nonstop"
     },
     {
-     "depart": "2027-01-30",
-     "return": "2027-02-09",
-     "price": 55404,
+     "depart": "2027-02-08",
+     "return": "2027-02-18",
+     "price": 30432,
      "airport": "BNE",
-     "airlines": "中華航空",
-     "flight": "CI53",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-01-30%20through%202027-02-09%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-02-08%20through%202027-02-18%20nonstop"
     },
     {
-     "depart": "2027-02-06",
-     "return": "2027-02-16",
-     "price": 36962,
+     "depart": "2027-02-15",
+     "return": "2027-02-25",
+     "price": 29074,
      "airport": "BNE",
-     "airlines": "中華航空",
-     "flight": "CI53",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-02-06%20through%202027-02-16%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-02-15%20through%202027-02-25%20nonstop"
     },
     {
-     "depart": "2027-02-13",
-     "return": "2027-02-23",
-     "price": 104299,
+     "depart": "2027-02-22",
+     "return": "2027-03-04",
+     "price": 27349,
      "airport": "BNE",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI53",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-02-13%20through%202027-02-23%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-02-22%20through%202027-03-04%20nonstop"
     },
     {
-     "depart": "2027-02-20",
-     "return": "2027-03-02",
-     "price": 27890,
+     "depart": "2027-03-01",
+     "return": "2027-03-11",
+     "price": 27349,
      "airport": "BNE",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI53",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-02-20%20through%202027-03-02%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-03-01%20through%202027-03-11%20nonstop"
     },
     {
-     "depart": "2027-02-27",
-     "return": "2027-03-09",
-     "price": 26027,
+     "depart": "2027-03-15",
+     "return": "2027-03-25",
+     "price": 34930,
      "airport": "BNE",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI53",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-02-27%20through%202027-03-09%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-03-15%20through%202027-03-25%20nonstop"
     },
     {
-     "depart": "2027-03-06",
-     "return": "2027-03-16",
-     "price": 27363,
+     "depart": "2027-03-22",
+     "return": "2027-04-01",
+     "price": 27473,
      "airport": "BNE",
-     "airlines": "中華航空",
-     "flight": "CI53",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-03-06%20through%202027-03-16%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-03-22%20through%202027-04-01%20nonstop"
     },
     {
-     "depart": "2027-03-13",
-     "return": "2027-03-23",
-     "price": 31494,
+     "depart": "2027-03-29",
+     "return": "2027-04-08",
+     "price": 32007,
      "airport": "BNE",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI53",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-03-13%20through%202027-03-23%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-03-29%20through%202027-04-08%20nonstop"
     },
     {
-     "depart": "2027-03-20",
-     "return": "2027-03-30",
-     "price": 31494,
+     "depart": "2027-04-05",
+     "return": "2027-04-15",
+     "price": 27473,
      "airport": "BNE",
-     "airlines": "中華航空",
-     "flight": "CI53",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-03-20%20through%202027-03-30%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-05%20through%202027-04-15%20nonstop"
     },
     {
-     "depart": "2027-03-27",
-     "return": "2027-04-06",
-     "price": 31494,
+     "depart": "2027-04-12",
+     "return": "2027-04-22",
+     "price": 27349,
      "airport": "BNE",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI53",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-03-27%20through%202027-04-06%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-12%20through%202027-04-22%20nonstop"
     },
     {
-     "depart": "2027-04-03",
-     "return": "2027-04-13",
-     "price": 30304,
+     "depart": "2027-04-19",
+     "return": "2027-04-29",
+     "price": 26013,
      "airport": "BNE",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI53",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-03%20through%202027-04-13%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-19%20through%202027-04-29%20nonstop"
     },
     {
-     "depart": "2027-04-10",
-     "return": "2027-04-20",
-     "price": 27363,
+     "depart": "2027-04-26",
+     "return": "2027-05-06",
+     "price": 27473,
      "airport": "BNE",
-     "airlines": "中華航空",
-     "flight": "CI53",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-10%20through%202027-04-20%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-26%20through%202027-05-06%20nonstop"
     },
     {
-     "depart": "2027-04-17",
-     "return": "2027-04-27",
-     "price": 27890,
+     "depart": "2027-05-03",
+     "return": "2027-05-13",
+     "price": 26013,
      "airport": "BNE",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI53",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-17%20through%202027-04-27%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-05-03%20through%202027-05-13%20nonstop"
     },
     {
-     "depart": "2027-04-24",
-     "return": "2027-05-04",
-     "price": 29226,
+     "depart": "2027-05-10",
+     "return": "2027-05-20",
+     "price": 27473,
      "airport": "BNE",
-     "airlines": "中華航空",
-     "flight": "CI53",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-24%20through%202027-05-04%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-05-10%20through%202027-05-20%20nonstop"
     },
     {
-     "depart": "2027-05-01",
-     "return": "2027-05-11",
-     "price": 26027,
+     "depart": "2027-05-17",
+     "return": "2027-05-27",
+     "price": 26013,
      "airport": "BNE",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI53",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-05-01%20through%202027-05-11%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-05-17%20through%202027-05-27%20nonstop"
     },
     {
-     "depart": "2027-05-08",
-     "return": "2027-05-18",
-     "price": 27890,
+     "depart": "2027-05-24",
+     "return": "2027-06-03",
+     "price": 26013,
      "airport": "BNE",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI53",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-05-08%20through%202027-05-18%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-05-24%20through%202027-06-03%20nonstop"
     },
     {
-     "depart": "2027-05-15",
-     "return": "2027-05-25",
-     "price": 30158,
+     "depart": "2027-05-31",
+     "return": "2027-06-10",
+     "price": 26013,
      "airport": "BNE",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI53",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-05-15%20through%202027-05-25%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-05-31%20through%202027-06-10%20nonstop"
     },
     {
-     "depart": "2027-05-22",
-     "return": "2027-06-01",
-     "price": 26027,
+     "depart": "2027-06-07",
+     "return": "2027-06-17",
+     "price": 30144,
      "airport": "BNE",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI53",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-05-22%20through%202027-06-01%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-06-07%20through%202027-06-17%20nonstop"
     },
     {
-     "depart": "2027-05-29",
-     "return": "2027-06-08",
-     "price": 26027,
+     "depart": "2027-06-14",
+     "return": "2027-06-24",
+     "price": 30144,
      "airport": "BNE",
+     "code": "CI",
      "airlines": "中華航空",
      "flight": "CI53",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-05-29%20through%202027-06-08%20nonstop"
-    },
-    {
-     "depart": "2027-06-05",
-     "return": "2027-06-15",
-     "price": 26027,
-     "airport": "BNE",
-     "airlines": "中華航空",
-     "flight": "CI53",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-06-05%20through%202027-06-15%20nonstop"
-    },
-    {
-     "depart": "2027-06-12",
-     "return": "2027-06-22",
-     "price": 27890,
-     "airport": "BNE",
-     "airlines": "中華航空",
-     "flight": "CI53",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-06-12%20through%202027-06-22%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-06-14%20through%202027-06-24%20nonstop"
     }
    ],
    "fsc": {
-    "min": null,
-    "best": null,
+    "min": 26013,
+    "best": {
+     "depart": "2027-04-19",
+     "return": "2027-04-29",
+     "price": 26013,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-19%20through%202027-04-29%20nonstop"
+    },
     "prev": null,
     "low30": null,
-    "all_time_low": null,
+    "all_time_low": 26013,
     "dropped": false,
-    "baseline": null,
-    "baseline_kind": null,
-    "discount": null,
-    "history": [],
-    "samples": []
+    "baseline": 29074,
+    "baseline_kind": "各出發日中位數",
+    "discount": 0.1053,
+    "history": [
+     {
+      "date": "2026-12-10",
+      "min": 26013
+     }
+    ],
+    "samples": [
+     {
+      "depart": "2026-12-28",
+      "return": "2027-01-07",
+      "price": 38095,
+      "airport": "BNE",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR325",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202026-12-28%20through%202027-01-07%20nonstop"
+     },
+     {
+      "depart": "2027-01-04",
+      "return": "2027-01-14",
+      "price": 35922,
+      "airport": "BNE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI53",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-01-04%20through%202027-01-14%20nonstop"
+     },
+     {
+      "depart": "2027-01-11",
+      "return": "2027-01-21",
+      "price": 41926,
+      "airport": "BNE",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR325",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-01-11%20through%202027-01-21%20nonstop"
+     },
+     {
+      "depart": "2027-01-18",
+      "return": "2027-01-28",
+      "price": 41926,
+      "airport": "BNE",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR325",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-01-18%20through%202027-01-28%20nonstop"
+     },
+     {
+      "depart": "2027-01-25",
+      "return": "2027-02-04",
+      "price": 59762,
+      "airport": "BNE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI53",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-01-25%20through%202027-02-04%20nonstop"
+     },
+     {
+      "depart": "2027-02-01",
+      "return": "2027-02-11",
+      "price": 48764,
+      "airport": "BNE",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR325",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-02-01%20through%202027-02-11%20nonstop"
+     },
+     {
+      "depart": "2027-02-08",
+      "return": "2027-02-18",
+      "price": 30432,
+      "airport": "BNE",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR325",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-02-08%20through%202027-02-18%20nonstop"
+     },
+     {
+      "depart": "2027-02-15",
+      "return": "2027-02-25",
+      "price": 29074,
+      "airport": "BNE",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR325",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-02-15%20through%202027-02-25%20nonstop"
+     },
+     {
+      "depart": "2027-02-22",
+      "return": "2027-03-04",
+      "price": 27349,
+      "airport": "BNE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI53",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-02-22%20through%202027-03-04%20nonstop"
+     },
+     {
+      "depart": "2027-03-01",
+      "return": "2027-03-11",
+      "price": 27349,
+      "airport": "BNE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI53",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-03-01%20through%202027-03-11%20nonstop"
+     },
+     {
+      "depart": "2027-03-15",
+      "return": "2027-03-25",
+      "price": 34930,
+      "airport": "BNE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI53",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-03-15%20through%202027-03-25%20nonstop"
+     },
+     {
+      "depart": "2027-03-22",
+      "return": "2027-04-01",
+      "price": 27473,
+      "airport": "BNE",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR325",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-03-22%20through%202027-04-01%20nonstop"
+     },
+     {
+      "depart": "2027-03-29",
+      "return": "2027-04-08",
+      "price": 32007,
+      "airport": "BNE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI53",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-03-29%20through%202027-04-08%20nonstop"
+     },
+     {
+      "depart": "2027-04-05",
+      "return": "2027-04-15",
+      "price": 27473,
+      "airport": "BNE",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR325",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-05%20through%202027-04-15%20nonstop"
+     },
+     {
+      "depart": "2027-04-12",
+      "return": "2027-04-22",
+      "price": 27349,
+      "airport": "BNE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI53",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-12%20through%202027-04-22%20nonstop"
+     },
+     {
+      "depart": "2027-04-19",
+      "return": "2027-04-29",
+      "price": 26013,
+      "airport": "BNE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI53",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-19%20through%202027-04-29%20nonstop"
+     },
+     {
+      "depart": "2027-04-26",
+      "return": "2027-05-06",
+      "price": 27473,
+      "airport": "BNE",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR325",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-26%20through%202027-05-06%20nonstop"
+     },
+     {
+      "depart": "2027-05-03",
+      "return": "2027-05-13",
+      "price": 26013,
+      "airport": "BNE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI53",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-05-03%20through%202027-05-13%20nonstop"
+     },
+     {
+      "depart": "2027-05-10",
+      "return": "2027-05-20",
+      "price": 27473,
+      "airport": "BNE",
+      "code": "BR",
+      "airlines": "長榮航空",
+      "flight": "BR325",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-05-10%20through%202027-05-20%20nonstop"
+     },
+     {
+      "depart": "2027-05-17",
+      "return": "2027-05-27",
+      "price": 26013,
+      "airport": "BNE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI53",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-05-17%20through%202027-05-27%20nonstop"
+     },
+     {
+      "depart": "2027-05-24",
+      "return": "2027-06-03",
+      "price": 26013,
+      "airport": "BNE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI53",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-05-24%20through%202027-06-03%20nonstop"
+     },
+     {
+      "depart": "2027-05-31",
+      "return": "2027-06-10",
+      "price": 26013,
+      "airport": "BNE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI53",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-05-31%20through%202027-06-10%20nonstop"
+     },
+     {
+      "depart": "2027-06-07",
+      "return": "2027-06-17",
+      "price": 30144,
+      "airport": "BNE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI53",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-06-07%20through%202027-06-17%20nonstop"
+     },
+     {
+      "depart": "2027-06-14",
+      "return": "2027-06-24",
+      "price": 30144,
+      "airport": "BNE",
+      "code": "CI",
+      "airlines": "中華航空",
+      "flight": "CI53",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-06-14%20through%202027-06-24%20nonstop"
+     }
+    ]
    }
   },
   {

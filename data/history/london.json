@@ -245,13 +245,277 @@
    "queries_empty": 1
   },
   "2026-12-10": {
-   "status": "throttled",
-   "min": null,
-   "best": null,
-   "samples": [],
-   "queries_ok": 6,
+   "status": "ok",
+   "source": "google",
+   "min": 40415,
+   "best": {
+    "depart": "2026-12-28",
+    "return": "2027-01-07",
+    "price": 40415,
+    "airport": "LHR",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI81",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-28",
+     "return": "2027-01-07",
+     "price": 40415,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-04",
+     "return": "2027-01-14",
+     "price": 49415,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-11",
+     "return": "2027-01-21",
+     "price": 55230,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-18",
+     "return": "2027-01-28",
+     "price": 42715,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-02-04",
+     "price": 45883,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-25",
+     "price": 40949,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-22",
+     "return": "2027-03-04",
+     "price": 43236,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-11",
+     "price": 43236,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-18",
+     "price": 43222,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-25",
+     "price": 51486,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-03",
+     "return": "2027-05-13",
+     "price": 40436,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-24",
+     "price": 43473,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 40415,
+   "best_fsc": {
+    "depart": "2026-12-28",
+    "return": "2027-01-07",
+    "price": 40415,
+    "airport": "LHR",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI81",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2026-12-28",
+     "return": "2027-01-07",
+     "price": 40415,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-04",
+     "return": "2027-01-14",
+     "price": 49415,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-11",
+     "return": "2027-01-21",
+     "price": 55230,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-18",
+     "return": "2027-01-28",
+     "price": 42715,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-02-04",
+     "price": 45883,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-25",
+     "price": 40949,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-22",
+     "return": "2027-03-04",
+     "price": 43236,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-11",
+     "price": 43236,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-18",
+     "price": 43222,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-25",
+     "price": 51486,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-03",
+     "return": "2027-05-13",
+     "price": 40436,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-24",
+     "price": 43473,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
    "queries_err": 0,
-   "queries_empty": 6
+   "queries_empty": 14
   }
  },
  "id": "london",

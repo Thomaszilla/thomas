@@ -29,13 +29,357 @@
    "queries_empty": 24
   },
   "2026-12-10": {
-   "status": "throttled",
-   "min": null,
-   "best": null,
-   "samples": [],
-   "queries_ok": 6,
-   "queries_err": 0,
-   "queries_empty": 6
+   "status": "ok",
+   "source": "google",
+   "min": 31158,
+   "best": {
+    "depart": "2027-02-08",
+    "return": "2027-02-18",
+    "price": 31158,
+    "airport": "VIE",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI63",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-21",
+     "return": "2026-12-31",
+     "price": 40993,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-28",
+     "return": "2027-01-07",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-04",
+     "return": "2027-01-14",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-11",
+     "return": "2027-01-21",
+     "price": 36117,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-18",
+     "return": "2027-01-28",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-02-04",
+     "price": 37461,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-01",
+     "return": "2027-02-11",
+     "price": 42898,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-08",
+     "return": "2027-02-18",
+     "price": 31158,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-25",
+     "price": 31158,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-22",
+     "return": "2027-03-04",
+     "price": 31158,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-11",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-18",
+     "price": 36117,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-25",
+     "price": 40149,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-04-01",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-08",
+     "price": 37461,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-15",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 31158,
+   "best_fsc": {
+    "depart": "2027-02-08",
+    "return": "2027-02-18",
+    "price": 31158,
+    "airport": "VIE",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI63",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2026-12-21",
+     "return": "2026-12-31",
+     "price": 40993,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-28",
+     "return": "2027-01-07",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-04",
+     "return": "2027-01-14",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-11",
+     "return": "2027-01-21",
+     "price": 36117,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-18",
+     "return": "2027-01-28",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-02-04",
+     "price": 37461,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-01",
+     "return": "2027-02-11",
+     "price": 42898,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-08",
+     "return": "2027-02-18",
+     "price": 31158,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-25",
+     "price": 31158,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-22",
+     "return": "2027-03-04",
+     "price": 31158,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-11",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-18",
+     "price": 36117,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-25",
+     "price": 40149,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-04-01",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-08",
+     "price": 37461,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-15",
+     "price": 35253,
+     "airport": "VIE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI63",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 23,
+   "queries_err": 3,
+   "queries_empty": 7
   }
  },
  "id": "vienna",

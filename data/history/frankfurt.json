@@ -227,13 +227,437 @@
    "queries_empty": 1
   },
   "2026-12-10": {
-   "status": "throttled",
-   "min": null,
-   "best": null,
-   "samples": [],
-   "queries_ok": 6,
-   "queries_err": 0,
-   "queries_empty": 6
+   "status": "ok",
+   "source": "google",
+   "min": 35553,
+   "best": {
+    "depart": "2027-02-08",
+    "return": "2027-02-18",
+    "price": 35553,
+    "airport": "FRA",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI61",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-21",
+     "return": "2026-12-31",
+     "price": 38259,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-04",
+     "return": "2027-01-14",
+     "price": 41021,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-11",
+     "return": "2027-01-21",
+     "price": 56029,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-18",
+     "return": "2027-01-28",
+     "price": 43957,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-02-04",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-01",
+     "return": "2027-02-11",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-08",
+     "return": "2027-02-18",
+     "price": 35553,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-25",
+     "price": 35553,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-22",
+     "return": "2027-03-04",
+     "price": 35553,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-11",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-18",
+     "price": 41021,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-25",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-04-01",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-08",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-15",
+     "price": 42509,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-12",
+     "return": "2027-04-22",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-19",
+     "return": "2027-04-29",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-06",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-03",
+     "return": "2027-05-13",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-20",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 35553,
+   "best_fsc": {
+    "depart": "2027-02-08",
+    "return": "2027-02-18",
+    "price": 35553,
+    "airport": "FRA",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI61",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2026-12-21",
+     "return": "2026-12-31",
+     "price": 38259,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-04",
+     "return": "2027-01-14",
+     "price": 41021,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-11",
+     "return": "2027-01-21",
+     "price": 56029,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-18",
+     "return": "2027-01-28",
+     "price": 43957,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-02-04",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-01",
+     "return": "2027-02-11",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-08",
+     "return": "2027-02-18",
+     "price": 35553,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-25",
+     "price": 35553,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-22",
+     "return": "2027-03-04",
+     "price": 35553,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-11",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-18",
+     "price": 41021,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-25",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-04-01",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-08",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-15",
+     "price": 42509,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-12",
+     "return": "2027-04-22",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-19",
+     "return": "2027-04-29",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-06",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-03",
+     "return": "2027-05-13",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-20",
+     "price": 38333,
+     "airport": "FRA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI61",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 24,
+   "queries_err": 2,
+   "queries_empty": 4
   }
  },
  "id": "frankfurt",

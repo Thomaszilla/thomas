@@ -227,13 +227,377 @@
    "queries_empty": 3
   },
   "2026-12-10": {
-   "status": "throttled",
-   "min": null,
-   "best": null,
-   "samples": [],
-   "queries_ok": 6,
+   "status": "ok",
+   "source": "google",
+   "min": 28700,
+   "best": {
+    "depart": "2027-03-08",
+    "return": "2027-03-18",
+    "price": 28700,
+    "airport": "MEL",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI57",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-21",
+     "return": "2026-12-31",
+     "price": 42760,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-18",
+     "return": "2027-01-28",
+     "price": 48920,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-02-04",
+     "price": 54191,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-18",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-25",
+     "price": 37260,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-04-01",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-08",
+     "price": 30128,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-15",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-12",
+     "return": "2027-04-22",
+     "price": 32191,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-19",
+     "return": "2027-04-29",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-06",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-20",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-17",
+     "return": "2027-05-27",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-24",
+     "return": "2027-06-03",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-31",
+     "return": "2027-06-10",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-07",
+     "return": "2027-06-17",
+     "price": 29941,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-24",
+     "price": 30128,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 28700,
+   "best_fsc": {
+    "depart": "2027-03-08",
+    "return": "2027-03-18",
+    "price": 28700,
+    "airport": "MEL",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI57",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2026-12-21",
+     "return": "2026-12-31",
+     "price": 42760,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-18",
+     "return": "2027-01-28",
+     "price": 48920,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-02-04",
+     "price": 54191,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-18",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-25",
+     "price": 37260,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-04-01",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-08",
+     "price": 30128,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-15",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-12",
+     "return": "2027-04-22",
+     "price": 32191,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-19",
+     "return": "2027-04-29",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-06",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-20",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-17",
+     "return": "2027-05-27",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-24",
+     "return": "2027-06-03",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-31",
+     "return": "2027-06-10",
+     "price": 28700,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-07",
+     "return": "2027-06-17",
+     "price": 29941,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-24",
+     "price": 30128,
+     "airport": "MEL",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI57",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
    "queries_err": 0,
-   "queries_empty": 6
+   "queries_empty": 9
   }
  },
  "id": "melbourne",
