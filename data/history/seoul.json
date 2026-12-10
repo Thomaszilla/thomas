@@ -262,6 +262,7 @@
     "return": "2027-06-19",
     "price": 5034,
     "airport": "ICN",
+    "code": "IT",
     "airlines": "台灣虎航",
     "flight": "IT602",
     "source": "google"
@@ -270,8 +271,9 @@
     {
      "depart": "2026-12-21",
      "return": "2026-12-26",
-     "price": 12566,
+     "price": 11469,
      "airport": "ICN",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR872",
      "source": "google"
@@ -281,6 +283,7 @@
      "return": "2027-01-02",
      "price": 11434,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -290,6 +293,7 @@
      "return": "2027-01-09",
      "price": 10151,
      "airport": "ICN",
+     "code": "KE",
      "airlines": "大韓航空",
      "flight": "KE2030",
      "source": "google"
@@ -299,6 +303,7 @@
      "return": "2027-01-16",
      "price": 9659,
      "airport": "ICN",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR872",
      "source": "google"
@@ -308,6 +313,7 @@
      "return": "2027-01-23",
      "price": 10734,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -317,6 +323,7 @@
      "return": "2027-01-30",
      "price": 14034,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -324,8 +331,9 @@
     {
      "depart": "2027-02-01",
      "return": "2027-02-06",
-     "price": 9287,
+     "price": 9634,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -335,6 +343,7 @@
      "return": "2027-02-13",
      "price": 11234,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -344,6 +353,7 @@
      "return": "2027-02-20",
      "price": 7056,
      "airport": "ICN",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR872",
      "source": "google"
@@ -351,8 +361,9 @@
     {
      "depart": "2027-02-22",
      "return": "2027-02-27",
-     "price": 7531,
+     "price": 7527,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -360,8 +371,9 @@
     {
      "depart": "2027-03-01",
      "return": "2027-03-06",
-     "price": 9231,
+     "price": 9227,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -371,6 +383,7 @@
      "return": "2027-03-13",
      "price": 7055,
      "airport": "ICN",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR872",
      "source": "google"
@@ -380,6 +393,7 @@
      "return": "2027-03-20",
      "price": 7055,
      "airport": "ICN",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR872",
      "source": "google"
@@ -389,6 +403,7 @@
      "return": "2027-03-27",
      "price": 7055,
      "airport": "ICN",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR872",
      "source": "google"
@@ -396,8 +411,9 @@
     {
      "depart": "2027-03-29",
      "return": "2027-04-03",
-     "price": 7148,
+     "price": 7144,
      "airport": "ICN",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR872",
      "source": "google"
@@ -407,6 +423,7 @@
      "return": "2027-04-10",
      "price": 7534,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -416,6 +433,7 @@
      "return": "2027-04-17",
      "price": 5934,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -425,6 +443,7 @@
      "return": "2027-04-24",
      "price": 6834,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -432,8 +451,9 @@
     {
      "depart": "2027-04-26",
      "return": "2027-05-01",
-     "price": 8093,
+     "price": 8090,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -443,6 +463,7 @@
      "return": "2027-05-08",
      "price": 6491,
      "airport": "ICN",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR872",
      "source": "google"
@@ -452,6 +473,7 @@
      "return": "2027-05-15",
      "price": 5534,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -459,8 +481,9 @@
     {
      "depart": "2027-05-17",
      "return": "2027-05-22",
-     "price": 5534,
+     "price": 5734,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -470,6 +493,7 @@
      "return": "2027-05-29",
      "price": 5234,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -479,6 +503,7 @@
      "return": "2027-06-05",
      "price": 5334,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -488,6 +513,7 @@
      "return": "2027-06-12",
      "price": 5234,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
      "source": "google"
@@ -497,8 +523,282 @@
      "return": "2027-06-19",
      "price": 5034,
      "airport": "ICN",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT602",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 9399,
+   "best_fsc": {
+    "depart": "2027-02-22",
+    "return": "2027-02-27",
+    "price": 9399,
+    "airport": "ICN",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI162",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2026-12-21",
+     "return": "2026-12-26",
+     "price": 17135,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI160",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-28",
+     "return": "2027-01-02",
+     "price": 15680,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI160",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-04",
+     "return": "2027-01-09",
+     "price": 11666,
+     "airport": "ICN",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR160",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-11",
+     "return": "2027-01-16",
+     "price": 11905,
+     "airport": "ICN",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR160",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-18",
+     "return": "2027-01-23",
+     "price": 14177,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI160",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-01-30",
+     "price": 18590,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI160",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-01",
+     "return": "2027-02-06",
+     "price": 13753,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-08",
+     "return": "2027-02-13",
+     "price": 13753,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI2162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-20",
+     "price": 11305,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-22",
+     "return": "2027-02-27",
+     "price": 9399,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-06",
+     "price": 10642,
+     "airport": "ICN",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR170",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-13",
+     "price": 11305,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-20",
+     "price": 11305,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-03-27",
+     "price": 11305,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-03",
+     "price": 10435,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-10",
+     "price": 12265,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-12",
+     "return": "2027-04-17",
+     "price": 11305,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-19",
+     "return": "2027-04-24",
+     "price": 11305,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-01",
+     "price": 12170,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-03",
+     "return": "2027-05-08",
+     "price": 12345,
+     "airport": "ICN",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR170",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-15",
+     "price": 11305,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-17",
+     "return": "2027-05-22",
+     "price": 11305,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-24",
+     "return": "2027-05-29",
+     "price": 11305,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-31",
+     "return": "2027-06-05",
+     "price": 11305,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-07",
+     "return": "2027-06-12",
+     "price": 11977,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI160",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-19",
+     "price": 11305,
+     "airport": "ICN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI162",
      "source": "google"
     }
    ],

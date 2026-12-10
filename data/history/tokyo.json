@@ -93,12 +93,13 @@
   "2026-12-10": {
    "status": "ok",
    "source": "google",
-   "min": 8105,
+   "min": 8108,
    "best": {
     "depart": "2027-05-17",
     "return": "2027-05-22",
-    "price": 8105,
+    "price": 8108,
     "airport": "NRT",
+    "code": "TR",
     "airlines": "酷航",
     "flight": "TR866",
     "source": "google"
@@ -107,8 +108,9 @@
     {
      "depart": "2026-12-21",
      "return": "2026-12-26",
-     "price": 19212,
+     "price": 19222,
      "airport": "NRT",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR866",
      "source": "google"
@@ -116,8 +118,9 @@
     {
      "depart": "2026-12-28",
      "return": "2027-01-02",
-     "price": 8863,
+     "price": 8867,
      "airport": "NRT",
+     "code": "SL",
      "airlines": "泰國獅航",
      "flight": "SL394",
      "source": "google"
@@ -125,8 +128,9 @@
     {
      "depart": "2027-01-04",
      "return": "2027-01-09",
-     "price": 11716,
+     "price": 11720,
      "airport": "NRT",
+     "code": "GK",
      "airlines": "捷星日本航空",
      "flight": "GK16",
      "source": "google"
@@ -134,8 +138,9 @@
     {
      "depart": "2027-01-11",
      "return": "2027-01-16",
-     "price": 12794,
+     "price": 12798,
      "airport": "NRT",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR866",
      "source": "google"
@@ -143,17 +148,19 @@
     {
      "depart": "2027-01-18",
      "return": "2027-01-23",
-     "price": 10946,
+     "price": 11412,
      "airport": "NRT",
-     "airlines": "酷航",
-     "flight": "TR874",
+     "code": "GK",
+     "airlines": "捷星日本航空",
+     "flight": "GK14",
      "source": "google"
     },
     {
      "depart": "2027-01-25",
      "return": "2027-01-30",
-     "price": 15122,
+     "price": 14471,
      "airport": "HND",
+     "code": "MM",
      "airlines": "樂桃航空",
      "flight": "MM860",
      "source": "google"
@@ -161,8 +168,9 @@
     {
      "depart": "2027-02-01",
      "return": "2027-02-06",
-     "price": 10741,
+     "price": 10745,
      "airport": "NRT",
+     "code": "MM",
      "airlines": "樂桃航空",
      "flight": "MM628",
      "source": "google"
@@ -170,8 +178,9 @@
     {
      "depart": "2027-02-08",
      "return": "2027-02-13",
-     "price": 13600,
+     "price": 13605,
      "airport": "NRT",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR874",
      "source": "google"
@@ -179,8 +188,9 @@
     {
      "depart": "2027-02-15",
      "return": "2027-02-20",
-     "price": 11313,
+     "price": 11317,
      "airport": "NRT",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR866",
      "source": "google"
@@ -188,8 +198,9 @@
     {
      "depart": "2027-02-22",
      "return": "2027-02-27",
-     "price": 9366,
+     "price": 9369,
      "airport": "NRT",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR866",
      "source": "google"
@@ -197,8 +208,9 @@
     {
      "depart": "2027-03-01",
      "return": "2027-03-06",
-     "price": 10369,
+     "price": 10373,
      "airport": "NRT",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR866",
      "source": "google"
@@ -206,8 +218,9 @@
     {
      "depart": "2027-03-08",
      "return": "2027-03-13",
-     "price": 9939,
+     "price": 9942,
      "airport": "NRT",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR866",
      "source": "google"
@@ -215,8 +228,9 @@
     {
      "depart": "2027-03-15",
      "return": "2027-03-20",
-     "price": 8279,
+     "price": 8281,
      "airport": "NRT",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR866",
      "source": "google"
@@ -224,8 +238,9 @@
     {
      "depart": "2027-03-22",
      "return": "2027-03-27",
-     "price": 9010,
+     "price": 9012,
      "airport": "NRT",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT200",
      "source": "google"
@@ -233,8 +248,9 @@
     {
      "depart": "2027-03-29",
      "return": "2027-04-03",
-     "price": 11402,
+     "price": 11406,
      "airport": "NRT",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT200",
      "source": "google"
@@ -244,6 +260,7 @@
      "return": "2027-04-10",
      "price": 11903,
      "airport": "NRT",
+     "code": "SL",
      "airlines": "泰國獅航",
      "flight": "SL394",
      "source": "google"
@@ -253,6 +270,7 @@
      "return": "2027-04-17",
      "price": 9413,
      "airport": "HND",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT216",
      "source": "google"
@@ -260,8 +278,9 @@
     {
      "depart": "2027-04-19",
      "return": "2027-04-24",
-     "price": 9402,
+     "price": 9406,
      "airport": "NRT",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT202",
      "source": "google"
@@ -269,8 +288,9 @@
     {
      "depart": "2027-04-26",
      "return": "2027-05-01",
-     "price": 12049,
+     "price": 12054,
      "airport": "NRT",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR866",
      "source": "google"
@@ -278,8 +298,9 @@
     {
      "depart": "2027-05-03",
      "return": "2027-05-08",
-     "price": 9787,
+     "price": 9790,
      "airport": "NRT",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT200",
      "source": "google"
@@ -287,8 +308,9 @@
     {
      "depart": "2027-05-10",
      "return": "2027-05-15",
-     "price": 9305,
+     "price": 9308,
      "airport": "NRT",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT202",
      "source": "google"
@@ -296,8 +318,9 @@
     {
      "depart": "2027-05-17",
      "return": "2027-05-22",
-     "price": 8105,
+     "price": 8108,
      "airport": "NRT",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR866",
      "source": "google"
@@ -305,8 +328,9 @@
     {
      "depart": "2027-05-24",
      "return": "2027-05-29",
-     "price": 8105,
+     "price": 8108,
      "airport": "NRT",
+     "code": "TR",
      "airlines": "酷航",
      "flight": "TR866",
      "source": "google"
@@ -314,8 +338,9 @@
     {
      "depart": "2027-05-31",
      "return": "2027-06-05",
-     "price": 8186,
+     "price": 8190,
      "airport": "NRT",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT200",
      "source": "google"
@@ -325,6 +350,7 @@
      "return": "2027-06-12",
      "price": 9313,
      "airport": "HND",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT216",
      "source": "google"
@@ -334,8 +360,282 @@
      "return": "2027-06-19",
      "price": 9113,
      "airport": "HND",
+     "code": "IT",
      "airlines": "台灣虎航",
      "flight": "IT216",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 12502,
+   "best_fsc": {
+    "depart": "2027-03-15",
+    "return": "2027-03-20",
+    "price": 12502,
+    "airport": "NRT",
+    "code": "JX",
+    "airlines": "星宇航空",
+    "flight": "JX804",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2026-12-21",
+     "return": "2026-12-26",
+     "price": 23369,
+     "airport": "NRT",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI108",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-28",
+     "return": "2027-01-02",
+     "price": 13696,
+     "airport": "NRT",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX1800",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-04",
+     "return": "2027-01-09",
+     "price": 15672,
+     "airport": "NRT",
+     "code": "CX",
+     "airlines": "國泰航空",
+     "flight": "CX450",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-11",
+     "return": "2027-01-16",
+     "price": 15393,
+     "airport": "NRT",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI108",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-18",
+     "return": "2027-01-23",
+     "price": 14535,
+     "airport": "NRT",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR196",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-01-30",
+     "price": 25269,
+     "airport": "NRT",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR196",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-01",
+     "return": "2027-02-06",
+     "price": 14594,
+     "airport": "NRT",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX804",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-08",
+     "return": "2027-02-13",
+     "price": 16810,
+     "airport": "NRT",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI106",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-15",
+     "return": "2027-02-20",
+     "price": 15302,
+     "airport": "NRT",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI108",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-22",
+     "return": "2027-02-27",
+     "price": 12836,
+     "airport": "NRT",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI108",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-01",
+     "return": "2027-03-06",
+     "price": 14594,
+     "airport": "NRT",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX804",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-08",
+     "return": "2027-03-13",
+     "price": 13298,
+     "airport": "NRT",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX804",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-15",
+     "return": "2027-03-20",
+     "price": 12502,
+     "airport": "NRT",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX804",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-22",
+     "return": "2027-03-27",
+     "price": 13687,
+     "airport": "NRT",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI104",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-29",
+     "return": "2027-04-03",
+     "price": 15580,
+     "airport": "NRT",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX804",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-05",
+     "return": "2027-04-10",
+     "price": 16103,
+     "airport": "NRT",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX804",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-12",
+     "return": "2027-04-17",
+     "price": 15867,
+     "airport": "NRT",
+     "code": "CX",
+     "airlines": "國泰航空",
+     "flight": "CX450",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-19",
+     "return": "2027-04-24",
+     "price": 14769,
+     "airport": "NRT",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI108",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-26",
+     "return": "2027-05-01",
+     "price": 16098,
+     "airport": "NRT",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX804",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-03",
+     "return": "2027-05-08",
+     "price": 14153,
+     "airport": "NRT",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI108",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-10",
+     "return": "2027-05-15",
+     "price": 14171,
+     "airport": "NRT",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI108",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-17",
+     "return": "2027-05-22",
+     "price": 14171,
+     "airport": "NRT",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI108",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-24",
+     "return": "2027-05-29",
+     "price": 14171,
+     "airport": "NRT",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI108",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-31",
+     "return": "2027-06-05",
+     "price": 14153,
+     "airport": "NRT",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI108",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-07",
+     "return": "2027-06-12",
+     "price": 15463,
+     "airport": "NRT",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI108",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-14",
+     "return": "2027-06-19",
+     "price": 15467,
+     "airport": "NRT",
+     "code": "CX",
+     "airlines": "國泰航空",
+     "flight": "CX450",
      "source": "google"
     }
    ],

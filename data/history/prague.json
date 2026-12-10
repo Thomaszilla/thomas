@@ -36,6 +36,15 @@
    "queries_ok": 19,
    "queries_err": 7,
    "queries_empty": 17
+  },
+  "2026-12-10": {
+   "status": "throttled",
+   "min": null,
+   "best": null,
+   "samples": [],
+   "queries_ok": 6,
+   "queries_err": 0,
+   "queries_empty": 6
   }
  },
  "id": "prague",

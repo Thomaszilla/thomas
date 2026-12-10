@@ -45,34 +45,18 @@
     "return": "2027-06-05",
     "price": 7026,
     "airport": "TAE",
+    "code": "TW",
     "airlines": "泰赫航空",
     "flight": "TW664",
     "source": "google"
    },
    "samples": [
     {
-     "depart": "2026-12-21",
-     "return": "2026-12-26",
-     "price": 9526,
-     "airport": "TAE",
-     "airlines": "泰赫航空",
-     "flight": "TW664",
-     "source": "google"
-    },
-    {
-     "depart": "2027-01-04",
-     "return": "2027-01-09",
-     "price": 8026,
-     "airport": "TAE",
-     "airlines": "泰赫航空",
-     "flight": "TW664",
-     "source": "google"
-    },
-    {
      "depart": "2027-01-25",
      "return": "2027-01-30",
      "price": 13726,
      "airport": "TAE",
+     "code": "TW",
      "airlines": "泰赫航空",
      "flight": "TW664",
      "source": "google"
@@ -82,6 +66,7 @@
      "return": "2027-02-13",
      "price": 13726,
      "airport": "TAE",
+     "code": "TW",
      "airlines": "泰赫航空",
      "flight": "TW664",
      "source": "google"
@@ -91,24 +76,7 @@
      "return": "2027-02-20",
      "price": 7126,
      "airport": "TAE",
-     "airlines": "泰赫航空",
-     "flight": "TW664",
-     "source": "google"
-    },
-    {
-     "depart": "2027-02-22",
-     "return": "2027-02-27",
-     "price": 11626,
-     "airport": "TAE",
-     "airlines": "泰赫航空",
-     "flight": "TW664",
-     "source": "google"
-    },
-    {
-     "depart": "2027-03-01",
-     "return": "2027-03-06",
-     "price": 9526,
-     "airport": "TAE",
+     "code": "TW",
      "airlines": "泰赫航空",
      "flight": "TW664",
      "source": "google"
@@ -118,15 +86,7 @@
      "return": "2027-03-13",
      "price": 10326,
      "airport": "TAE",
-     "airlines": "泰赫航空",
-     "flight": "TW664",
-     "source": "google"
-    },
-    {
-     "depart": "2027-03-15",
-     "return": "2027-03-20",
-     "price": 9526,
-     "airport": "TAE",
+     "code": "TW",
      "airlines": "泰赫航空",
      "flight": "TW664",
      "source": "google"
@@ -136,15 +96,7 @@
      "return": "2027-03-27",
      "price": 10326,
      "airport": "TAE",
-     "airlines": "泰赫航空",
-     "flight": "TW664",
-     "source": "google"
-    },
-    {
-     "depart": "2027-04-12",
-     "return": "2027-04-17",
-     "price": 8026,
-     "airport": "TAE",
+     "code": "TW",
      "airlines": "泰赫航空",
      "flight": "TW664",
      "source": "google"
@@ -154,6 +106,7 @@
      "return": "2027-04-24",
      "price": 7526,
      "airport": "TAE",
+     "code": "TW",
      "airlines": "泰赫航空",
      "flight": "TW664",
      "source": "google"
@@ -163,24 +116,7 @@
      "return": "2027-05-01",
      "price": 9826,
      "airport": "TAE",
-     "airlines": "泰赫航空",
-     "flight": "TW664",
-     "source": "google"
-    },
-    {
-     "depart": "2027-05-03",
-     "return": "2027-05-08",
-     "price": 8526,
-     "airport": "TAE",
-     "airlines": "泰赫航空",
-     "flight": "TW664",
-     "source": "google"
-    },
-    {
-     "depart": "2027-05-10",
-     "return": "2027-05-15",
-     "price": 7526,
-     "airport": "TAE",
+     "code": "TW",
      "airlines": "泰赫航空",
      "flight": "TW664",
      "source": "google"
@@ -190,6 +126,7 @@
      "return": "2027-05-22",
      "price": 7526,
      "airport": "TAE",
+     "code": "TW",
      "airlines": "泰赫航空",
      "flight": "TW664",
      "source": "google"
@@ -199,6 +136,7 @@
      "return": "2027-05-29",
      "price": 7526,
      "airport": "TAE",
+     "code": "TW",
      "airlines": "泰赫航空",
      "flight": "TW664",
      "source": "google"
@@ -208,6 +146,7 @@
      "return": "2027-06-05",
      "price": 7026,
      "airport": "TAE",
+     "code": "TW",
      "airlines": "泰赫航空",
      "flight": "TW664",
      "source": "google"
@@ -217,23 +156,18 @@
      "return": "2027-06-12",
      "price": 7026,
      "airport": "TAE",
-     "airlines": "泰赫航空",
-     "flight": "TW664",
-     "source": "google"
-    },
-    {
-     "depart": "2027-06-14",
-     "return": "2027-06-19",
-     "price": 7026,
-     "airport": "TAE",
+     "code": "TW",
      "airlines": "泰赫航空",
      "flight": "TW664",
      "source": "google"
     }
    ],
-   "queries_ok": 26,
-   "queries_err": 0,
-   "queries_empty": 6
+   "min_fsc": null,
+   "best_fsc": null,
+   "samples_fsc": [],
+   "queries_ok": 25,
+   "queries_err": 1,
+   "queries_empty": 14
   }
  },
  "id": "daegu",

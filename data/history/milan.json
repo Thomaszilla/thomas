@@ -144,6 +144,15 @@
    "queries_ok": 22,
    "queries_err": 4,
    "queries_empty": 8
+  },
+  "2026-12-10": {
+   "status": "throttled",
+   "min": null,
+   "best": null,
+   "samples": [],
+   "queries_ok": 6,
+   "queries_err": 0,
+   "queries_empty": 6
   }
  },
  "id": "milan",

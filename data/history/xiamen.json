@@ -9,6 +9,19 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 26
+  },
+  "2026-12-10": {
+   "status": "no_direct",
+   "source": "google",
+   "min": null,
+   "best": null,
+   "samples": [],
+   "min_fsc": null,
+   "best_fsc": null,
+   "samples_fsc": [],
+   "queries_ok": 24,
+   "queries_err": 2,
+   "queries_empty": 24
   }
  },
  "id": "xiamen",
