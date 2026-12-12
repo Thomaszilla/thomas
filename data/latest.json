@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T15:55+08:00",
+ "updated_at": "2026-12-13T00:07+08:00",
  "origin": "TPE",
  "currency": "TWD",
  "drop_pct": 0.1,
@@ -45,13 +45,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-05-17%20through%202027-05-22%20nonstop"
    },
-   "prev": 9140,
-   "low30": 9140,
+   "prev": 8108,
+   "low30": 8108,
    "all_time_low": 8108,
-   "dropped": true,
-   "baseline": 9942,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.1845,
+   "dropped": false,
+   "baseline": 8624,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0598,
    "history": [
     {
      "date": "2026-12-09",
@@ -363,8 +363,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NRT%20on%202027-03-15%20through%202027-03-20%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 12502,
+    "low30": 12502,
     "all_time_low": 12502,
     "dropped": false,
     "baseline": 14769,
@@ -691,13 +691,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-05-24%20through%202027-05-29%20nonstop"
    },
-   "prev": 7406,
+   "prev": 7806,
    "low30": 7406,
    "all_time_low": 7406,
    "dropped": false,
-   "baseline": 9450,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.174,
+   "baseline": 7606,
+   "baseline_kind": "30 天平均",
+   "discount": -0.0263,
    "history": [
     {
      "date": "2026-12-09",
@@ -1009,8 +1009,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20KIX%20on%202027-01-18%20through%202027-01-23%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 11474,
+    "low30": 11474,
     "all_time_low": 11474,
     "dropped": false,
     "baseline": 14908,
@@ -1337,13 +1337,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-05-17%20through%202027-05-22%20nonstop"
    },
-   "prev": 8940,
+   "prev": 9240,
    "low30": 8940,
    "all_time_low": 8940,
    "dropped": false,
-   "baseline": 11597,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.2032,
+   "baseline": 9090,
+   "baseline_kind": "30 天平均",
+   "discount": -0.0165,
    "history": [
     {
      "date": "2026-12-09",
@@ -1633,8 +1633,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20NGO%20on%202027-03-01%20through%202027-03-06%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 12538,
+    "low30": 12538,
     "all_time_low": 12538,
     "dropped": false,
     "baseline": 15370,
@@ -1939,13 +1939,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-01-04%20through%202027-01-09%20nonstop"
    },
-   "prev": 8080,
+   "prev": 8756,
    "low30": 8080,
    "all_time_low": 8080,
    "dropped": false,
-   "baseline": 10780,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.1878,
+   "baseline": 8418,
+   "baseline_kind": "30 天平均",
+   "discount": -0.0402,
    "history": [
     {
      "date": "2026-12-09",
@@ -2136,8 +2136,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FUK%20on%202027-01-04%20through%202027-01-09%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 11785,
+    "low30": 11785,
     "all_time_low": 11785,
     "dropped": false,
     "baseline": 14160,
@@ -2343,13 +2343,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-05-31%20through%202027-06-05%20nonstop"
    },
-   "prev": 10486,
-   "low30": 10486,
+   "prev": 10424,
+   "low30": 10424,
    "all_time_low": 10424,
    "dropped": false,
-   "baseline": 12609,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.1733,
+   "baseline": 10455,
+   "baseline_kind": "30 天平均",
+   "discount": 0.003,
    "history": [
     {
      "date": "2026-12-09",
@@ -2606,8 +2606,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CTS%20on%202027-05-10%20through%202027-05-15%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 19155,
+    "low30": 19155,
     "all_time_low": 19155,
     "dropped": false,
     "baseline": 22920,
@@ -2879,13 +2879,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-11%20through%202027-01-16%20nonstop"
    },
-   "prev": 4714,
+   "prev": 5114,
    "low30": 4714,
    "all_time_low": 4714,
    "dropped": false,
-   "baseline": 6222,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.1781,
+   "baseline": 4914,
+   "baseline_kind": "30 天平均",
+   "discount": -0.0407,
    "history": [
     {
      "date": "2026-12-09",
@@ -3164,8 +3164,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20OKA%20on%202027-03-29%20through%202027-04-03%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 9250,
+    "low30": 9250,
     "all_time_low": 9250,
     "dropped": false,
     "baseline": 9847,
@@ -3460,13 +3460,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-06-14%20through%202027-06-19%20nonstop"
    },
-   "prev": 5134,
-   "low30": 5134,
+   "prev": 5034,
+   "low30": 5034,
    "all_time_low": 5034,
    "dropped": false,
-   "baseline": 7144,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.2954,
+   "baseline": 5084,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0098,
    "history": [
     {
      "date": "2026-12-09",
@@ -3778,8 +3778,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ICN%20on%202027-02-22%20through%202027-02-27%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 9399,
+    "low30": 9399,
     "all_time_low": 9399,
     "dropped": false,
     "baseline": 11305,
@@ -4106,13 +4106,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-06-14%20through%202027-06-19%20nonstop"
    },
-   "prev": 6412,
+   "prev": 6512,
    "low30": 6412,
    "all_time_low": 6412,
    "dropped": false,
-   "baseline": 7420,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.1224,
+   "baseline": 6462,
+   "baseline_kind": "30 天平均",
+   "discount": -0.0077,
    "history": [
     {
      "date": "2026-12-09",
@@ -4380,8 +4380,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PUS%20on%202027-01-18%20through%202027-01-23%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 9313,
+    "low30": 9313,
     "all_time_low": 9313,
     "dropped": false,
     "baseline": 11564,
@@ -4664,13 +4664,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20TAE%20on%202027-05-31%20through%202027-06-05%20nonstop"
    },
-   "prev": 9828,
-   "low30": 9828,
+   "prev": 7026,
+   "low30": 7026,
    "all_time_low": 7026,
-   "dropped": true,
-   "baseline": 7526,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.0664,
+   "dropped": false,
+   "baseline": 8427,
+   "baseline_kind": "30 天平均",
+   "discount": 0.1663,
    "history": [
     {
      "date": "2026-12-09",
@@ -4843,13 +4843,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CJU%20on%202027-01-11%20through%202027-01-16%20nonstop"
    },
-   "prev": 5478,
-   "low30": 5478,
+   "prev": 4980,
+   "low30": 4980,
    "all_time_low": 4980,
    "dropped": false,
-   "baseline": 7812,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.3625,
+   "baseline": 5229,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0476,
    "history": [
     {
      "date": "2026-12-09",
@@ -5111,13 +5111,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PVG%20on%202027-03-01%20through%202027-03-06%20nonstop"
    },
-   "prev": 7353,
+   "prev": 7895,
    "low30": 7353,
    "all_time_low": 7353,
    "dropped": false,
-   "baseline": 10195,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.2256,
+   "baseline": 7624,
+   "baseline_kind": "30 天平均",
+   "discount": -0.0355,
    "history": [
     {
      "date": "2026-12-09",
@@ -5429,8 +5429,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PVG%20on%202027-01-04%20through%202027-01-09%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 10573,
+    "low30": 10573,
     "all_time_low": 10573,
     "dropped": false,
     "baseline": 11629,
@@ -5758,13 +5758,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PEK%20on%202027-01-18%20through%202027-01-23%20nonstop"
    },
-   "prev": 12112,
-   "low30": 12112,
+   "prev": 11852,
+   "low30": 11852,
    "all_time_low": 11852,
    "dropped": false,
-   "baseline": 13644,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.1313,
+   "baseline": 11982,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0108,
    "history": [
     {
      "date": "2026-12-09",
@@ -6043,8 +6043,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PEK%20on%202027-01-04%20through%202027-01-09%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 13501,
+    "low30": 13501,
     "all_time_low": 13501,
     "dropped": false,
     "baseline": 13644,
@@ -6338,13 +6338,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CAN%20on%202026-12-21%20through%202026-12-26%20nonstop"
    },
-   "prev": 9987,
+   "prev": 10970,
    "low30": 9987,
    "all_time_low": 9987,
    "dropped": false,
-   "baseline": 12493,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.1219,
+   "baseline": 10478,
+   "baseline_kind": "30 天平均",
+   "discount": -0.047,
    "history": [
     {
      "date": "2026-12-09",
@@ -6612,8 +6612,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CAN%20on%202027-01-11%20through%202027-01-16%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 11917,
+    "low30": 11917,
     "all_time_low": 11917,
     "dropped": false,
     "baseline": 12493,
@@ -6896,13 +6896,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SZX%20on%202027-02-22%20through%202027-02-27%20nonstop"
    },
-   "prev": 11187,
-   "low30": 11187,
+   "prev": 11185,
+   "low30": 11185,
    "all_time_low": 11185,
    "dropped": false,
-   "baseline": 12495,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.1048,
+   "baseline": 11186,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0001,
    "history": [
     {
      "date": "2026-12-09",
@@ -7159,8 +7159,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SZX%20on%202027-03-22%20through%202027-03-27%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 16372,
+    "low30": 16372,
     "all_time_low": 16372,
     "dropped": false,
     "baseline": 18265,
@@ -7470,13 +7470,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LAX%20on%202026-12-21%20through%202026-12-31%20nonstop"
    },
-   "prev": 29712,
-   "low30": 29712,
+   "prev": 29705,
+   "low30": 29705,
    "all_time_low": 29705,
    "dropped": false,
-   "baseline": 29705,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.0,
+   "baseline": 29708,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0001,
    "history": [
     {
      "date": "2026-12-09",
@@ -7788,8 +7788,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LAX%20on%202026-12-21%20through%202026-12-31%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 29705,
+    "low30": 29705,
     "all_time_low": 29705,
     "dropped": false,
     "baseline": 29705,
@@ -8116,13 +8116,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SFO%20on%202026-12-21%20through%202026-12-31%20nonstop"
    },
-   "prev": 26823,
-   "low30": 26823,
+   "prev": 26816,
+   "low30": 26816,
    "all_time_low": 26816,
    "dropped": false,
-   "baseline": 27505,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.025,
+   "baseline": 26820,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0001,
    "history": [
     {
      "date": "2026-12-09",
@@ -8434,8 +8434,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SFO%20on%202027-01-25%20through%202027-02-04%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 27505,
+    "low30": 27505,
     "all_time_low": 27505,
     "dropped": false,
     "baseline": 27505,
@@ -8762,13 +8762,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20JFK%20on%202027-02-15%20through%202027-02-25%20nonstop"
    },
-   "prev": 38894,
+   "prev": 42011,
    "low30": 38894,
    "all_time_low": 38894,
    "dropped": false,
-   "baseline": 43218,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.0279,
+   "baseline": 40452,
+   "baseline_kind": "30 天平均",
+   "discount": -0.0385,
    "history": [
     {
      "date": "2026-12-09",
@@ -9080,8 +9080,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20JFK%20on%202027-02-15%20through%202027-02-25%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 42011,
+    "low30": 42011,
     "all_time_low": 42011,
     "dropped": false,
     "baseline": 43218,
@@ -9408,13 +9408,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SEA%20on%202026-12-21%20through%202026-12-31%20nonstop"
    },
-   "prev": 23579,
-   "low30": 23579,
+   "prev": 22572,
+   "low30": 22572,
    "all_time_low": 22572,
    "dropped": false,
-   "baseline": 24823,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.0907,
+   "baseline": 23076,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0218,
    "history": [
     {
      "date": "2026-12-09",
@@ -9726,8 +9726,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SEA%20on%202026-12-21%20through%202026-12-31%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 29393,
+    "low30": 29393,
     "all_time_low": 29393,
     "dropped": false,
     "baseline": 29596,
@@ -10054,13 +10054,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ORD%20on%202027-02-01%20through%202027-02-11%20nonstop"
    },
-   "prev": 46660,
-   "low30": 46660,
+   "prev": 45661,
+   "low30": 45661,
    "all_time_low": 45661,
    "dropped": false,
-   "baseline": 45681,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.0004,
+   "baseline": 46160,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0108,
    "history": [
     {
      "date": "2026-12-09",
@@ -10295,8 +10295,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20ORD%20on%202027-02-01%20through%202027-02-11%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 45661,
+    "low30": 45661,
     "all_time_low": 45661,
     "dropped": false,
     "baseline": 45681,
@@ -10546,13 +10546,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20IAH%20on%202027-03-29%20through%202027-04-08%20nonstop"
    },
-   "prev": 47910,
-   "low30": 47910,
+   "prev": 46910,
+   "low30": 46910,
    "all_time_low": 46910,
    "dropped": false,
-   "baseline": 48918,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.041,
+   "baseline": 47410,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0105,
    "history": [
     {
      "date": "2026-12-09",
@@ -10787,8 +10787,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20IAH%20on%202027-03-29%20through%202027-04-08%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 46910,
+    "low30": 46910,
     "all_time_low": 46910,
     "dropped": false,
     "baseline": 48918,
@@ -11076,13 +11076,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202026-12-28%20through%202027-01-07%20nonstop"
    },
-   "prev": 36358,
+   "prev": 40415,
    "low30": 36358,
    "all_time_low": 36358,
    "dropped": false,
-   "baseline": 43236,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.0652,
+   "baseline": 38386,
+   "baseline_kind": "30 天平均",
+   "discount": -0.0529,
    "history": [
     {
      "date": "2026-12-09",
@@ -11240,8 +11240,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20LHR%20on%202026-12-28%20through%202027-01-07%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 40415,
+    "low30": 40415,
     "all_time_low": 40415,
     "dropped": false,
     "baseline": 43236,
@@ -11414,13 +11414,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202026-12-28%20through%202027-01-07%20nonstop"
    },
-   "prev": 38422,
-   "low30": 38422,
+   "prev": 38418,
+   "low30": 38418,
    "all_time_low": 38418,
    "dropped": false,
-   "baseline": 41861,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.0822,
+   "baseline": 38420,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0001,
    "history": [
     {
      "date": "2026-12-09",
@@ -11600,8 +11600,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20CDG%20on%202026-12-28%20through%202027-01-07%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 38418,
+    "low30": 38418,
     "all_time_low": 38418,
     "dropped": false,
     "baseline": 41861,
@@ -11999,13 +11999,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-08%20through%202027-02-18%20nonstop"
    },
-   "prev": 35504,
+   "prev": 35553,
    "low30": 35504,
    "all_time_low": 35504,
    "dropped": false,
-   "baseline": 38333,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.0725,
+   "baseline": 35528,
+   "baseline_kind": "30 天平均",
+   "discount": -0.0007,
    "history": [
     {
      "date": "2026-12-09",
@@ -12251,8 +12251,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20FRA%20on%202027-02-08%20through%202027-02-18%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 35553,
+    "low30": 35553,
     "all_time_low": 35553,
     "dropped": false,
     "baseline": 38333,
@@ -12551,13 +12551,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-02-08%20through%202027-02-18%20nonstop"
    },
-   "prev": 36121,
-   "low30": 36121,
+   "prev": 31158,
+   "low30": 31158,
    "all_time_low": 31158,
-   "dropped": true,
-   "baseline": 35253,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.1162,
+   "dropped": false,
+   "baseline": 33640,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0738,
    "history": [
     {
      "date": "2026-12-09",
@@ -12759,8 +12759,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20VIE%20on%202027-02-08%20through%202027-02-18%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 31158,
+    "low30": 31158,
     "all_time_low": 31158,
     "dropped": false,
     "baseline": 35253,
@@ -13050,13 +13050,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-03-01%20through%202027-03-11%20nonstop"
    },
-   "prev": 34483,
-   "low30": 34483,
+   "prev": 34479,
+   "low30": 34479,
    "all_time_low": 34479,
    "dropped": false,
-   "baseline": null,
-   "baseline_kind": null,
-   "discount": null,
+   "baseline": 34481,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0001,
    "history": [
     {
      "date": "2026-12-09",
@@ -13137,8 +13137,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MXP%20on%202027-03-01%20through%202027-03-11%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 34479,
+    "low30": 34479,
     "all_time_low": 34479,
     "dropped": false,
     "baseline": null,
@@ -13234,13 +13234,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-02-15%20through%202027-02-25%20nonstop"
    },
-   "prev": 28253,
-   "low30": 28253,
+   "prev": 28241,
+   "low30": 28241,
    "all_time_low": 28241,
    "dropped": false,
-   "baseline": 28241,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.0,
+   "baseline": 28247,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0002,
    "history": [
     {
      "date": "2026-12-09",
@@ -13387,8 +13387,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SYD%20on%202027-02-15%20through%202027-02-25%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 28241,
+    "low30": 28241,
     "all_time_low": 28241,
     "dropped": false,
     "baseline": 28241,
@@ -13550,13 +13550,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-08%20through%202027-03-18%20nonstop"
    },
-   "prev": 28713,
-   "low30": 28713,
+   "prev": 28700,
+   "low30": 28700,
    "all_time_low": 28700,
    "dropped": false,
-   "baseline": 28700,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.0,
+   "baseline": 28706,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0002,
    "history": [
     {
      "date": "2026-12-09",
@@ -13769,8 +13769,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20MEL%20on%202027-03-08%20through%202027-03-18%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 28700,
+    "low30": 28700,
     "all_time_low": 28700,
     "dropped": false,
     "baseline": 28700,
@@ -13998,13 +13998,13 @@
     "source": "google",
     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-19%20through%202027-04-29%20nonstop"
    },
-   "prev": 26027,
-   "low30": 26027,
+   "prev": 26013,
+   "low30": 26013,
    "all_time_low": 26013,
    "dropped": false,
-   "baseline": 29074,
-   "baseline_kind": "各出發日中位數",
-   "discount": 0.1053,
+   "baseline": 26020,
+   "baseline_kind": "30 天平均",
+   "discount": 0.0003,
    "history": [
     {
      "date": "2026-12-09",
@@ -14294,8 +14294,8 @@
      "source": "google",
      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20BNE%20on%202027-04-19%20through%202027-04-29%20nonstop"
     },
-    "prev": null,
-    "low30": null,
+    "prev": 26013,
+    "low30": 26013,
     "all_time_low": 26013,
     "dropped": false,
     "baseline": 29074,
