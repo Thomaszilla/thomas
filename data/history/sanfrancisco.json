@@ -805,6 +805,559 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 0
+  },
+  "2026-12-13": {
+   "status": "ok",
+   "source": "google",
+   "min": 25528,
+   "best": {
+    "depart": "2027-02-07",
+    "return": "2027-02-17",
+    "price": 25528,
+    "airport": "SFO",
+    "code": "JX",
+    "airlines": "星宇航空",
+    "flight": "JX12",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-20",
+     "return": "2026-12-30",
+     "price": 26837,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-27",
+     "return": "2027-01-06",
+     "price": 26837,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-03",
+     "return": "2027-01-13",
+     "price": 77774,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-10",
+     "return": "2027-01-20",
+     "price": 45449,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-17",
+     "return": "2027-01-27",
+     "price": 35406,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-24",
+     "return": "2027-02-03",
+     "price": 27568,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-31",
+     "return": "2027-02-10",
+     "price": 26837,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-07",
+     "return": "2027-02-17",
+     "price": 25528,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-14",
+     "return": "2027-02-24",
+     "price": 25528,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-21",
+     "return": "2027-03-03",
+     "price": 26837,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-28",
+     "return": "2027-03-10",
+     "price": 26837,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-07",
+     "return": "2027-03-17",
+     "price": 26837,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-14",
+     "return": "2027-03-24",
+     "price": 26837,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-21",
+     "return": "2027-03-31",
+     "price": 26837,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-28",
+     "return": "2027-04-07",
+     "price": 27568,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-04",
+     "return": "2027-04-14",
+     "price": 27568,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-11",
+     "return": "2027-04-21",
+     "price": 26837,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-18",
+     "return": "2027-04-28",
+     "price": 27568,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-25",
+     "return": "2027-05-05",
+     "price": 26837,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-02",
+     "return": "2027-05-12",
+     "price": 26837,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-09",
+     "return": "2027-05-19",
+     "price": 25528,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-16",
+     "return": "2027-05-26",
+     "price": 25528,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-23",
+     "return": "2027-06-02",
+     "price": 25528,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-30",
+     "return": "2027-06-09",
+     "price": 25528,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-06",
+     "return": "2027-06-16",
+     "price": 26893,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-13",
+     "return": "2027-06-23",
+     "price": 26893,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 25528,
+   "best_fsc": {
+    "depart": "2027-02-07",
+    "return": "2027-02-17",
+    "price": 25528,
+    "airport": "SFO",
+    "code": "JX",
+    "airlines": "星宇航空",
+    "flight": "JX12",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2026-12-20",
+     "return": "2026-12-30",
+     "price": 26893,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-27",
+     "return": "2027-01-06",
+     "price": 36952,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-03",
+     "return": "2027-01-13",
+     "price": 77774,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-10",
+     "return": "2027-01-20",
+     "price": 45568,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-17",
+     "return": "2027-01-27",
+     "price": 37936,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-24",
+     "return": "2027-02-03",
+     "price": 27568,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-31",
+     "return": "2027-02-10",
+     "price": 27568,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-07",
+     "return": "2027-02-17",
+     "price": 25528,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-14",
+     "return": "2027-02-24",
+     "price": 25528,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-21",
+     "return": "2027-03-03",
+     "price": 27568,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-28",
+     "return": "2027-03-10",
+     "price": 27568,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-07",
+     "return": "2027-03-17",
+     "price": 26893,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-14",
+     "return": "2027-03-24",
+     "price": 26893,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-21",
+     "return": "2027-03-31",
+     "price": 27568,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-28",
+     "return": "2027-04-07",
+     "price": 27568,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-04",
+     "return": "2027-04-14",
+     "price": 27568,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-11",
+     "return": "2027-04-21",
+     "price": 27568,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-18",
+     "return": "2027-04-28",
+     "price": 27568,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-25",
+     "return": "2027-05-05",
+     "price": 27528,
+     "airport": "SFO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI4",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-02",
+     "return": "2027-05-12",
+     "price": 26893,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-09",
+     "return": "2027-05-19",
+     "price": 25528,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-16",
+     "return": "2027-05-26",
+     "price": 25528,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-23",
+     "return": "2027-06-02",
+     "price": 25528,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-30",
+     "return": "2027-06-09",
+     "price": 25528,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-06",
+     "return": "2027-06-16",
+     "price": 26893,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-13",
+     "return": "2027-06-23",
+     "price": 26893,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 0
   }
  },
  "id": "sanfrancisco",

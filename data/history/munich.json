@@ -22,6 +22,379 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 26
+  },
+  "2026-12-13": {
+   "status": "ok",
+   "source": "google",
+   "min": 32134,
+   "best": {
+    "depart": "2027-01-17",
+    "return": "2027-01-27",
+    "price": 32134,
+    "airport": "MUC",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR71",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-20",
+     "return": "2026-12-30",
+     "price": 62902,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-27",
+     "return": "2027-01-06",
+     "price": 44848,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-03",
+     "return": "2027-01-13",
+     "price": 46199,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-10",
+     "return": "2027-01-20",
+     "price": 61045,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-17",
+     "return": "2027-01-27",
+     "price": 32134,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-24",
+     "return": "2027-02-03",
+     "price": 51058,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-31",
+     "return": "2027-02-10",
+     "price": 52448,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-07",
+     "return": "2027-02-17",
+     "price": 44295,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-14",
+     "return": "2027-02-24",
+     "price": 42945,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-21",
+     "return": "2027-03-03",
+     "price": 46199,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-28",
+     "return": "2027-03-10",
+     "price": 32134,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-07",
+     "return": "2027-03-17",
+     "price": 44848,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-14",
+     "return": "2027-03-24",
+     "price": 48749,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-21",
+     "return": "2027-03-31",
+     "price": 53830,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-28",
+     "return": "2027-04-07",
+     "price": 50545,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-04",
+     "return": "2027-04-14",
+     "price": 52444,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-11",
+     "return": "2027-04-21",
+     "price": 50545,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 32134,
+   "best_fsc": {
+    "depart": "2027-01-17",
+    "return": "2027-01-27",
+    "price": 32134,
+    "airport": "MUC",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR71",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2026-12-20",
+     "return": "2026-12-30",
+     "price": 62902,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-27",
+     "return": "2027-01-06",
+     "price": 44848,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-03",
+     "return": "2027-01-13",
+     "price": 46199,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-10",
+     "return": "2027-01-20",
+     "price": 61045,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-17",
+     "return": "2027-01-27",
+     "price": 32134,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-24",
+     "return": "2027-02-03",
+     "price": 51058,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-31",
+     "return": "2027-02-10",
+     "price": 52448,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-07",
+     "return": "2027-02-17",
+     "price": 44295,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-14",
+     "return": "2027-02-24",
+     "price": 42945,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-21",
+     "return": "2027-03-03",
+     "price": 46199,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-28",
+     "return": "2027-03-10",
+     "price": 32134,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-07",
+     "return": "2027-03-17",
+     "price": 44848,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-14",
+     "return": "2027-03-24",
+     "price": 48749,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-21",
+     "return": "2027-03-31",
+     "price": 53830,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-28",
+     "return": "2027-04-07",
+     "price": 50545,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-04",
+     "return": "2027-04-14",
+     "price": 52444,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-11",
+     "return": "2027-04-21",
+     "price": 50545,
+     "airport": "MUC",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR71",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 21,
+   "queries_err": 5,
+   "queries_empty": 4
   }
  },
  "id": "munich",

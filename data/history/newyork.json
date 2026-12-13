@@ -805,6 +805,559 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 0
+  },
+  "2026-12-13": {
+   "status": "ok",
+   "source": "google",
+   "min": 39770,
+   "best": {
+    "depart": "2027-01-24",
+    "return": "2027-02-03",
+    "price": 39770,
+    "airport": "JFK",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR32",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-20",
+     "return": "2026-12-30",
+     "price": 51009,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-27",
+     "return": "2027-01-06",
+     "price": 45384,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-03",
+     "return": "2027-01-13",
+     "price": 81762,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-10",
+     "return": "2027-01-20",
+     "price": 56084,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-17",
+     "return": "2027-01-27",
+     "price": 50392,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-24",
+     "return": "2027-02-03",
+     "price": 39770,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-31",
+     "return": "2027-02-10",
+     "price": 42863,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-07",
+     "return": "2027-02-17",
+     "price": 42513,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-14",
+     "return": "2027-02-24",
+     "price": 39770,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-21",
+     "return": "2027-03-03",
+     "price": 42513,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-28",
+     "return": "2027-03-10",
+     "price": 42513,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-07",
+     "return": "2027-03-17",
+     "price": 42513,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-14",
+     "return": "2027-03-24",
+     "price": 41388,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-21",
+     "return": "2027-03-31",
+     "price": 41388,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-28",
+     "return": "2027-04-07",
+     "price": 40464,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-04",
+     "return": "2027-04-14",
+     "price": 40464,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-11",
+     "return": "2027-04-21",
+     "price": 41388,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-18",
+     "return": "2027-04-28",
+     "price": 39770,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-25",
+     "return": "2027-05-05",
+     "price": 40464,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-02",
+     "return": "2027-05-12",
+     "price": 40464,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-09",
+     "return": "2027-05-19",
+     "price": 42856,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-16",
+     "return": "2027-05-26",
+     "price": 40464,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-23",
+     "return": "2027-06-02",
+     "price": 40464,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-30",
+     "return": "2027-06-09",
+     "price": 39770,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-06",
+     "return": "2027-06-16",
+     "price": 39770,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-13",
+     "return": "2027-06-23",
+     "price": 41388,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 39770,
+   "best_fsc": {
+    "depart": "2027-01-24",
+    "return": "2027-02-03",
+    "price": 39770,
+    "airport": "JFK",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR32",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2026-12-20",
+     "return": "2026-12-30",
+     "price": 51009,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-27",
+     "return": "2027-01-06",
+     "price": 45384,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-03",
+     "return": "2027-01-13",
+     "price": 81762,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-10",
+     "return": "2027-01-20",
+     "price": 56084,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-17",
+     "return": "2027-01-27",
+     "price": 50392,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-24",
+     "return": "2027-02-03",
+     "price": 39770,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-31",
+     "return": "2027-02-10",
+     "price": 42863,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-07",
+     "return": "2027-02-17",
+     "price": 42513,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-14",
+     "return": "2027-02-24",
+     "price": 39770,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-21",
+     "return": "2027-03-03",
+     "price": 42513,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-28",
+     "return": "2027-03-10",
+     "price": 42513,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-07",
+     "return": "2027-03-17",
+     "price": 42513,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-14",
+     "return": "2027-03-24",
+     "price": 41388,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-21",
+     "return": "2027-03-31",
+     "price": 41388,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-28",
+     "return": "2027-04-07",
+     "price": 40464,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-04",
+     "return": "2027-04-14",
+     "price": 40464,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-11",
+     "return": "2027-04-21",
+     "price": 41388,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-18",
+     "return": "2027-04-28",
+     "price": 39770,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-25",
+     "return": "2027-05-05",
+     "price": 40464,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-02",
+     "return": "2027-05-12",
+     "price": 40464,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-09",
+     "return": "2027-05-19",
+     "price": 42856,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-16",
+     "return": "2027-05-26",
+     "price": 40464,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-23",
+     "return": "2027-06-02",
+     "price": 40464,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-30",
+     "return": "2027-06-09",
+     "price": 39770,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-06",
+     "return": "2027-06-16",
+     "price": 39770,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-13",
+     "return": "2027-06-23",
+     "price": 41388,
+     "airport": "JFK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI12",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 0
   }
  },
  "id": "newyork",

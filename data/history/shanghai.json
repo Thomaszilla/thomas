@@ -805,6 +805,559 @@
    "queries_ok": 52,
    "queries_err": 0,
    "queries_empty": 26
+  },
+  "2026-12-13": {
+   "status": "ok",
+   "source": "google",
+   "min": 6161,
+   "best": {
+    "depart": "2027-05-02",
+    "return": "2027-05-07",
+    "price": 6161,
+    "airport": "PVG",
+    "code": "9C",
+    "airlines": "春秋航空",
+    "flight": "9C8952",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-20",
+     "return": "2026-12-25",
+     "price": 7306,
+     "airport": "PVG",
+     "code": "CZ",
+     "airlines": "中國南方航空",
+     "flight": "CZ3096",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-27",
+     "return": "2027-01-01",
+     "price": 6656,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-03",
+     "return": "2027-01-08",
+     "price": 6606,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-10",
+     "return": "2027-01-15",
+     "price": 7546,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-17",
+     "return": "2027-01-22",
+     "price": 7404,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-24",
+     "return": "2027-01-29",
+     "price": 10418,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-31",
+     "return": "2027-02-05",
+     "price": 9329,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-07",
+     "return": "2027-02-12",
+     "price": 8642,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-14",
+     "return": "2027-02-19",
+     "price": 13081,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-21",
+     "return": "2027-02-26",
+     "price": 7101,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-28",
+     "return": "2027-03-05",
+     "price": 8142,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-07",
+     "return": "2027-03-12",
+     "price": 8637,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-14",
+     "return": "2027-03-19",
+     "price": 7157,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-21",
+     "return": "2027-03-26",
+     "price": 7157,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-28",
+     "return": "2027-04-02",
+     "price": 8147,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-04",
+     "return": "2027-04-09",
+     "price": 7152,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-11",
+     "return": "2027-04-16",
+     "price": 7152,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-18",
+     "return": "2027-04-23",
+     "price": 9628,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-25",
+     "return": "2027-04-30",
+     "price": 9628,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-02",
+     "return": "2027-05-07",
+     "price": 6161,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-09",
+     "return": "2027-05-14",
+     "price": 7646,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-16",
+     "return": "2027-05-21",
+     "price": 7152,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-23",
+     "return": "2027-05-28",
+     "price": 8637,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-30",
+     "return": "2027-06-04",
+     "price": 7152,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-06",
+     "return": "2027-06-11",
+     "price": 7152,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-13",
+     "return": "2027-06-18",
+     "price": 7647,
+     "airport": "PVG",
+     "code": "9C",
+     "airlines": "春秋航空",
+     "flight": "9C8952",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 9632,
+   "best_fsc": {
+    "depart": "2026-12-20",
+    "return": "2026-12-25",
+    "price": 9632,
+    "airport": "PVG",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI503",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2026-12-20",
+     "return": "2026-12-25",
+     "price": 9632,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-27",
+     "return": "2027-01-01",
+     "price": 10582,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-03",
+     "return": "2027-01-08",
+     "price": 11030,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-10",
+     "return": "2027-01-15",
+     "price": 10582,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-17",
+     "return": "2027-01-22",
+     "price": 10582,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-24",
+     "return": "2027-01-29",
+     "price": 15221,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-31",
+     "return": "2027-02-05",
+     "price": 11068,
+     "airport": "PVG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR722",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-07",
+     "return": "2027-02-12",
+     "price": 11068,
+     "airport": "PVG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR722",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-14",
+     "return": "2027-02-19",
+     "price": 16637,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI501",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-21",
+     "return": "2027-02-26",
+     "price": 11030,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-28",
+     "return": "2027-03-05",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-07",
+     "return": "2027-03-12",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-14",
+     "return": "2027-03-19",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-21",
+     "return": "2027-03-26",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-28",
+     "return": "2027-04-02",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-04",
+     "return": "2027-04-09",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-11",
+     "return": "2027-04-16",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-18",
+     "return": "2027-04-23",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-25",
+     "return": "2027-04-30",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-02",
+     "return": "2027-05-07",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-09",
+     "return": "2027-05-14",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-16",
+     "return": "2027-05-21",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-23",
+     "return": "2027-05-28",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-30",
+     "return": "2027-06-04",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-06",
+     "return": "2027-06-11",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-13",
+     "return": "2027-06-18",
+     "price": 11038,
+     "airport": "PVG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI503",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 52,
+   "queries_err": 0,
+   "queries_empty": 26
   }
  },
  "id": "shanghai",
