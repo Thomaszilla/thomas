@@ -707,13 +707,557 @@
    "queries_empty": 5
   },
   "2026-12-13": {
-   "status": "throttled",
-   "min": null,
-   "best": null,
-   "samples": [],
-   "queries_ok": 6,
+   "status": "ok",
+   "source": "google",
+   "min": 9736,
+   "best": {
+    "depart": "2027-05-30",
+    "return": "2027-06-04",
+    "price": 9736,
+    "airport": "CTS",
+    "code": "TR",
+    "airlines": "酷航",
+    "flight": "TR892",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-20",
+     "return": "2026-12-25",
+     "price": 14745,
+     "airport": "CTS",
+     "code": "TR",
+     "airlines": "酷航",
+     "flight": "TR892",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-27",
+     "return": "2027-01-01",
+     "price": 13608,
+     "airport": "CTS",
+     "code": "TR",
+     "airlines": "酷航",
+     "flight": "TR892",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-03",
+     "return": "2027-01-08",
+     "price": 13028,
+     "airport": "CTS",
+     "code": "FD",
+     "airlines": "泰國亞洲航空",
+     "flight": "FD242",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-10",
+     "return": "2027-01-15",
+     "price": 13600,
+     "airport": "CTS",
+     "code": "FD",
+     "airlines": "泰國亞洲航空",
+     "flight": "FD242",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-17",
+     "return": "2027-01-22",
+     "price": 16311,
+     "airport": "CTS",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-24",
+     "return": "2027-01-29",
+     "price": 20701,
+     "airport": "CTS",
+     "code": "TR",
+     "airlines": "酷航",
+     "flight": "TR892",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-31",
+     "return": "2027-02-05",
+     "price": 15908,
+     "airport": "CTS",
+     "code": "FD",
+     "airlines": "泰國亞洲航空",
+     "flight": "FD242",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-07",
+     "return": "2027-02-12",
+     "price": 21420,
+     "airport": "CTS",
+     "code": "TR",
+     "airlines": "酷航",
+     "flight": "TR892",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-14",
+     "return": "2027-02-19",
+     "price": 16080,
+     "airport": "CTS",
+     "code": "TR",
+     "airlines": "酷航",
+     "flight": "TR892",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-21",
+     "return": "2027-02-26",
+     "price": 14155,
+     "airport": "CTS",
+     "code": "TR",
+     "airlines": "酷航",
+     "flight": "TR892",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-28",
+     "return": "2027-03-05",
+     "price": 18509,
+     "airport": "CTS",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-07",
+     "return": "2027-03-12",
+     "price": 14771,
+     "airport": "CTS",
+     "code": "TR",
+     "airlines": "酷航",
+     "flight": "TR892",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-14",
+     "return": "2027-03-19",
+     "price": 14609,
+     "airport": "CTS",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-21",
+     "return": "2027-03-26",
+     "price": 11007,
+     "airport": "CTS",
+     "code": "TR",
+     "airlines": "酷航",
+     "flight": "TR892",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-28",
+     "return": "2027-04-02",
+     "price": 11131,
+     "airport": "CTS",
+     "code": "TR",
+     "airlines": "酷航",
+     "flight": "TR892",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-04",
+     "return": "2027-04-09",
+     "price": 14240,
+     "airport": "CTS",
+     "code": "TR",
+     "airlines": "酷航",
+     "flight": "TR892",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-11",
+     "return": "2027-04-16",
+     "price": 11309,
+     "airport": "CTS",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-18",
+     "return": "2027-04-23",
+     "price": 12609,
+     "airport": "CTS",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-25",
+     "return": "2027-04-30",
+     "price": 12013,
+     "airport": "CTS",
+     "code": "TR",
+     "airlines": "酷航",
+     "flight": "TR892",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-02",
+     "return": "2027-05-07",
+     "price": 10809,
+     "airport": "CTS",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-09",
+     "return": "2027-05-14",
+     "price": 11629,
+     "airport": "CTS",
+     "code": "TR",
+     "airlines": "酷航",
+     "flight": "TR892",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-16",
+     "return": "2027-05-21",
+     "price": 10609,
+     "airport": "CTS",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-23",
+     "return": "2027-05-28",
+     "price": 10609,
+     "airport": "CTS",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-30",
+     "return": "2027-06-04",
+     "price": 9736,
+     "airport": "CTS",
+     "code": "TR",
+     "airlines": "酷航",
+     "flight": "TR892",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-06",
+     "return": "2027-06-11",
+     "price": 12209,
+     "airport": "CTS",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT234",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-13",
+     "return": "2027-06-18",
+     "price": 11629,
+     "airport": "CTS",
+     "code": "TR",
+     "airlines": "酷航",
+     "flight": "TR892",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 18232,
+   "best_fsc": {
+    "depart": "2027-05-09",
+    "return": "2027-05-14",
+    "price": 18232,
+    "airport": "CTS",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR166",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2026-12-20",
+     "return": "2026-12-25",
+     "price": 26656,
+     "airport": "CTS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI2130",
+     "source": "google"
+    },
+    {
+     "depart": "2026-12-27",
+     "return": "2027-01-01",
+     "price": 22173,
+     "airport": "CTS",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR166",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-03",
+     "return": "2027-01-08",
+     "price": 19178,
+     "airport": "CTS",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR166",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-10",
+     "return": "2027-01-15",
+     "price": 19178,
+     "airport": "CTS",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR166",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-17",
+     "return": "2027-01-22",
+     "price": 24816,
+     "airport": "CTS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI2130",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-24",
+     "return": "2027-01-29",
+     "price": 30800,
+     "airport": "CTS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI130",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-31",
+     "return": "2027-02-05",
+     "price": 26656,
+     "airport": "CTS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI2130",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-07",
+     "return": "2027-02-12",
+     "price": 33058,
+     "airport": "CTS",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR116",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-14",
+     "return": "2027-02-19",
+     "price": 21360,
+     "airport": "CTS",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR116",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-21",
+     "return": "2027-02-26",
+     "price": 20677,
+     "airport": "CTS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI2130",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-28",
+     "return": "2027-03-05",
+     "price": 21988,
+     "airport": "CTS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI130",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-07",
+     "return": "2027-03-12",
+     "price": 20575,
+     "airport": "CTS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI2130",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-14",
+     "return": "2027-03-19",
+     "price": 21460,
+     "airport": "CTS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI2130",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-21",
+     "return": "2027-03-26",
+     "price": 18573,
+     "airport": "CTS",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR166",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-28",
+     "return": "2027-04-02",
+     "price": 19865,
+     "airport": "CTS",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX850",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-04",
+     "return": "2027-04-09",
+     "price": 19996,
+     "airport": "CTS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI130",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-11",
+     "return": "2027-04-16",
+     "price": 21460,
+     "airport": "CTS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI130",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-18",
+     "return": "2027-04-23",
+     "price": 21460,
+     "airport": "CTS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI130",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-25",
+     "return": "2027-04-30",
+     "price": 20747,
+     "airport": "CTS",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX850",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-02",
+     "return": "2027-05-07",
+     "price": 20727,
+     "airport": "CTS",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR166",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-09",
+     "return": "2027-05-14",
+     "price": 18232,
+     "airport": "CTS",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR166",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-16",
+     "return": "2027-05-21",
+     "price": 20727,
+     "airport": "CTS",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR166",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-23",
+     "return": "2027-05-28",
+     "price": 20727,
+     "airport": "CTS",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR166",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-30",
+     "return": "2027-06-04",
+     "price": 18232,
+     "airport": "CTS",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR166",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-06",
+     "return": "2027-06-11",
+     "price": 20727,
+     "airport": "CTS",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR166",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-13",
+     "return": "2027-06-18",
+     "price": 18232,
+     "airport": "CTS",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR166",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
    "queries_err": 0,
-   "queries_empty": 6
+   "queries_empty": 0
   }
  },
  "id": "sapporo",
