@@ -1291,13 +1291,557 @@
    "queries_empty": 26
   },
   "2026-12-16": {
-   "status": "throttled",
-   "min": null,
-   "best": null,
-   "samples": [],
-   "queries_ok": 12,
+   "status": "ok",
+   "source": "google",
+   "min": 12120,
+   "best": {
+    "depart": "2027-01-02",
+    "return": "2027-01-07",
+    "price": 12120,
+    "airport": "PEK",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI517",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-26",
+     "return": "2026-12-31",
+     "price": 13944,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-07",
+     "price": 12120,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-09",
+     "return": "2027-01-14",
+     "price": 12460,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-16",
+     "return": "2027-01-21",
+     "price": 15628,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-23",
+     "return": "2027-01-28",
+     "price": 20514,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-30",
+     "return": "2027-02-04",
+     "price": 20424,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-06",
+     "return": "2027-02-11",
+     "price": 21900,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-13",
+     "return": "2027-02-18",
+     "price": 17165,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-20",
+     "return": "2027-02-25",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-27",
+     "return": "2027-03-04",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-06",
+     "return": "2027-03-11",
+     "price": 12610,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-13",
+     "return": "2027-03-18",
+     "price": 12610,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-20",
+     "return": "2027-03-25",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-27",
+     "return": "2027-04-01",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-03",
+     "return": "2027-04-08",
+     "price": 15590,
+     "airport": "PEK",
+     "code": "CA",
+     "airlines": "中國國際航空",
+     "flight": "CA186",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-10",
+     "return": "2027-04-15",
+     "price": 13944,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-17",
+     "return": "2027-04-22",
+     "price": 12610,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-24",
+     "return": "2027-04-29",
+     "price": 13944,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-01",
+     "return": "2027-05-06",
+     "price": 12610,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-08",
+     "return": "2027-05-13",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-15",
+     "return": "2027-05-20",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-22",
+     "return": "2027-05-27",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-29",
+     "return": "2027-06-03",
+     "price": 12610,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-05",
+     "return": "2027-06-10",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-12",
+     "return": "2027-06-17",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-19",
+     "return": "2027-06-24",
+     "price": 12610,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 12120,
+   "best_fsc": {
+    "depart": "2027-01-02",
+    "return": "2027-01-07",
+    "price": 12120,
+    "airport": "PEK",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI517",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2026-12-26",
+     "return": "2026-12-31",
+     "price": 13944,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-07",
+     "price": 12120,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-09",
+     "return": "2027-01-14",
+     "price": 12460,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-16",
+     "return": "2027-01-21",
+     "price": 15628,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-23",
+     "return": "2027-01-28",
+     "price": 20514,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-30",
+     "return": "2027-02-04",
+     "price": 20424,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-06",
+     "return": "2027-02-11",
+     "price": 21900,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-13",
+     "return": "2027-02-18",
+     "price": 17165,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-20",
+     "return": "2027-02-25",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-27",
+     "return": "2027-03-04",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-06",
+     "return": "2027-03-11",
+     "price": 12610,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-13",
+     "return": "2027-03-18",
+     "price": 12610,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-20",
+     "return": "2027-03-25",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-27",
+     "return": "2027-04-01",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-03",
+     "return": "2027-04-08",
+     "price": 15628,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-10",
+     "return": "2027-04-15",
+     "price": 13944,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-17",
+     "return": "2027-04-22",
+     "price": 12610,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-24",
+     "return": "2027-04-29",
+     "price": 13944,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-01",
+     "return": "2027-05-06",
+     "price": 12610,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-08",
+     "return": "2027-05-13",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-15",
+     "return": "2027-05-20",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-22",
+     "return": "2027-05-27",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-29",
+     "return": "2027-06-03",
+     "price": 12610,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-05",
+     "return": "2027-06-10",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-12",
+     "return": "2027-06-17",
+     "price": 12800,
+     "airport": "PEK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI517",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-19",
+     "return": "2027-06-24",
+     "price": 12610,
+     "airport": "PEK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR716",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 52,
    "queries_err": 0,
-   "queries_empty": 12
+   "queries_empty": 26
   }
  },
  "id": "beijing",
