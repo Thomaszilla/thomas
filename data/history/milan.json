@@ -650,6 +650,359 @@
    "queries_ok": 22,
    "queries_err": 4,
    "queries_empty": 5
+  },
+  "2026-12-16": {
+   "status": "ok",
+   "source": "google",
+   "min": 31536,
+   "best": {
+    "depart": "2027-02-13",
+    "return": "2027-02-23",
+    "price": 31536,
+    "airport": "MXP",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR95",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-26",
+     "return": "2027-01-05",
+     "price": 33889,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-12",
+     "price": 42242,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-09",
+     "return": "2027-01-19",
+     "price": 62689,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-16",
+     "return": "2027-01-26",
+     "price": 39889,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-23",
+     "return": "2027-02-02",
+     "price": 39889,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-30",
+     "return": "2027-02-09",
+     "price": 50882,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-06",
+     "return": "2027-02-16",
+     "price": 56030,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-13",
+     "return": "2027-02-23",
+     "price": 31536,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-20",
+     "return": "2027-03-02",
+     "price": 33889,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-27",
+     "return": "2027-03-09",
+     "price": 37441,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-06",
+     "return": "2027-03-16",
+     "price": 42241,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-13",
+     "return": "2027-03-23",
+     "price": 44401,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-20",
+     "return": "2027-03-30",
+     "price": 43442,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-27",
+     "return": "2027-04-06",
+     "price": 48241,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-03",
+     "return": "2027-04-13",
+     "price": 43442,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-10",
+     "return": "2027-04-20",
+     "price": 35088,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 31536,
+   "best_fsc": {
+    "depart": "2027-02-13",
+    "return": "2027-02-23",
+    "price": 31536,
+    "airport": "MXP",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR95",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2026-12-26",
+     "return": "2027-01-05",
+     "price": 33889,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-12",
+     "price": 42242,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-09",
+     "return": "2027-01-19",
+     "price": 62689,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-16",
+     "return": "2027-01-26",
+     "price": 39889,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-23",
+     "return": "2027-02-02",
+     "price": 39889,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-30",
+     "return": "2027-02-09",
+     "price": 50882,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-06",
+     "return": "2027-02-16",
+     "price": 56030,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-13",
+     "return": "2027-02-23",
+     "price": 31536,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-20",
+     "return": "2027-03-02",
+     "price": 33889,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-27",
+     "return": "2027-03-09",
+     "price": 37441,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-06",
+     "return": "2027-03-16",
+     "price": 42241,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-13",
+     "return": "2027-03-23",
+     "price": 44401,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-20",
+     "return": "2027-03-30",
+     "price": 43442,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-27",
+     "return": "2027-04-06",
+     "price": 48241,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-03",
+     "return": "2027-04-13",
+     "price": 43442,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-10",
+     "return": "2027-04-20",
+     "price": 35088,
+     "airport": "MXP",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR95",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 21,
+   "queries_err": 5,
+   "queries_empty": 5
   }
  },
  "id": "milan",

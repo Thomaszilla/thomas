@@ -54,6 +54,59 @@
    "queries_ok": 4,
    "queries_err": 2,
    "queries_empty": 4
+  },
+  "2026-12-16": {
+   "status": "ok",
+   "source": "google",
+   "min": 42977,
+   "best": {
+    "depart": "2027-01-09",
+    "return": "2027-01-19",
+    "price": 42977,
+    "airport": "PRG",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI67",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-09",
+     "return": "2027-01-19",
+     "price": 42977,
+     "airport": "PRG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI67",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 42977,
+   "best_fsc": {
+    "depart": "2027-01-09",
+    "return": "2027-01-19",
+    "price": 42977,
+    "airport": "PRG",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI67",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-09",
+     "return": "2027-01-19",
+     "price": 42977,
+     "airport": "PRG",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI67",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 17,
+   "queries_err": 9,
+   "queries_empty": 16
   }
  },
  "id": "prague",
