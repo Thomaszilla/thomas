@@ -1262,11 +1262,11 @@
   "2026-12-16": {
    "status": "ok",
    "source": "google",
-   "min": 10124,
+   "min": 10116,
    "best": {
     "depart": "2027-03-27",
     "return": "2027-04-01",
-    "price": 10124,
+    "price": 10116,
     "airport": "CTS",
     "code": "TR",
     "airlines": "酷航",
@@ -1277,7 +1277,7 @@
     {
      "depart": "2026-12-26",
      "return": "2026-12-31",
-     "price": 11322,
+     "price": 11314,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1287,7 +1287,7 @@
     {
      "depart": "2027-01-02",
      "return": "2027-01-07",
-     "price": 12724,
+     "price": 12723,
      "airport": "CTS",
      "code": "FD",
      "airlines": "泰國亞洲航空",
@@ -1297,7 +1297,7 @@
     {
      "depart": "2027-01-09",
      "return": "2027-01-14",
-     "price": 12845,
+     "price": 12838,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1307,7 +1307,7 @@
     {
      "depart": "2027-01-16",
      "return": "2027-01-21",
-     "price": 17247,
+     "price": 16859,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1317,7 +1317,7 @@
     {
      "depart": "2027-01-23",
      "return": "2027-01-28",
-     "price": 23036,
+     "price": 23024,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1327,7 +1327,7 @@
     {
      "depart": "2027-01-30",
      "return": "2027-02-04",
-     "price": 18873,
+     "price": 23502,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1337,7 +1337,7 @@
     {
      "depart": "2027-02-06",
      "return": "2027-02-11",
-     "price": 24595,
+     "price": 24581,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1357,7 +1357,7 @@
     {
      "depart": "2027-02-20",
      "return": "2027-02-25",
-     "price": 15344,
+     "price": 15336,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1367,7 +1367,7 @@
     {
      "depart": "2027-02-27",
      "return": "2027-03-04",
-     "price": 19314,
+     "price": 19303,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1377,7 +1377,7 @@
     {
      "depart": "2027-03-06",
      "return": "2027-03-11",
-     "price": 15876,
+     "price": 15867,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1387,7 +1387,7 @@
     {
      "depart": "2027-03-13",
      "return": "2027-03-18",
-     "price": 15046,
+     "price": 14962,
      "airport": "CTS",
      "code": "FD",
      "airlines": "泰國亞洲航空",
@@ -1397,7 +1397,7 @@
     {
      "depart": "2027-03-20",
      "return": "2027-03-25",
-     "price": 13205,
+     "price": 13198,
      "airport": "CTS",
      "code": "FD",
      "airlines": "泰國亞洲航空",
@@ -1407,7 +1407,7 @@
     {
      "depart": "2027-03-27",
      "return": "2027-04-01",
-     "price": 10124,
+     "price": 10116,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1417,7 +1417,7 @@
     {
      "depart": "2027-04-03",
      "return": "2027-04-08",
-     "price": 19500,
+     "price": 19492,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1437,7 +1437,7 @@
     {
      "depart": "2027-04-17",
      "return": "2027-04-22",
-     "price": 13226,
+     "price": 13219,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1447,7 +1447,7 @@
     {
      "depart": "2027-04-24",
      "return": "2027-04-29",
-     "price": 14209,
+     "price": 15009,
      "airport": "CTS",
      "code": "IT",
      "airlines": "台灣虎航",
@@ -1457,7 +1457,7 @@
     {
      "depart": "2027-05-01",
      "return": "2027-05-06",
-     "price": 12367,
+     "price": 12360,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1467,7 +1467,7 @@
     {
      "depart": "2027-05-08",
      "return": "2027-05-13",
-     "price": 11509,
+     "price": 12209,
      "airport": "CTS",
      "code": "IT",
      "airlines": "台灣虎航",
@@ -1477,7 +1477,7 @@
     {
      "depart": "2027-05-15",
      "return": "2027-05-20",
-     "price": 11610,
+     "price": 11604,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1507,7 +1507,7 @@
     {
      "depart": "2027-06-05",
      "return": "2027-06-10",
-     "price": 13513,
+     "price": 13506,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1527,7 +1527,7 @@
     {
      "depart": "2027-06-19",
      "return": "2027-06-24",
-     "price": 12988,
+     "price": 12982,
      "airport": "CTS",
      "code": "TR",
      "airlines": "酷航",
@@ -1535,11 +1535,11 @@
      "source": "google"
     }
    ],
-   "min_fsc": 18175,
+   "min_fsc": 18168,
    "best_fsc": {
     "depart": "2027-01-09",
     "return": "2027-01-14",
-    "price": 18175,
+    "price": 18168,
     "airport": "CTS",
     "code": "BR",
     "airlines": "長榮航空",
@@ -1550,7 +1550,7 @@
     {
      "depart": "2026-12-26",
      "return": "2026-12-31",
-     "price": 18965,
+     "price": 18957,
      "airport": "CTS",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1560,7 +1560,7 @@
     {
      "depart": "2027-01-02",
      "return": "2027-01-07",
-     "price": 19911,
+     "price": 19910,
      "airport": "CTS",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1570,7 +1570,7 @@
     {
      "depart": "2027-01-09",
      "return": "2027-01-14",
-     "price": 18175,
+     "price": 18168,
      "airport": "CTS",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1580,7 +1580,7 @@
     {
      "depart": "2027-01-16",
      "return": "2027-01-21",
-     "price": 25920,
+     "price": 25532,
      "airport": "CTS",
      "code": "JX",
      "airlines": "星宇航空",
@@ -1590,7 +1590,7 @@
     {
      "depart": "2027-01-23",
      "return": "2027-01-28",
-     "price": 38354,
+     "price": 38342,
      "airport": "CTS",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1610,7 +1610,7 @@
     {
      "depart": "2027-02-06",
      "return": "2027-02-11",
-     "price": 34359,
+     "price": 34345,
      "airport": "CTS",
      "code": "JX",
      "airlines": "星宇航空",
@@ -1620,7 +1620,7 @@
     {
      "depart": "2027-02-13",
      "return": "2027-02-18",
-     "price": 21044,
+     "price": 21040,
      "airport": "CTS",
      "code": "JX",
      "airlines": "星宇航空",
@@ -1630,17 +1630,17 @@
     {
      "depart": "2027-02-20",
      "return": "2027-02-25",
-     "price": 20453,
+     "price": 19536,
      "airport": "CTS",
-     "code": "JX",
-     "airlines": "星宇航空",
-     "flight": "JX850",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR166",
      "source": "google"
     },
     {
      "depart": "2027-02-27",
      "return": "2027-03-04",
-     "price": 22418,
+     "price": 22407,
      "airport": "CTS",
      "code": "CI",
      "airlines": "中華航空",
@@ -1650,7 +1650,7 @@
     {
      "depart": "2027-03-06",
      "return": "2027-03-11",
-     "price": 21238,
+     "price": 21229,
      "airport": "CTS",
      "code": "CI",
      "airlines": "中華航空",
@@ -1660,7 +1660,7 @@
     {
      "depart": "2027-03-13",
      "return": "2027-03-18",
-     "price": 20096,
+     "price": 20012,
      "airport": "CTS",
      "code": "CI",
      "airlines": "中華航空",
@@ -1670,7 +1670,7 @@
     {
      "depart": "2027-03-20",
      "return": "2027-03-25",
-     "price": 19933,
+     "price": 19925,
      "airport": "CTS",
      "code": "CI",
      "airlines": "中華航空",
@@ -1680,7 +1680,7 @@
     {
      "depart": "2027-03-27",
      "return": "2027-04-01",
-     "price": 19441,
+     "price": 19433,
      "airport": "CTS",
      "code": "CI",
      "airlines": "中華航空",
@@ -1710,7 +1710,7 @@
     {
      "depart": "2027-04-17",
      "return": "2027-04-22",
-     "price": 18794,
+     "price": 18787,
      "airport": "CTS",
      "code": "JX",
      "airlines": "星宇航空",
@@ -1720,7 +1720,7 @@
     {
      "depart": "2027-04-24",
      "return": "2027-04-29",
-     "price": 21988,
+     "price": 21987,
      "airport": "CTS",
      "code": "CI",
      "airlines": "中華航空",
@@ -1730,7 +1730,7 @@
     {
      "depart": "2027-05-01",
      "return": "2027-05-06",
-     "price": 19210,
+     "price": 19203,
      "airport": "CTS",
      "code": "JX",
      "airlines": "星宇航空",
@@ -1750,7 +1750,7 @@
     {
      "depart": "2027-05-15",
      "return": "2027-05-20",
-     "price": 18215,
+     "price": 18209,
      "airport": "CTS",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1780,7 +1780,7 @@
     {
      "depart": "2027-06-05",
      "return": "2027-06-10",
-     "price": 21148,
+     "price": 21141,
      "airport": "CTS",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1800,7 +1800,7 @@
     {
      "depart": "2027-06-19",
      "return": "2027-06-24",
-     "price": 18318,
+     "price": 18312,
      "airport": "CTS",
      "code": "BR",
      "airlines": "長榮航空",

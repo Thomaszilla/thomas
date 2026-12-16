@@ -1222,11 +1222,11 @@
   "2026-12-16": {
    "status": "ok",
    "source": "google",
-   "min": 46677,
+   "min": 46684,
    "best": {
-    "depart": "2027-06-05",
-    "return": "2027-06-15",
-    "price": 46677,
+    "depart": "2027-05-01",
+    "return": "2027-05-11",
+    "price": 46684,
     "airport": "ORD",
     "code": "BR",
     "airlines": "長榮航空",
@@ -1237,7 +1237,7 @@
     {
      "depart": "2026-12-26",
      "return": "2027-01-05",
-     "price": 52037,
+     "price": 53683,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1257,7 +1257,7 @@
     {
      "depart": "2027-01-09",
      "return": "2027-01-19",
-     "price": 59187,
+     "price": 59191,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1267,7 +1267,7 @@
     {
      "depart": "2027-01-16",
      "return": "2027-01-26",
-     "price": 53687,
+     "price": 53691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1277,7 +1277,7 @@
     {
      "depart": "2027-01-23",
      "return": "2027-02-02",
-     "price": 49187,
+     "price": 49191,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1287,7 +1287,7 @@
     {
      "depart": "2027-01-30",
      "return": "2027-02-09",
-     "price": 49187,
+     "price": 49191,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1297,7 +1297,7 @@
     {
      "depart": "2027-02-06",
      "return": "2027-02-16",
-     "price": 46687,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1307,7 +1307,7 @@
     {
      "depart": "2027-02-13",
      "return": "2027-02-23",
-     "price": 46687,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1317,7 +1317,7 @@
     {
      "depart": "2027-02-20",
      "return": "2027-03-02",
-     "price": 49184,
+     "price": 49191,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1327,7 +1327,7 @@
     {
      "depart": "2027-02-27",
      "return": "2027-03-09",
-     "price": 49187,
+     "price": 49191,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1337,7 +1337,7 @@
     {
      "depart": "2027-03-06",
      "return": "2027-03-16",
-     "price": 46687,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1357,7 +1357,7 @@
     {
      "depart": "2027-03-20",
      "return": "2027-03-30",
-     "price": 52255,
+     "price": 49191,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1367,7 +1367,7 @@
     {
      "depart": "2027-03-27",
      "return": "2027-04-06",
-     "price": 59187,
+     "price": 59191,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1387,7 +1387,7 @@
     {
      "depart": "2027-04-10",
      "return": "2027-04-20",
-     "price": 46684,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1397,7 +1397,7 @@
     {
      "depart": "2027-04-17",
      "return": "2027-04-27",
-     "price": 46684,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1407,7 +1407,7 @@
     {
      "depart": "2027-04-24",
      "return": "2027-05-04",
-     "price": 46684,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1437,7 +1437,7 @@
     {
      "depart": "2027-05-15",
      "return": "2027-05-25",
-     "price": 49208,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1467,7 +1467,7 @@
     {
      "depart": "2027-06-05",
      "return": "2027-06-15",
-     "price": 46677,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1495,11 +1495,11 @@
      "source": "google"
     }
    ],
-   "min_fsc": 46677,
+   "min_fsc": 46684,
    "best_fsc": {
-    "depart": "2027-06-05",
-    "return": "2027-06-15",
-    "price": 46677,
+    "depart": "2027-05-01",
+    "return": "2027-05-11",
+    "price": 46684,
     "airport": "ORD",
     "code": "BR",
     "airlines": "長榮航空",
@@ -1510,7 +1510,7 @@
     {
      "depart": "2026-12-26",
      "return": "2027-01-05",
-     "price": 52037,
+     "price": 53683,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1530,7 +1530,7 @@
     {
      "depart": "2027-01-09",
      "return": "2027-01-19",
-     "price": 59187,
+     "price": 59191,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1540,7 +1540,7 @@
     {
      "depart": "2027-01-16",
      "return": "2027-01-26",
-     "price": 53687,
+     "price": 53691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1550,7 +1550,7 @@
     {
      "depart": "2027-01-23",
      "return": "2027-02-02",
-     "price": 49187,
+     "price": 49191,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1560,7 +1560,7 @@
     {
      "depart": "2027-01-30",
      "return": "2027-02-09",
-     "price": 49187,
+     "price": 49191,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1570,7 +1570,7 @@
     {
      "depart": "2027-02-06",
      "return": "2027-02-16",
-     "price": 46687,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1580,7 +1580,7 @@
     {
      "depart": "2027-02-13",
      "return": "2027-02-23",
-     "price": 46687,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1590,7 +1590,7 @@
     {
      "depart": "2027-02-20",
      "return": "2027-03-02",
-     "price": 49184,
+     "price": 49191,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1600,7 +1600,7 @@
     {
      "depart": "2027-02-27",
      "return": "2027-03-09",
-     "price": 49187,
+     "price": 49191,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1610,7 +1610,7 @@
     {
      "depart": "2027-03-06",
      "return": "2027-03-16",
-     "price": 46687,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1630,7 +1630,7 @@
     {
      "depart": "2027-03-20",
      "return": "2027-03-30",
-     "price": 52255,
+     "price": 49191,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1640,7 +1640,7 @@
     {
      "depart": "2027-03-27",
      "return": "2027-04-06",
-     "price": 59187,
+     "price": 59191,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1660,7 +1660,7 @@
     {
      "depart": "2027-04-10",
      "return": "2027-04-20",
-     "price": 46684,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1670,7 +1670,7 @@
     {
      "depart": "2027-04-17",
      "return": "2027-04-27",
-     "price": 46684,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1680,7 +1680,7 @@
     {
      "depart": "2027-04-24",
      "return": "2027-05-04",
-     "price": 46684,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1710,7 +1710,7 @@
     {
      "depart": "2027-05-15",
      "return": "2027-05-25",
-     "price": 49208,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1740,7 +1740,7 @@
     {
      "depart": "2027-06-05",
      "return": "2027-06-15",
-     "price": 46677,
+     "price": 46691,
      "airport": "ORD",
      "code": "BR",
      "airlines": "長榮航空",

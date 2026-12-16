@@ -1147,7 +1147,7 @@
     {
      "depart": "2027-01-02",
      "return": "2027-01-12",
-     "price": 46122,
+     "price": 44442,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1157,7 +1157,7 @@
     {
      "depart": "2027-01-09",
      "return": "2027-01-19",
-     "price": 39162,
+     "price": 40122,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1167,7 +1167,7 @@
     {
      "depart": "2027-01-16",
      "return": "2027-01-26",
-     "price": 40122,
+     "price": 43002,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1177,7 +1177,7 @@
     {
      "depart": "2027-01-23",
      "return": "2027-02-02",
-     "price": 44447,
+     "price": 44442,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1197,7 +1197,7 @@
     {
      "depart": "2027-02-06",
      "return": "2027-02-16",
-     "price": 54681,
+     "price": 54676,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1207,7 +1207,7 @@
     {
      "depart": "2027-02-13",
      "return": "2027-02-23",
-     "price": 35299,
+     "price": 35294,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1237,7 +1237,7 @@
     {
      "depart": "2027-03-06",
      "return": "2027-03-16",
-     "price": 48315,
+     "price": 48310,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1257,7 +1257,7 @@
     {
      "depart": "2027-03-20",
      "return": "2027-03-30",
-     "price": 40127,
+     "price": 39162,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1267,7 +1267,7 @@
     {
      "depart": "2027-03-27",
      "return": "2027-04-06",
-     "price": 43995,
+     "price": 39162,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1277,7 +1277,7 @@
     {
      "depart": "2027-04-03",
      "return": "2027-04-13",
-     "price": 43007,
+     "price": 43002,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1297,7 +1297,7 @@
     {
      "depart": "2027-04-17",
      "return": "2027-04-27",
-     "price": 57195,
+     "price": 53322,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1347,7 +1347,7 @@
     {
      "depart": "2027-05-22",
      "return": "2027-06-01",
-     "price": 39167,
+     "price": 39162,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1357,7 +1357,7 @@
     {
      "depart": "2027-05-29",
      "return": "2027-06-08",
-     "price": 39167,
+     "price": 35294,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1367,7 +1367,7 @@
     {
      "depart": "2027-06-05",
      "return": "2027-06-15",
-     "price": 39167,
+     "price": 35294,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1377,7 +1377,7 @@
     {
      "depart": "2027-06-12",
      "return": "2027-06-22",
-     "price": 35299,
+     "price": 35294,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1420,7 +1420,7 @@
     {
      "depart": "2027-01-02",
      "return": "2027-01-12",
-     "price": 46122,
+     "price": 44442,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1430,7 +1430,7 @@
     {
      "depart": "2027-01-09",
      "return": "2027-01-19",
-     "price": 39162,
+     "price": 40122,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1440,7 +1440,7 @@
     {
      "depart": "2027-01-16",
      "return": "2027-01-26",
-     "price": 40122,
+     "price": 43002,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1450,7 +1450,7 @@
     {
      "depart": "2027-01-23",
      "return": "2027-02-02",
-     "price": 44447,
+     "price": 44442,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1470,7 +1470,7 @@
     {
      "depart": "2027-02-06",
      "return": "2027-02-16",
-     "price": 54681,
+     "price": 54676,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1480,7 +1480,7 @@
     {
      "depart": "2027-02-13",
      "return": "2027-02-23",
-     "price": 35299,
+     "price": 35294,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1510,7 +1510,7 @@
     {
      "depart": "2027-03-06",
      "return": "2027-03-16",
-     "price": 48315,
+     "price": 48310,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1530,7 +1530,7 @@
     {
      "depart": "2027-03-20",
      "return": "2027-03-30",
-     "price": 40127,
+     "price": 39162,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1540,7 +1540,7 @@
     {
      "depart": "2027-03-27",
      "return": "2027-04-06",
-     "price": 43995,
+     "price": 39162,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1550,7 +1550,7 @@
     {
      "depart": "2027-04-03",
      "return": "2027-04-13",
-     "price": 43007,
+     "price": 43002,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1570,7 +1570,7 @@
     {
      "depart": "2027-04-17",
      "return": "2027-04-27",
-     "price": 57195,
+     "price": 53322,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1620,7 +1620,7 @@
     {
      "depart": "2027-05-22",
      "return": "2027-06-01",
-     "price": 39167,
+     "price": 39162,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1630,7 +1630,7 @@
     {
      "depart": "2027-05-29",
      "return": "2027-06-08",
-     "price": 39167,
+     "price": 35294,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1640,7 +1640,7 @@
     {
      "depart": "2027-06-05",
      "return": "2027-06-15",
-     "price": 39167,
+     "price": 35294,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1650,7 +1650,7 @@
     {
      "depart": "2027-06-12",
      "return": "2027-06-22",
-     "price": 35299,
+     "price": 35294,
      "airport": "CDG",
      "code": "BR",
      "airlines": "長榮航空",

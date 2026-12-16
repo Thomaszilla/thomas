@@ -554,7 +554,7 @@
     {
      "depart": "2027-01-02",
      "return": "2027-01-12",
-     "price": 41701,
+     "price": 46719,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -594,7 +594,7 @@
     {
      "depart": "2027-01-30",
      "return": "2027-02-09",
-     "price": 50043,
+     "price": 51579,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -614,7 +614,7 @@
     {
      "depart": "2027-02-13",
      "return": "2027-02-23",
-     "price": 35961,
+     "price": 35943,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -644,7 +644,7 @@
     {
      "depart": "2027-03-06",
      "return": "2027-03-16",
-     "price": 36859,
+     "price": 36841,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -654,7 +654,7 @@
     {
      "depart": "2027-03-13",
      "return": "2027-03-23",
-     "price": 37651,
+     "price": 37633,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -664,7 +664,7 @@
     {
      "depart": "2027-03-20",
      "return": "2027-03-30",
-     "price": 36859,
+     "price": 36841,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -704,7 +704,7 @@
     {
      "depart": "2027-04-17",
      "return": "2027-04-27",
-     "price": 37007,
+     "price": 36989,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -714,7 +714,7 @@
     {
      "depart": "2027-04-24",
      "return": "2027-05-04",
-     "price": 37007,
+     "price": 36989,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -754,7 +754,7 @@
     {
      "depart": "2027-05-22",
      "return": "2027-06-01",
-     "price": 37007,
+     "price": 36989,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -784,7 +784,7 @@
     {
      "depart": "2027-06-12",
      "return": "2027-06-22",
-     "price": 37007,
+     "price": 36989,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -827,7 +827,7 @@
     {
      "depart": "2027-01-02",
      "return": "2027-01-12",
-     "price": 41701,
+     "price": 46719,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -867,7 +867,7 @@
     {
      "depart": "2027-01-30",
      "return": "2027-02-09",
-     "price": 50043,
+     "price": 51579,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -887,7 +887,7 @@
     {
      "depart": "2027-02-13",
      "return": "2027-02-23",
-     "price": 35961,
+     "price": 35943,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -917,7 +917,7 @@
     {
      "depart": "2027-03-06",
      "return": "2027-03-16",
-     "price": 36859,
+     "price": 36841,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -927,7 +927,7 @@
     {
      "depart": "2027-03-13",
      "return": "2027-03-23",
-     "price": 37651,
+     "price": 37633,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -937,7 +937,7 @@
     {
      "depart": "2027-03-20",
      "return": "2027-03-30",
-     "price": 36859,
+     "price": 36841,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -977,7 +977,7 @@
     {
      "depart": "2027-04-17",
      "return": "2027-04-27",
-     "price": 37007,
+     "price": 36989,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -987,7 +987,7 @@
     {
      "depart": "2027-04-24",
      "return": "2027-05-04",
-     "price": 37007,
+     "price": 36989,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -1027,7 +1027,7 @@
     {
      "depart": "2027-05-22",
      "return": "2027-06-01",
-     "price": 37007,
+     "price": 36989,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",
@@ -1057,7 +1057,7 @@
     {
      "depart": "2027-06-12",
      "return": "2027-06-22",
-     "price": 37007,
+     "price": 36989,
      "airport": "LHR",
      "code": "CI",
      "airlines": "中華航空",

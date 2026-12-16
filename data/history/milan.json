@@ -759,7 +759,7 @@
     {
      "depart": "2027-02-27",
      "return": "2027-03-09",
-     "price": 37441,
+     "price": 37442,
      "airport": "MXP",
      "code": "BR",
      "airlines": "長榮航空",
@@ -769,7 +769,7 @@
     {
      "depart": "2027-03-06",
      "return": "2027-03-16",
-     "price": 42241,
+     "price": 42242,
      "airport": "MXP",
      "code": "BR",
      "airlines": "長榮航空",
@@ -779,7 +779,7 @@
     {
      "depart": "2027-03-13",
      "return": "2027-03-23",
-     "price": 44401,
+     "price": 44402,
      "airport": "MXP",
      "code": "BR",
      "airlines": "長榮航空",
@@ -799,7 +799,7 @@
     {
      "depart": "2027-03-27",
      "return": "2027-04-06",
-     "price": 48241,
+     "price": 47475,
      "airport": "MXP",
      "code": "BR",
      "airlines": "長榮航空",
@@ -819,7 +819,7 @@
     {
      "depart": "2027-04-10",
      "return": "2027-04-20",
-     "price": 35088,
+     "price": 35089,
      "airport": "MXP",
      "code": "BR",
      "airlines": "長榮航空",
@@ -932,7 +932,7 @@
     {
      "depart": "2027-02-27",
      "return": "2027-03-09",
-     "price": 37441,
+     "price": 37442,
      "airport": "MXP",
      "code": "BR",
      "airlines": "長榮航空",
@@ -942,7 +942,7 @@
     {
      "depart": "2027-03-06",
      "return": "2027-03-16",
-     "price": 42241,
+     "price": 42242,
      "airport": "MXP",
      "code": "BR",
      "airlines": "長榮航空",
@@ -952,7 +952,7 @@
     {
      "depart": "2027-03-13",
      "return": "2027-03-23",
-     "price": 44401,
+     "price": 44402,
      "airport": "MXP",
      "code": "BR",
      "airlines": "長榮航空",
@@ -972,7 +972,7 @@
     {
      "depart": "2027-03-27",
      "return": "2027-04-06",
-     "price": 48241,
+     "price": 47475,
      "airport": "MXP",
      "code": "BR",
      "airlines": "長榮航空",
@@ -992,7 +992,7 @@
     {
      "depart": "2027-04-10",
      "return": "2027-04-20",
-     "price": 35088,
+     "price": 35089,
      "airport": "MXP",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1000,9 +1000,9 @@
      "source": "google"
     }
    ],
-   "queries_ok": 21,
-   "queries_err": 5,
-   "queries_empty": 5
+   "queries_ok": 23,
+   "queries_err": 3,
+   "queries_empty": 7
   }
  },
  "id": "milan",

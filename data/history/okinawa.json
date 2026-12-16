@@ -1293,15 +1293,15 @@
   "2026-12-16": {
    "status": "ok",
    "source": "google",
-   "min": 5056,
+   "min": 5053,
    "best": {
-    "depart": "2027-01-02",
-    "return": "2027-01-07",
-    "price": 5056,
+    "depart": "2027-01-16",
+    "return": "2027-01-21",
+    "price": 5053,
     "airport": "OKA",
     "code": "MM",
     "airlines": "樂桃航空",
-    "flight": "MM926",
+    "flight": "MM930",
     "source": "google"
    },
    "samples": [
@@ -1318,11 +1318,11 @@
     {
      "depart": "2027-01-02",
      "return": "2027-01-07",
-     "price": 5056,
+     "price": 5214,
      "airport": "OKA",
-     "code": "MM",
-     "airlines": "樂桃航空",
-     "flight": "MM926",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
      "source": "google"
     },
     {
@@ -1338,17 +1338,17 @@
     {
      "depart": "2027-01-16",
      "return": "2027-01-21",
-     "price": 5614,
+     "price": 5053,
      "airport": "OKA",
-     "code": "IT",
-     "airlines": "台灣虎航",
-     "flight": "IT232",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
      "source": "google"
     },
     {
      "depart": "2027-01-23",
      "return": "2027-01-28",
-     "price": 8880,
+     "price": 7414,
      "airport": "OKA",
      "code": "IT",
      "airlines": "台灣虎航",
@@ -1358,11 +1358,11 @@
     {
      "depart": "2027-01-30",
      "return": "2027-02-04",
-     "price": 8706,
+     "price": 7576,
      "airport": "OKA",
-     "code": "SL",
-     "airlines": "泰國獅航",
-     "flight": "SL382",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
      "source": "google"
     },
     {
@@ -1382,7 +1382,7 @@
      "airport": "OKA",
      "code": "MM",
      "airlines": "樂桃航空",
-     "flight": "MM922",
+     "flight": "MM926",
      "source": "google"
     },
     {
@@ -1398,11 +1398,11 @@
     {
      "depart": "2027-02-27",
      "return": "2027-03-04",
-     "price": 6590,
+     "price": 6514,
      "airport": "OKA",
-     "code": "MM",
-     "airlines": "樂桃航空",
-     "flight": "MM930",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
      "source": "google"
     },
     {
@@ -1448,7 +1448,7 @@
     {
      "depart": "2027-04-03",
      "return": "2027-04-08",
-     "price": 11880,
+     "price": 11877,
      "airport": "OKA",
      "code": "IT",
      "airlines": "台灣虎航",
@@ -1478,11 +1478,11 @@
     {
      "depart": "2027-04-24",
      "return": "2027-04-29",
-     "price": 6290,
+     "price": 6814,
      "airport": "OKA",
-     "code": "MM",
-     "airlines": "樂桃航空",
-     "flight": "MM930",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT232",
      "source": "google"
     },
     {
@@ -1566,15 +1566,15 @@
      "source": "google"
     }
    ],
-   "min_fsc": 8692,
+   "min_fsc": 8783,
    "best_fsc": {
-    "depart": "2027-01-02",
-    "return": "2027-01-07",
-    "price": 8692,
+    "depart": "2027-01-16",
+    "return": "2027-01-21",
+    "price": 8783,
     "airport": "OKA",
-    "code": "JX",
-    "airlines": "星宇航空",
-    "flight": "JX870",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI122",
     "source": "google"
    },
    "samples_fsc": [
@@ -1591,7 +1591,7 @@
     {
      "depart": "2027-01-02",
      "return": "2027-01-07",
-     "price": 8692,
+     "price": 10180,
      "airport": "OKA",
      "code": "JX",
      "airlines": "星宇航空",
@@ -1611,27 +1611,27 @@
     {
      "depart": "2027-01-16",
      "return": "2027-01-21",
-     "price": 11071,
+     "price": 8783,
      "airport": "OKA",
-     "code": "BR",
-     "airlines": "長榮航空",
-     "flight": "BR186",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI122",
      "source": "google"
     },
     {
      "depart": "2027-01-23",
      "return": "2027-01-28",
-     "price": 20850,
+     "price": 20304,
      "airport": "OKA",
-     "code": "JX",
-     "airlines": "星宇航空",
-     "flight": "JX870",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI122",
      "source": "google"
     },
     {
      "depart": "2027-01-30",
      "return": "2027-02-04",
-     "price": 16369,
+     "price": 15854,
      "airport": "OKA",
      "code": "BR",
      "airlines": "長榮航空",
@@ -1721,11 +1721,11 @@
     {
      "depart": "2027-04-03",
      "return": "2027-04-08",
-     "price": 16458,
+     "price": 16903,
      "airport": "OKA",
-     "code": "CI",
-     "airlines": "中華航空",
-     "flight": "CI122",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR186",
      "source": "google"
     },
     {

@@ -1307,11 +1307,11 @@
     {
      "depart": "2027-01-16",
      "return": "2027-01-21",
-     "price": 11299,
+     "price": 11506,
      "airport": "SZX",
-     "code": "CZ",
-     "airlines": "中國南方航空",
-     "flight": "CZ3088",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
      "source": "google"
     },
     {
@@ -1387,16 +1387,6 @@
     {
      "depart": "2027-03-13",
      "return": "2027-03-18",
-     "price": 11506,
-     "airport": "SZX",
-     "code": "ZH",
-     "airlines": "深圳航空",
-     "flight": "ZH9074",
-     "source": "google"
-    },
-    {
-     "depart": "2027-03-20",
-     "return": "2027-03-25",
      "price": 11506,
      "airport": "SZX",
      "code": "ZH",
@@ -1517,7 +1507,7 @@
     {
      "depart": "2027-06-12",
      "return": "2027-06-17",
-     "price": 16746,
+     "price": 17746,
      "airport": "SZX",
      "code": "CZ",
      "airlines": "中國南方航空",
@@ -1540,7 +1530,7 @@
    "samples_fsc": [],
    "queries_ok": 26,
    "queries_err": 0,
-   "queries_empty": 0
+   "queries_empty": 1
   }
  },
  "id": "shenzhen",

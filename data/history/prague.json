@@ -104,9 +104,9 @@
      "source": "google"
     }
    ],
-   "queries_ok": 17,
-   "queries_err": 9,
-   "queries_empty": 16
+   "queries_ok": 11,
+   "queries_err": 15,
+   "queries_empty": 10
   }
  },
  "id": "prague",

@@ -1387,11 +1387,11 @@
     {
      "depart": "2027-01-02",
      "return": "2027-01-12",
-     "price": 77036,
+     "price": 65808,
      "airport": "SEA",
-     "code": "CI",
-     "airlines": "中華航空",
-     "flight": "CI22",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
      "source": "google"
     },
     {
@@ -1417,11 +1417,11 @@
     {
      "depart": "2027-01-23",
      "return": "2027-02-02",
-     "price": 25769,
+     "price": 27095,
      "airport": "SEA",
-     "code": "JX",
-     "airlines": "星宇航空",
-     "flight": "JX32",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI22",
      "source": "google"
     },
     {
@@ -1477,7 +1477,7 @@
     {
      "depart": "2027-03-06",
      "return": "2027-03-16",
-     "price": 25845,
+     "price": 23599,
      "airport": "SEA",
      "code": "DL",
      "airlines": "達美航空",
@@ -1487,7 +1487,7 @@
     {
      "depart": "2027-03-13",
      "return": "2027-03-23",
-     "price": 24971,
+     "price": 23599,
      "airport": "SEA",
      "code": "DL",
      "airlines": "達美航空",
@@ -1507,11 +1507,11 @@
     {
      "depart": "2027-03-27",
      "return": "2027-04-06",
-     "price": 28547,
+     "price": 23599,
      "airport": "SEA",
-     "code": "CI",
-     "airlines": "中華航空",
-     "flight": "CI22",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
      "source": "google"
     },
     {
@@ -1537,17 +1537,17 @@
     {
      "depart": "2027-04-17",
      "return": "2027-04-27",
-     "price": 27827,
+     "price": 27571,
      "airport": "SEA",
-     "code": "BR",
-     "airlines": "長榮航空",
-     "flight": "BR24",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
      "source": "google"
     },
     {
      "depart": "2027-04-24",
      "return": "2027-05-04",
-     "price": 24967,
+     "price": 24971,
      "airport": "SEA",
      "code": "DL",
      "airlines": "達美航空",
@@ -1577,7 +1577,7 @@
     {
      "depart": "2027-05-15",
      "return": "2027-05-25",
-     "price": 25845,
+     "price": 24971,
      "airport": "SEA",
      "code": "DL",
      "airlines": "達美航空",
@@ -1587,7 +1587,7 @@
     {
      "depart": "2027-05-22",
      "return": "2027-06-01",
-     "price": 25845,
+     "price": 25849,
      "airport": "SEA",
      "code": "DL",
      "airlines": "達美航空",
@@ -1597,7 +1597,7 @@
     {
      "depart": "2027-05-29",
      "return": "2027-06-08",
-     "price": 25845,
+     "price": 25849,
      "airport": "SEA",
      "code": "DL",
      "airlines": "達美航空",
@@ -1607,7 +1607,7 @@
     {
      "depart": "2027-06-05",
      "return": "2027-06-15",
-     "price": 27091,
+     "price": 27095,
      "airport": "SEA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1617,7 +1617,7 @@
     {
      "depart": "2027-06-12",
      "return": "2027-06-22",
-     "price": 27091,
+     "price": 27095,
      "airport": "SEA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1627,7 +1627,7 @@
     {
      "depart": "2027-06-19",
      "return": "2027-06-29",
-     "price": 25845,
+     "price": 25849,
      "airport": "SEA",
      "code": "DL",
      "airlines": "達美航空",
@@ -1635,11 +1635,11 @@
      "source": "google"
     }
    ],
-   "min_fsc": 25765,
+   "min_fsc": 25769,
    "best_fsc": {
     "depart": "2027-02-06",
     "return": "2027-02-16",
-    "price": 25765,
+    "price": 25769,
     "airport": "SEA",
     "code": "JX",
     "airlines": "星宇航空",
@@ -1660,17 +1660,17 @@
     {
      "depart": "2027-01-02",
      "return": "2027-01-12",
-     "price": 77036,
+     "price": 77577,
      "airport": "SEA",
-     "code": "CI",
-     "airlines": "中華航空",
-     "flight": "CI22",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
      "source": "google"
     },
     {
      "depart": "2027-01-09",
      "return": "2027-01-19",
-     "price": 46792,
+     "price": 45692,
      "airport": "SEA",
      "code": "JX",
      "airlines": "星宇航空",
@@ -1690,11 +1690,11 @@
     {
      "depart": "2027-01-23",
      "return": "2027-02-02",
-     "price": 25769,
+     "price": 27095,
      "airport": "SEA",
-     "code": "JX",
-     "airlines": "星宇航空",
-     "flight": "JX32",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI22",
      "source": "google"
     },
     {
@@ -1710,7 +1710,7 @@
     {
      "depart": "2027-02-06",
      "return": "2027-02-16",
-     "price": 25765,
+     "price": 25769,
      "airport": "SEA",
      "code": "JX",
      "airlines": "星宇航空",
@@ -1750,7 +1750,7 @@
     {
      "depart": "2027-03-06",
      "return": "2027-03-16",
-     "price": 27091,
+     "price": 27095,
      "airport": "SEA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1770,7 +1770,7 @@
     {
      "depart": "2027-03-20",
      "return": "2027-03-30",
-     "price": 27091,
+     "price": 27095,
      "airport": "SEA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1794,7 +1794,7 @@
      "airport": "SEA",
      "code": "BR",
      "airlines": "長榮航空",
-     "flight": "BR24",
+     "flight": "BR26",
      "source": "google"
     },
     {
@@ -1820,7 +1820,7 @@
     {
      "depart": "2027-04-24",
      "return": "2027-05-04",
-     "price": 27091,
+     "price": 27095,
      "airport": "SEA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1850,7 +1850,7 @@
     {
      "depart": "2027-05-15",
      "return": "2027-05-25",
-     "price": 27091,
+     "price": 27095,
      "airport": "SEA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1860,7 +1860,7 @@
     {
      "depart": "2027-05-22",
      "return": "2027-06-01",
-     "price": 27091,
+     "price": 27095,
      "airport": "SEA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1870,7 +1870,7 @@
     {
      "depart": "2027-05-29",
      "return": "2027-06-08",
-     "price": 27091,
+     "price": 27095,
      "airport": "SEA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1880,7 +1880,7 @@
     {
      "depart": "2027-06-05",
      "return": "2027-06-15",
-     "price": 27091,
+     "price": 27095,
      "airport": "SEA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1890,7 +1890,7 @@
     {
      "depart": "2027-06-12",
      "return": "2027-06-22",
-     "price": 27091,
+     "price": 27095,
      "airport": "SEA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1900,7 +1900,7 @@
     {
      "depart": "2027-06-19",
      "return": "2027-06-29",
-     "price": 40819,
+     "price": 40823,
      "airport": "SEA",
      "code": "JX",
      "airlines": "星宇航空",

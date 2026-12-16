@@ -45,9 +45,9 @@
    "min_fsc": null,
    "best_fsc": null,
    "samples_fsc": [],
-   "queries_ok": 25,
-   "queries_err": 1,
-   "queries_empty": 25
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 26
   }
  },
  "id": "boston",

@@ -1284,8 +1284,8 @@
    "source": "google",
    "min": 10013,
    "best": {
-    "depart": "2027-01-16",
-    "return": "2027-01-21",
+    "depart": "2027-01-02",
+    "return": "2027-01-07",
     "price": 10013,
     "airport": "CAN",
     "code": "HU",
@@ -1294,6 +1294,26 @@
     "source": "google"
    },
    "samples": [
+    {
+     "depart": "2026-12-26",
+     "return": "2026-12-31",
+     "price": 12428,
+     "airport": "CAN",
+     "code": "HU",
+     "airlines": "海南航空",
+     "flight": "HU7982",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-07",
+     "price": 10013,
+     "airport": "CAN",
+     "code": "HU",
+     "airlines": "海南航空",
+     "flight": "HU7982",
+     "source": "google"
+    },
     {
      "depart": "2027-01-09",
      "return": "2027-01-14",
@@ -1315,13 +1335,43 @@
      "source": "google"
     },
     {
-     "depart": "2027-02-13",
-     "return": "2027-02-18",
-     "price": 14483,
+     "depart": "2027-01-23",
+     "return": "2027-01-28",
+     "price": 12063,
      "airport": "CAN",
      "code": "HU",
      "airlines": "海南航空",
      "flight": "HU7982",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-30",
+     "return": "2027-02-04",
+     "price": 13026,
+     "airport": "CAN",
+     "code": "CZ",
+     "airlines": "中國南方航空",
+     "flight": "CZ3098",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-06",
+     "return": "2027-02-11",
+     "price": 16213,
+     "airport": "CAN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI521",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-13",
+     "return": "2027-02-18",
+     "price": 14187,
+     "airport": "CAN",
+     "code": "CZ",
+     "airlines": "中國南方航空",
+     "flight": "CZ3098",
      "source": "google"
     },
     {
@@ -1497,7 +1547,7 @@
     {
      "depart": "2027-06-19",
      "return": "2027-06-24",
-     "price": 11830,
+     "price": 11832,
      "airport": "CAN",
      "code": "CI",
      "airlines": "中華航空",
@@ -1518,6 +1568,26 @@
    },
    "samples_fsc": [
     {
+     "depart": "2026-12-26",
+     "return": "2026-12-31",
+     "price": 13896,
+     "airport": "CAN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI521",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-07",
+     "price": 11832,
+     "airport": "CAN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI521",
+     "source": "google"
+    },
+    {
      "depart": "2027-01-09",
      "return": "2027-01-14",
      "price": 11832,
@@ -1531,6 +1601,36 @@
      "depart": "2027-01-16",
      "return": "2027-01-21",
      "price": 13128,
+     "airport": "CAN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI521",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-23",
+     "return": "2027-01-28",
+     "price": 14116,
+     "airport": "CAN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI521",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-30",
+     "return": "2027-02-04",
+     "price": 17144,
+     "airport": "CAN",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI521",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-06",
+     "return": "2027-02-11",
+     "price": 16213,
      "airport": "CAN",
      "code": "CI",
      "airlines": "中華航空",
@@ -1560,7 +1660,7 @@
     {
      "depart": "2027-02-27",
      "return": "2027-03-04",
-     "price": 12536,
+     "price": 12184,
      "airport": "CAN",
      "code": "CI",
      "airlines": "中華航空",
@@ -1720,7 +1820,7 @@
     {
      "depart": "2027-06-19",
      "return": "2027-06-24",
-     "price": 11830,
+     "price": 11832,
      "airport": "CAN",
      "code": "CI",
      "airlines": "中華航空",
@@ -1730,7 +1830,7 @@
    ],
    "queries_ok": 26,
    "queries_err": 0,
-   "queries_empty": 5
+   "queries_empty": 0
   }
  },
  "id": "guangzhou",

@@ -440,17 +440,7 @@
     {
      "depart": "2027-01-09",
      "return": "2027-01-14",
-     "price": 7925,
-     "airport": "TAE",
-     "code": "TW",
-     "airlines": "泰赫航空",
-     "flight": "TW664",
-     "source": "google"
-    },
-    {
-     "depart": "2027-01-30",
-     "return": "2027-02-04",
-     "price": 13325,
+     "price": 8125,
      "airport": "TAE",
      "code": "TW",
      "airlines": "泰赫航空",
@@ -460,7 +450,7 @@
     {
      "depart": "2027-02-06",
      "return": "2027-02-11",
-     "price": 19437,
+     "price": 19342,
      "airport": "TAE",
      "code": "TW",
      "airlines": "泰赫航空",
@@ -471,6 +461,16 @@
      "depart": "2027-02-13",
      "return": "2027-02-18",
      "price": 6725,
+     "airport": "TAE",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-20",
+     "return": "2027-02-25",
+     "price": 15431,
      "airport": "TAE",
      "code": "TW",
      "airlines": "泰赫航空",
@@ -528,29 +528,9 @@
      "source": "google"
     },
     {
-     "depart": "2027-04-24",
-     "return": "2027-04-29",
-     "price": 12825,
-     "airport": "TAE",
-     "code": "TW",
-     "airlines": "泰赫航空",
-     "flight": "TW664",
-     "source": "google"
-    },
-    {
      "depart": "2027-05-01",
      "return": "2027-05-06",
      "price": 12325,
-     "airport": "TAE",
-     "code": "TW",
-     "airlines": "泰赫航空",
-     "flight": "TW664",
-     "source": "google"
-    },
-    {
-     "depart": "2027-05-08",
-     "return": "2027-05-13",
-     "price": 7125,
      "airport": "TAE",
      "code": "TW",
      "airlines": "泰赫航空",
@@ -588,16 +568,6 @@
      "source": "google"
     },
     {
-     "depart": "2027-06-05",
-     "return": "2027-06-10",
-     "price": 11225,
-     "airport": "TAE",
-     "code": "TW",
-     "airlines": "泰赫航空",
-     "flight": "TW664",
-     "source": "google"
-    },
-    {
      "depart": "2027-06-12",
      "return": "2027-06-17",
      "price": 6625,
@@ -621,9 +591,9 @@
    "min_fsc": null,
    "best_fsc": null,
    "samples_fsc": [],
-   "queries_ok": 25,
-   "queries_err": 1,
-   "queries_empty": 5
+   "queries_ok": 23,
+   "queries_err": 3,
+   "queries_empty": 6
   }
  },
  "id": "daegu",

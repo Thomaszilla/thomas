@@ -1180,7 +1180,7 @@
     {
      "depart": "2027-01-02",
      "return": "2027-01-12",
-     "price": 34695,
+     "price": 34662,
      "airport": "FRA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1300,7 +1300,7 @@
     {
      "depart": "2027-03-27",
      "return": "2027-04-06",
-     "price": 36110,
+     "price": 36103,
      "airport": "FRA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1310,7 +1310,7 @@
     {
      "depart": "2027-04-03",
      "return": "2027-04-13",
-     "price": 39910,
+     "price": 41391,
      "airport": "FRA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1423,7 +1423,7 @@
     {
      "depart": "2027-01-02",
      "return": "2027-01-12",
-     "price": 34695,
+     "price": 34662,
      "airport": "FRA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1543,7 +1543,7 @@
     {
      "depart": "2027-03-27",
      "return": "2027-04-06",
-     "price": 36110,
+     "price": 36103,
      "airport": "FRA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1553,7 +1553,7 @@
     {
      "depart": "2027-04-03",
      "return": "2027-04-13",
-     "price": 39910,
+     "price": 41391,
      "airport": "FRA",
      "code": "CI",
      "airlines": "中華航空",
@@ -1641,9 +1641,9 @@
      "source": "google"
     }
    ],
-   "queries_ok": 26,
-   "queries_err": 0,
-   "queries_empty": 3
+   "queries_ok": 24,
+   "queries_err": 2,
+   "queries_empty": 1
   }
  },
  "id": "frankfurt",
