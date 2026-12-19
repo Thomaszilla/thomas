@@ -1593,13 +1593,517 @@
    "queries_empty": 1
   },
   "2026-12-19": {
-   "status": "throttled",
-   "min": null,
-   "best": null,
-   "samples": [],
-   "queries_ok": 6,
+   "status": "ok",
+   "source": "google",
+   "min": 27515,
+   "best": {
+    "depart": "2027-04-09",
+    "return": "2027-04-19",
+    "price": 27515,
+    "airport": "SYD",
+    "code": "JX",
+    "airlines": "星宇航空",
+    "flight": "JX183",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-01",
+     "return": "2027-01-11",
+     "price": 39758,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-08",
+     "return": "2027-01-18",
+     "price": 41846,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-22",
+     "return": "2027-02-01",
+     "price": 53943,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-29",
+     "return": "2027-02-08",
+     "price": 53943,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-05",
+     "return": "2027-02-15",
+     "price": 55600,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-12",
+     "return": "2027-02-22",
+     "price": 35775,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-19",
+     "return": "2027-03-01",
+     "price": 29691,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-26",
+     "return": "2027-03-08",
+     "price": 29691,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-05",
+     "return": "2027-03-15",
+     "price": 29691,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-19",
+     "return": "2027-03-29",
+     "price": 29691,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-26",
+     "return": "2027-04-05",
+     "price": 29013,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-02",
+     "return": "2027-04-12",
+     "price": 37802,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-09",
+     "return": "2027-04-19",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-16",
+     "return": "2027-04-26",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-23",
+     "return": "2027-05-03",
+     "price": 31929,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-30",
+     "return": "2027-05-10",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-07",
+     "return": "2027-05-17",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-14",
+     "return": "2027-05-24",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-21",
+     "return": "2027-05-31",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-28",
+     "return": "2027-06-07",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-04",
+     "return": "2027-06-14",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-11",
+     "return": "2027-06-21",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-18",
+     "return": "2027-06-28",
+     "price": 34400,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-25",
+     "return": "2027-07-05",
+     "price": 35505,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 27515,
+   "best_fsc": {
+    "depart": "2027-04-09",
+    "return": "2027-04-19",
+    "price": 27515,
+    "airport": "SYD",
+    "code": "JX",
+    "airlines": "星宇航空",
+    "flight": "JX183",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-01",
+     "return": "2027-01-11",
+     "price": 39758,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-08",
+     "return": "2027-01-18",
+     "price": 41846,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-22",
+     "return": "2027-02-01",
+     "price": 53943,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-29",
+     "return": "2027-02-08",
+     "price": 53943,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-05",
+     "return": "2027-02-15",
+     "price": 55600,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-12",
+     "return": "2027-02-22",
+     "price": 35775,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-19",
+     "return": "2027-03-01",
+     "price": 29691,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-26",
+     "return": "2027-03-08",
+     "price": 29691,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-05",
+     "return": "2027-03-15",
+     "price": 29691,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-19",
+     "return": "2027-03-29",
+     "price": 29691,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-26",
+     "return": "2027-04-05",
+     "price": 29013,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-02",
+     "return": "2027-04-12",
+     "price": 37802,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-09",
+     "return": "2027-04-19",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-16",
+     "return": "2027-04-26",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-23",
+     "return": "2027-05-03",
+     "price": 31929,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-30",
+     "return": "2027-05-10",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-07",
+     "return": "2027-05-17",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-14",
+     "return": "2027-05-24",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-21",
+     "return": "2027-05-31",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-28",
+     "return": "2027-06-07",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-04",
+     "return": "2027-06-14",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-11",
+     "return": "2027-06-21",
+     "price": 27515,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-18",
+     "return": "2027-06-28",
+     "price": 34400,
+     "airport": "SYD",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX183",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-25",
+     "return": "2027-07-05",
+     "price": 35505,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
    "queries_err": 0,
-   "queries_empty": 6
+   "queries_empty": 2
   }
  },
  "id": "sydney",

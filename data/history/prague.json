@@ -113,9 +113,9 @@
    "min": null,
    "best": null,
    "samples": [],
-   "queries_ok": 6,
-   "queries_err": 0,
-   "queries_empty": 6
+   "queries_ok": 5,
+   "queries_err": 1,
+   "queries_empty": 5
   }
  },
  "id": "prague",
