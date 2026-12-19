@@ -762,6 +762,259 @@
    "queries_ok": 6,
    "queries_err": 0,
    "queries_empty": 6
+  },
+  "2026-12-19": {
+   "status": "ok",
+   "source": "google",
+   "min": 35564,
+   "best": {
+    "depart": "2027-02-19",
+    "return": "2027-03-01",
+    "price": 35564,
+    "airport": "VIE",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR65",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-22",
+     "return": "2027-02-01",
+     "price": 50576,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-29",
+     "return": "2027-02-08",
+     "price": 56464,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-05",
+     "return": "2027-02-15",
+     "price": 57566,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-12",
+     "return": "2027-02-22",
+     "price": 39836,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-19",
+     "return": "2027-03-01",
+     "price": 35564,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-26",
+     "return": "2027-03-08",
+     "price": 40796,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-12",
+     "return": "2027-03-22",
+     "price": 48896,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-19",
+     "return": "2027-03-29",
+     "price": 40796,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-02",
+     "return": "2027-04-12",
+     "price": 55184,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-09",
+     "return": "2027-04-19",
+     "price": 40796,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-16",
+     "return": "2027-04-26",
+     "price": 39836,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 35564,
+   "best_fsc": {
+    "depart": "2027-02-19",
+    "return": "2027-03-01",
+    "price": 35564,
+    "airport": "VIE",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR65",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-22",
+     "return": "2027-02-01",
+     "price": 50576,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-29",
+     "return": "2027-02-08",
+     "price": 56464,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-05",
+     "return": "2027-02-15",
+     "price": 57566,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-12",
+     "return": "2027-02-22",
+     "price": 39836,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-19",
+     "return": "2027-03-01",
+     "price": 35564,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-26",
+     "return": "2027-03-08",
+     "price": 40796,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-12",
+     "return": "2027-03-22",
+     "price": 48896,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-19",
+     "return": "2027-03-29",
+     "price": 40796,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-02",
+     "return": "2027-04-12",
+     "price": 55184,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-09",
+     "return": "2027-04-19",
+     "price": 40796,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-16",
+     "return": "2027-04-26",
+     "price": 39836,
+     "airport": "VIE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR65",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 24,
+   "queries_err": 2,
+   "queries_empty": 13
   }
  },
  "id": "vienna",
