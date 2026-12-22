@@ -1904,6 +1904,399 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 9
+  },
+  "2026-12-22": {
+   "status": "ok",
+   "source": "google",
+   "min": 11184,
+   "best": {
+    "depart": "2027-01-14",
+    "return": "2027-01-19",
+    "price": 11184,
+    "airport": "SZX",
+    "code": "CZ",
+    "airlines": "中國南方航空",
+    "flight": "CZ3088",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-14",
+     "return": "2027-01-19",
+     "price": 11184,
+     "airport": "SZX",
+     "code": "CZ",
+     "airlines": "中國南方航空",
+     "flight": "CZ3088",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-21",
+     "return": "2027-01-26",
+     "price": 13250,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-28",
+     "return": "2027-02-02",
+     "price": 13850,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-04",
+     "return": "2027-02-09",
+     "price": 18655,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-11",
+     "return": "2027-02-16",
+     "price": 13850,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-18",
+     "return": "2027-02-23",
+     "price": 12400,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-25",
+     "return": "2027-03-02",
+     "price": 11750,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-18",
+     "return": "2027-03-23",
+     "price": 11505,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-01",
+     "return": "2027-04-06",
+     "price": 13619,
+     "airport": "SZX",
+     "code": "CZ",
+     "airlines": "中國南方航空",
+     "flight": "CZ3088",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-08",
+     "return": "2027-04-13",
+     "price": 19504,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-29",
+     "return": "2027-05-04",
+     "price": 12558,
+     "airport": "SZX",
+     "code": "CZ",
+     "airlines": "中國南方航空",
+     "flight": "CZ3088",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-06",
+     "return": "2027-05-11",
+     "price": 12558,
+     "airport": "SZX",
+     "code": "CZ",
+     "airlines": "中國南方航空",
+     "flight": "CZ3088",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-13",
+     "return": "2027-05-18",
+     "price": 14326,
+     "airport": "SZX",
+     "code": "CZ",
+     "airlines": "中國南方航空",
+     "flight": "CZ3088",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-20",
+     "return": "2027-05-25",
+     "price": 14326,
+     "airport": "SZX",
+     "code": "CZ",
+     "airlines": "中國南方航空",
+     "flight": "CZ3088",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-27",
+     "return": "2027-06-01",
+     "price": 12558,
+     "airport": "SZX",
+     "code": "CZ",
+     "airlines": "中國南方航空",
+     "flight": "CZ3088",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-03",
+     "return": "2027-06-08",
+     "price": 12558,
+     "airport": "SZX",
+     "code": "CZ",
+     "airlines": "中國南方航空",
+     "flight": "CZ3088",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-10",
+     "return": "2027-06-15",
+     "price": 14983,
+     "airport": "SZX",
+     "code": "CZ",
+     "airlines": "中國南方航空",
+     "flight": "CZ3088",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-17",
+     "return": "2027-06-22",
+     "price": 14275,
+     "airport": "SZX",
+     "code": "CZ",
+     "airlines": "中國南方航空",
+     "flight": "CZ3088",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-24",
+     "return": "2027-06-29",
+     "price": 13619,
+     "airport": "SZX",
+     "code": "CZ",
+     "airlines": "中國南方航空",
+     "flight": "CZ3088",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 19237,
+   "best_fsc": {
+    "depart": "2027-01-14",
+    "return": "2027-01-19",
+    "price": 19237,
+    "airport": "SZX",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI527",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-14",
+     "return": "2027-01-19",
+     "price": 19237,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-21",
+     "return": "2027-01-26",
+     "price": 23804,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-28",
+     "return": "2027-02-02",
+     "price": 23804,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-04",
+     "return": "2027-02-09",
+     "price": 26604,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-25",
+     "return": "2027-03-02",
+     "price": 19254,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-18",
+     "return": "2027-03-23",
+     "price": 19254,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-01",
+     "return": "2027-04-06",
+     "price": 19504,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-08",
+     "return": "2027-04-13",
+     "price": 19504,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-29",
+     "return": "2027-05-04",
+     "price": 19504,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-06",
+     "return": "2027-05-11",
+     "price": 19504,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-13",
+     "return": "2027-05-18",
+     "price": 19504,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-20",
+     "return": "2027-05-25",
+     "price": 19504,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-27",
+     "return": "2027-06-01",
+     "price": 19504,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-03",
+     "return": "2027-06-08",
+     "price": 19504,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-10",
+     "return": "2027-06-15",
+     "price": 19503,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-17",
+     "return": "2027-06-22",
+     "price": 19503,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-24",
+     "return": "2027-06-29",
+     "price": 19503,
+     "airport": "SZX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI527",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 7
   }
  },
  "id": "shenzhen",

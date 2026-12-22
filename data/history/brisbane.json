@@ -2244,6 +2244,339 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 8
+  },
+  "2026-12-22": {
+   "status": "ok",
+   "source": "google",
+   "min": 27237,
+   "best": {
+    "depart": "2027-06-17",
+    "return": "2027-06-27",
+    "price": 27237,
+    "airport": "BNE",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR325",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2026-12-31",
+     "return": "2027-01-10",
+     "price": 35907,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-11",
+     "return": "2027-02-21",
+     "price": 28473,
+     "airport": "BNE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-18",
+     "return": "2027-02-28",
+     "price": 29129,
+     "airport": "BNE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-25",
+     "return": "2027-03-07",
+     "price": 27307,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-11",
+     "return": "2027-03-21",
+     "price": 27307,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-18",
+     "return": "2027-03-28",
+     "price": 28759,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-25",
+     "return": "2027-04-04",
+     "price": 33400,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-01",
+     "return": "2027-04-11",
+     "price": 35034,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-15",
+     "return": "2027-04-25",
+     "price": 27416,
+     "airport": "BNE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-22",
+     "return": "2027-05-02",
+     "price": 32951,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-29",
+     "return": "2027-05-09",
+     "price": 28759,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-06",
+     "return": "2027-05-16",
+     "price": 27307,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-13",
+     "return": "2027-05-23",
+     "price": 30263,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-10",
+     "return": "2027-06-20",
+     "price": 28759,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-17",
+     "return": "2027-06-27",
+     "price": 27237,
+     "airport": "BNE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 27237,
+   "best_fsc": {
+    "depart": "2027-06-17",
+    "return": "2027-06-27",
+    "price": 27237,
+    "airport": "BNE",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR325",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2026-12-31",
+     "return": "2027-01-10",
+     "price": 35907,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-11",
+     "return": "2027-02-21",
+     "price": 28473,
+     "airport": "BNE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-18",
+     "return": "2027-02-28",
+     "price": 29129,
+     "airport": "BNE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-25",
+     "return": "2027-03-07",
+     "price": 27307,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-11",
+     "return": "2027-03-21",
+     "price": 27307,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-18",
+     "return": "2027-03-28",
+     "price": 28759,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-25",
+     "return": "2027-04-04",
+     "price": 33400,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-01",
+     "return": "2027-04-11",
+     "price": 35034,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-15",
+     "return": "2027-04-25",
+     "price": 27416,
+     "airport": "BNE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-22",
+     "return": "2027-05-02",
+     "price": 32951,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-29",
+     "return": "2027-05-09",
+     "price": 28759,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-06",
+     "return": "2027-05-16",
+     "price": 27307,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-13",
+     "return": "2027-05-23",
+     "price": 30263,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-10",
+     "return": "2027-06-20",
+     "price": 28759,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI53",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-17",
+     "return": "2027-06-27",
+     "price": 27237,
+     "airport": "BNE",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR325",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 11
   }
  },
  "id": "brisbane",
