@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T12:03+08:00",
+ "updated_at": "2026-12-25T16:20+08:00",
  "origin": "TPE",
  "currency": "TWD",
  "drop_pct": 0.1,
@@ -12775,30 +12775,30 @@
    "airports": [
     "PRG"
    ],
-   "status": "throttled",
+   "status": "ok",
    "source": "google",
    "ever_direct": true,
-   "stale_from": "2026-12-22",
+   "stale_from": null,
    "fsc_tracked": true,
-   "min": 32915,
+   "min": 33314,
    "best": {
-    "depart": "2027-01-07",
-    "return": "2027-01-17",
-    "price": 32915,
+    "depart": "2027-02-10",
+    "return": "2027-02-20",
+    "price": 33314,
     "airport": "PRG",
-    "code": "CI",
-    "airlines": "中華航空",
-    "flight": "CI67",
+    "code": "JX",
+    "airlines": "星宇航空",
+    "flight": "JX101",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PRG%20on%202027-01-07%20through%202027-01-17%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PRG%20on%202027-02-10%20through%202027-02-20%20nonstop"
    },
-   "prev": 42977,
-   "low30": 41629,
+   "prev": 32915,
+   "low30": 32915,
    "all_time_low": 32915,
    "dropped": false,
-   "baseline": 42303,
+   "baseline": 39174,
    "baseline_kind": "30 天平均",
-   "discount": 0.2219,
+   "discount": 0.1496,
    "history": [
     {
      "date": "2026-12-09",
@@ -12811,41 +12811,67 @@
     {
      "date": "2026-12-22",
      "min": 32915
+    },
+    {
+     "date": "2026-12-25",
+     "min": 33314
     }
    ],
    "samples": [
     {
-     "depart": "2027-01-07",
-     "return": "2027-01-17",
-     "price": 32915,
+     "depart": "2027-02-03",
+     "return": "2027-02-13",
+     "price": 71471,
      "airport": "PRG",
-     "code": "CI",
-     "airlines": "中華航空",
-     "flight": "CI67",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX101",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PRG%20on%202027-01-07%20through%202027-01-17%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PRG%20on%202027-02-03%20through%202027-02-13%20nonstop"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-20",
+     "price": 33314,
+     "airport": "PRG",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX101",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PRG%20on%202027-02-10%20through%202027-02-20%20nonstop"
+    },
+    {
+     "depart": "2027-03-31",
+     "return": "2027-04-10",
+     "price": 60871,
+     "airport": "PRG",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX101",
+     "source": "google",
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PRG%20on%202027-03-31%20through%202027-04-10%20nonstop"
     }
    ],
    "fsc": {
-    "min": 32915,
+    "min": 33314,
     "best": {
-     "depart": "2027-01-07",
-     "return": "2027-01-17",
-     "price": 32915,
+     "depart": "2027-02-10",
+     "return": "2027-02-20",
+     "price": 33314,
      "airport": "PRG",
-     "code": "CI",
-     "airlines": "中華航空",
-     "flight": "CI67",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX101",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PRG%20on%202027-01-07%20through%202027-01-17%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PRG%20on%202027-02-10%20through%202027-02-20%20nonstop"
     },
-    "prev": 42977,
-    "low30": 42977,
+    "prev": 32915,
+    "low30": 32915,
     "all_time_low": 32915,
     "dropped": false,
-    "baseline": null,
-    "baseline_kind": null,
-    "discount": null,
+    "baseline": 37946,
+    "baseline_kind": "30 天平均",
+    "discount": 0.1221,
     "history": [
      {
       "date": "2026-12-16",
@@ -12854,19 +12880,45 @@
      {
       "date": "2026-12-22",
       "min": 32915
+     },
+     {
+      "date": "2026-12-25",
+      "min": 33314
      }
     ],
     "samples": [
      {
-      "depart": "2027-01-07",
-      "return": "2027-01-17",
-      "price": 32915,
+      "depart": "2027-02-03",
+      "return": "2027-02-13",
+      "price": 71471,
       "airport": "PRG",
-      "code": "CI",
-      "airlines": "中華航空",
-      "flight": "CI67",
+      "code": "JX",
+      "airlines": "星宇航空",
+      "flight": "JX101",
       "source": "google",
-      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PRG%20on%202027-01-07%20through%202027-01-17%20nonstop"
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PRG%20on%202027-02-03%20through%202027-02-13%20nonstop"
+     },
+     {
+      "depart": "2027-02-10",
+      "return": "2027-02-20",
+      "price": 33314,
+      "airport": "PRG",
+      "code": "JX",
+      "airlines": "星宇航空",
+      "flight": "JX101",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PRG%20on%202027-02-10%20through%202027-02-20%20nonstop"
+     },
+     {
+      "depart": "2027-03-31",
+      "return": "2027-04-10",
+      "price": 60871,
+      "airport": "PRG",
+      "code": "JX",
+      "airlines": "星宇航空",
+      "flight": "JX101",
+      "source": "google",
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20PRG%20on%202027-03-31%20through%202027-04-10%20nonstop"
      }
     ]
    }

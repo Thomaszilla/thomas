@@ -171,13 +171,97 @@
    "queries_empty": 25
   },
   "2026-12-25": {
-   "status": "throttled",
-   "min": null,
-   "best": null,
-   "samples": [],
-   "queries_ok": 4,
-   "queries_err": 2,
-   "queries_empty": 4
+   "status": "ok",
+   "source": "google",
+   "min": 33314,
+   "best": {
+    "depart": "2027-02-10",
+    "return": "2027-02-20",
+    "price": 33314,
+    "airport": "PRG",
+    "code": "JX",
+    "airlines": "星宇航空",
+    "flight": "JX101",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-02-03",
+     "return": "2027-02-13",
+     "price": 71471,
+     "airport": "PRG",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX101",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-20",
+     "price": 33314,
+     "airport": "PRG",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX101",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-31",
+     "return": "2027-04-10",
+     "price": 60871,
+     "airport": "PRG",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX101",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 33314,
+   "best_fsc": {
+    "depart": "2027-02-10",
+    "return": "2027-02-20",
+    "price": 33314,
+    "airport": "PRG",
+    "code": "JX",
+    "airlines": "星宇航空",
+    "flight": "JX101",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-02-03",
+     "return": "2027-02-13",
+     "price": 71471,
+     "airport": "PRG",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX101",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-20",
+     "price": 33314,
+     "airport": "PRG",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX101",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-31",
+     "return": "2027-04-10",
+     "price": 60871,
+     "airport": "PRG",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX101",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 22,
+   "queries_err": 4,
+   "queries_empty": 19
   }
  },
  "id": "prague",
