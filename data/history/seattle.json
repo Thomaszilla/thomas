@@ -2697,6 +2697,519 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 16
+  },
+  "2026-12-25": {
+   "status": "ok",
+   "source": "google",
+   "min": 23603,
+   "best": {
+    "depart": "2027-01-27",
+    "return": "2027-02-06",
+    "price": 23603,
+    "airport": "SEA",
+    "code": "DL",
+    "airlines": "達美航空",
+    "flight": "DL68",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-06",
+     "return": "2027-01-16",
+     "price": 44477,
+     "airport": "SEA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-13",
+     "return": "2027-01-23",
+     "price": 24975,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-20",
+     "return": "2027-01-30",
+     "price": 26947,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-27",
+     "return": "2027-02-06",
+     "price": 23603,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-20",
+     "price": 23603,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-17",
+     "return": "2027-02-27",
+     "price": 23603,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-24",
+     "return": "2027-03-06",
+     "price": 23603,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-03",
+     "return": "2027-03-13",
+     "price": 23603,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-10",
+     "return": "2027-03-20",
+     "price": 23603,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-17",
+     "return": "2027-03-27",
+     "price": 23603,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-24",
+     "return": "2027-04-03",
+     "price": 23603,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-31",
+     "return": "2027-04-10",
+     "price": 23603,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-07",
+     "return": "2027-04-17",
+     "price": 23603,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-14",
+     "return": "2027-04-24",
+     "price": 23603,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-21",
+     "return": "2027-05-01",
+     "price": 23603,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-28",
+     "return": "2027-05-08",
+     "price": 25851,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-05",
+     "return": "2027-05-15",
+     "price": 25851,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-12",
+     "return": "2027-05-22",
+     "price": 25774,
+     "airport": "SEA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-19",
+     "return": "2027-05-29",
+     "price": 26992,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-26",
+     "return": "2027-06-05",
+     "price": 26992,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-02",
+     "return": "2027-06-12",
+     "price": 29195,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-09",
+     "return": "2027-06-19",
+     "price": 29195,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-23",
+     "return": "2027-07-03",
+     "price": 25851,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-30",
+     "return": "2027-07-10",
+     "price": 33975,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 25774,
+   "best_fsc": {
+    "depart": "2027-02-10",
+    "return": "2027-02-20",
+    "price": 25774,
+    "airport": "SEA",
+    "code": "JX",
+    "airlines": "星宇航空",
+    "flight": "JX32",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-06",
+     "return": "2027-01-16",
+     "price": 44477,
+     "airport": "SEA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-13",
+     "return": "2027-01-23",
+     "price": 29947,
+     "airport": "SEA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-20",
+     "return": "2027-01-30",
+     "price": 26992,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-27",
+     "return": "2027-02-06",
+     "price": 26992,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-20",
+     "price": 25774,
+     "airport": "SEA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-17",
+     "return": "2027-02-27",
+     "price": 25774,
+     "airport": "SEA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-24",
+     "return": "2027-03-06",
+     "price": 26992,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-03",
+     "return": "2027-03-13",
+     "price": 26992,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-10",
+     "return": "2027-03-20",
+     "price": 30322,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-17",
+     "return": "2027-03-27",
+     "price": 26992,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-24",
+     "return": "2027-04-03",
+     "price": 26992,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-31",
+     "return": "2027-04-10",
+     "price": 31663,
+     "airport": "SEA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-07",
+     "return": "2027-04-17",
+     "price": 26992,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-14",
+     "return": "2027-04-24",
+     "price": 25774,
+     "airport": "SEA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-21",
+     "return": "2027-05-01",
+     "price": 26992,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-28",
+     "return": "2027-05-08",
+     "price": 26992,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-05",
+     "return": "2027-05-15",
+     "price": 30322,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-12",
+     "return": "2027-05-22",
+     "price": 25774,
+     "airport": "SEA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-19",
+     "return": "2027-05-29",
+     "price": 26992,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-26",
+     "return": "2027-06-05",
+     "price": 26992,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-02",
+     "return": "2027-06-12",
+     "price": 29947,
+     "airport": "SEA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-09",
+     "return": "2027-06-19",
+     "price": 29947,
+     "airport": "SEA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-23",
+     "return": "2027-07-03",
+     "price": 40828,
+     "airport": "SEA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-30",
+     "return": "2027-07-10",
+     "price": 38995,
+     "airport": "SEA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 2
   }
  },
  "id": "seattle",

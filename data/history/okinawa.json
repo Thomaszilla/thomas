@@ -2708,6 +2708,539 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 9
+  },
+  "2026-12-25": {
+   "status": "ok",
+   "source": "google",
+   "min": 5314,
+   "best": {
+    "depart": "2027-01-13",
+    "return": "2027-01-18",
+    "price": 5314,
+    "airport": "OKA",
+    "code": "SL",
+    "airlines": "泰國獅航",
+    "flight": "SL382",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-13",
+     "return": "2027-01-18",
+     "price": 5314,
+     "airport": "OKA",
+     "code": "SL",
+     "airlines": "泰國獅航",
+     "flight": "SL382",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-20",
+     "return": "2027-01-25",
+     "price": 8686,
+     "airport": "OKA",
+     "code": "SL",
+     "airlines": "泰國獅航",
+     "flight": "SL382",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-27",
+     "return": "2027-02-01",
+     "price": 8095,
+     "airport": "OKA",
+     "code": "SL",
+     "airlines": "泰國獅航",
+     "flight": "SL382",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-03",
+     "return": "2027-02-08",
+     "price": 12614,
+     "airport": "OKA",
+     "code": "SL",
+     "airlines": "泰國獅航",
+     "flight": "SL382",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-15",
+     "price": 5514,
+     "airport": "OKA",
+     "code": "SL",
+     "airlines": "泰國獅航",
+     "flight": "SL382",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-17",
+     "return": "2027-02-22",
+     "price": 5514,
+     "airport": "OKA",
+     "code": "SL",
+     "airlines": "泰國獅航",
+     "flight": "SL382",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-24",
+     "return": "2027-03-01",
+     "price": 7390,
+     "airport": "OKA",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-03",
+     "return": "2027-03-08",
+     "price": 5514,
+     "airport": "OKA",
+     "code": "SL",
+     "airlines": "泰國獅航",
+     "flight": "SL382",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-10",
+     "return": "2027-03-15",
+     "price": 5590,
+     "airport": "OKA",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-17",
+     "return": "2027-03-22",
+     "price": 5590,
+     "airport": "OKA",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-24",
+     "return": "2027-03-29",
+     "price": 5590,
+     "airport": "OKA",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM926",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-31",
+     "return": "2027-04-05",
+     "price": 8414,
+     "airport": "OKA",
+     "code": "SL",
+     "airlines": "泰國獅航",
+     "flight": "SL382",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-07",
+     "return": "2027-04-12",
+     "price": 5590,
+     "airport": "OKA",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-14",
+     "return": "2027-04-19",
+     "price": 6414,
+     "airport": "OKA",
+     "code": "SL",
+     "airlines": "泰國獅航",
+     "flight": "SL382",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-21",
+     "return": "2027-04-26",
+     "price": 5590,
+     "airport": "OKA",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-28",
+     "return": "2027-05-03",
+     "price": 6290,
+     "airport": "OKA",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-05",
+     "return": "2027-05-10",
+     "price": 6290,
+     "airport": "OKA",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-12",
+     "return": "2027-05-17",
+     "price": 5590,
+     "airport": "OKA",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-19",
+     "return": "2027-05-24",
+     "price": 5590,
+     "airport": "OKA",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-26",
+     "return": "2027-05-31",
+     "price": 5514,
+     "airport": "OKA",
+     "code": "SL",
+     "airlines": "泰國獅航",
+     "flight": "SL382",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-02",
+     "return": "2027-06-07",
+     "price": 5590,
+     "airport": "OKA",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-09",
+     "return": "2027-06-14",
+     "price": 6290,
+     "airport": "OKA",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-16",
+     "return": "2027-06-21",
+     "price": 5590,
+     "airport": "OKA",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-23",
+     "return": "2027-06-28",
+     "price": 6290,
+     "airport": "OKA",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM930",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-30",
+     "return": "2027-07-05",
+     "price": 7195,
+     "airport": "OKA",
+     "code": "SL",
+     "airlines": "泰國獅航",
+     "flight": "SL382",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 9932,
+   "best_fsc": {
+    "depart": "2027-01-27",
+    "return": "2027-02-01",
+    "price": 9932,
+    "airport": "OKA",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI122",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-13",
+     "return": "2027-01-18",
+     "price": 10142,
+     "airport": "OKA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI122",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-20",
+     "return": "2027-01-25",
+     "price": 11919,
+     "airport": "OKA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR112",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-27",
+     "return": "2027-02-01",
+     "price": 9932,
+     "airport": "OKA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI122",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-03",
+     "return": "2027-02-08",
+     "price": 18823,
+     "airport": "OKA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR186",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-15",
+     "price": 11072,
+     "airport": "OKA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR186",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-17",
+     "return": "2027-02-22",
+     "price": 10142,
+     "airport": "OKA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI122",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-24",
+     "return": "2027-03-01",
+     "price": 16652,
+     "airport": "OKA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR186",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-03",
+     "return": "2027-03-08",
+     "price": 10142,
+     "airport": "OKA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI122",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-10",
+     "return": "2027-03-15",
+     "price": 10142,
+     "airport": "OKA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI122",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-17",
+     "return": "2027-03-22",
+     "price": 10142,
+     "airport": "OKA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI122",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-24",
+     "return": "2027-03-29",
+     "price": 10142,
+     "airport": "OKA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI122",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-31",
+     "return": "2027-04-05",
+     "price": 16652,
+     "airport": "OKA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR186",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-07",
+     "return": "2027-04-12",
+     "price": 11072,
+     "airport": "OKA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR186",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-14",
+     "return": "2027-04-19",
+     "price": 11374,
+     "airport": "OKA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI122",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-21",
+     "return": "2027-04-26",
+     "price": 11072,
+     "airport": "OKA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR186",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-28",
+     "return": "2027-05-03",
+     "price": 12523,
+     "airport": "OKA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR186",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-05",
+     "return": "2027-05-10",
+     "price": 11072,
+     "airport": "OKA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR186",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-12",
+     "return": "2027-05-17",
+     "price": 11072,
+     "airport": "OKA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR186",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-19",
+     "return": "2027-05-24",
+     "price": 10770,
+     "airport": "OKA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX870",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-26",
+     "return": "2027-05-31",
+     "price": 10181,
+     "airport": "OKA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX870",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-02",
+     "return": "2027-06-07",
+     "price": 10181,
+     "airport": "OKA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX870",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-09",
+     "return": "2027-06-14",
+     "price": 11072,
+     "airport": "OKA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR186",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-16",
+     "return": "2027-06-21",
+     "price": 11072,
+     "airport": "OKA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR186",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-23",
+     "return": "2027-06-28",
+     "price": 11072,
+     "airport": "OKA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR186",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-30",
+     "return": "2027-07-05",
+     "price": 13787,
+     "airport": "OKA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX870",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 1
   }
  },
  "id": "okinawa",

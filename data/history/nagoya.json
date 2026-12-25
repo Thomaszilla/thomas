@@ -2917,6 +2917,559 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 1
+  },
+  "2026-12-25": {
+   "status": "ok",
+   "source": "google",
+   "min": 9240,
+   "best": {
+    "depart": "2027-04-14",
+    "return": "2027-04-19",
+    "price": 9240,
+    "airport": "NGO",
+    "code": "MM",
+    "airlines": "樂桃航空",
+    "flight": "MM724",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-06",
+     "return": "2027-01-11",
+     "price": 11810,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-13",
+     "return": "2027-01-18",
+     "price": 12110,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-20",
+     "return": "2027-01-25",
+     "price": 19660,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-27",
+     "return": "2027-02-01",
+     "price": 17390,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-03",
+     "return": "2027-02-08",
+     "price": 15890,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-15",
+     "price": 12810,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-17",
+     "return": "2027-02-22",
+     "price": 11821,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-24",
+     "return": "2027-03-01",
+     "price": 13191,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-03",
+     "return": "2027-03-08",
+     "price": 10140,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-10",
+     "return": "2027-03-15",
+     "price": 10540,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-17",
+     "return": "2027-03-22",
+     "price": 9840,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-24",
+     "return": "2027-03-29",
+     "price": 11610,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-31",
+     "return": "2027-04-05",
+     "price": 14679,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-07",
+     "return": "2027-04-12",
+     "price": 18818,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-14",
+     "return": "2027-04-19",
+     "price": 9240,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-21",
+     "return": "2027-04-26",
+     "price": 10140,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-28",
+     "return": "2027-05-03",
+     "price": 10540,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-05",
+     "return": "2027-05-10",
+     "price": 10977,
+     "airport": "NGO",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-12",
+     "return": "2027-05-17",
+     "price": 9240,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-19",
+     "return": "2027-05-24",
+     "price": 9240,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-26",
+     "return": "2027-05-31",
+     "price": 9240,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-02",
+     "return": "2027-06-07",
+     "price": 9540,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-09",
+     "return": "2027-06-14",
+     "price": 12709,
+     "airport": "NGO",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT206",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-16",
+     "return": "2027-06-21",
+     "price": 9240,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-23",
+     "return": "2027-06-28",
+     "price": 10240,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-30",
+     "return": "2027-07-05",
+     "price": 10240,
+     "airport": "NGO",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM724",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 12543,
+   "best_fsc": {
+    "depart": "2027-03-03",
+    "return": "2027-03-08",
+    "price": 12543,
+    "airport": "NGO",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI150",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-06",
+     "return": "2027-01-11",
+     "price": 12903,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-13",
+     "return": "2027-01-18",
+     "price": 13557,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI154",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-20",
+     "return": "2027-01-25",
+     "price": 29151,
+     "airport": "NGO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX838",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-27",
+     "return": "2027-02-01",
+     "price": 24422,
+     "airport": "NGO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX838",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-03",
+     "return": "2027-02-08",
+     "price": 18818,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-15",
+     "price": 15803,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-17",
+     "return": "2027-02-22",
+     "price": 13211,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-24",
+     "return": "2027-03-01",
+     "price": 17675,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-03",
+     "return": "2027-03-08",
+     "price": 12543,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-10",
+     "return": "2027-03-15",
+     "price": 12543,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-17",
+     "return": "2027-03-22",
+     "price": 12903,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-24",
+     "return": "2027-03-29",
+     "price": 13263,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-31",
+     "return": "2027-04-05",
+     "price": 14679,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-07",
+     "return": "2027-04-12",
+     "price": 18818,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-14",
+     "return": "2027-04-19",
+     "price": 17012,
+     "airport": "NGO",
+     "code": "CX",
+     "airlines": "國泰航空",
+     "flight": "CX530",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-21",
+     "return": "2027-04-26",
+     "price": 18509,
+     "airport": "NGO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX838",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-28",
+     "return": "2027-05-03",
+     "price": 13263,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-05",
+     "return": "2027-05-10",
+     "price": 14679,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-12",
+     "return": "2027-05-17",
+     "price": 16362,
+     "airport": "NGO",
+     "code": "CX",
+     "airlines": "國泰航空",
+     "flight": "CX530",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-19",
+     "return": "2027-05-24",
+     "price": 13263,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-26",
+     "return": "2027-05-31",
+     "price": 13263,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-02",
+     "return": "2027-06-07",
+     "price": 13263,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-09",
+     "return": "2027-06-14",
+     "price": 13571,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-16",
+     "return": "2027-06-21",
+     "price": 13263,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-23",
+     "return": "2027-06-28",
+     "price": 13263,
+     "airport": "NGO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI150",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-30",
+     "return": "2027-07-05",
+     "price": 18034,
+     "airport": "NGO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX838",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 0
   }
  },
  "id": "nagoya",

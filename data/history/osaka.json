@@ -2988,6 +2988,419 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 0
+  },
+  "2026-12-25": {
+   "status": "ok",
+   "source": "google",
+   "min": 7506,
+   "best": {
+    "depart": "2027-06-02",
+    "return": "2027-06-07",
+    "price": 7506,
+    "airport": "KIX",
+    "code": "IT",
+    "airlines": "台灣虎航",
+    "flight": "IT212",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-13",
+     "return": "2027-01-18",
+     "price": 8480,
+     "airport": "KIX",
+     "code": "AK",
+     "airlines": "亞洲航空",
+     "flight": "AK176",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-20",
+     "return": "2027-01-25",
+     "price": 12550,
+     "airport": "KIX",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM26",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-27",
+     "return": "2027-02-01",
+     "price": 12830,
+     "airport": "KIX",
+     "code": "GK",
+     "airlines": "捷星日本航空",
+     "flight": "GK50",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-03",
+     "return": "2027-02-08",
+     "price": 13992,
+     "airport": "KIX",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM24",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-15",
+     "price": 10274,
+     "airport": "KIX",
+     "code": "GK",
+     "airlines": "捷星日本航空",
+     "flight": "GK54",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-24",
+     "return": "2027-03-01",
+     "price": 10565,
+     "airport": "KIX",
+     "code": "GK",
+     "airlines": "捷星日本航空",
+     "flight": "GK54",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-17",
+     "return": "2027-03-22",
+     "price": 9532,
+     "airport": "KIX",
+     "code": "GK",
+     "airlines": "捷星日本航空",
+     "flight": "GK50",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-31",
+     "return": "2027-04-05",
+     "price": 12627,
+     "airport": "KIX",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM28",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-07",
+     "return": "2027-04-12",
+     "price": 9450,
+     "airport": "KIX",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM28",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-14",
+     "return": "2027-04-19",
+     "price": 8163,
+     "airport": "KIX",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT212",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-21",
+     "return": "2027-04-26",
+     "price": 7850,
+     "airport": "KIX",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM28",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-05",
+     "return": "2027-05-10",
+     "price": 8621,
+     "airport": "KIX",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT210",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-12",
+     "return": "2027-05-17",
+     "price": 7850,
+     "airport": "KIX",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM28",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-19",
+     "return": "2027-05-24",
+     "price": 7850,
+     "airport": "KIX",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM28",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-26",
+     "return": "2027-05-31",
+     "price": 7850,
+     "airport": "KIX",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM28",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-02",
+     "return": "2027-06-07",
+     "price": 7506,
+     "airport": "KIX",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT212",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-09",
+     "return": "2027-06-14",
+     "price": 8350,
+     "airport": "KIX",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM28",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-23",
+     "return": "2027-06-28",
+     "price": 8482,
+     "airport": "KIX",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM28",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-30",
+     "return": "2027-07-05",
+     "price": 9450,
+     "airport": "KIX",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM28",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 12309,
+   "best_fsc": {
+    "depart": "2027-01-13",
+    "return": "2027-01-18",
+    "price": 12309,
+    "airport": "KIX",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI172",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-13",
+     "return": "2027-01-18",
+     "price": 12309,
+     "airport": "KIX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI172",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-20",
+     "return": "2027-01-25",
+     "price": 13947,
+     "airport": "KIX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI152",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-27",
+     "return": "2027-02-01",
+     "price": 15700,
+     "airport": "KIX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI152",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-03",
+     "return": "2027-02-08",
+     "price": 16141,
+     "airport": "KIX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX824",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-15",
+     "price": 14397,
+     "airport": "KIX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX824",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-24",
+     "return": "2027-03-01",
+     "price": 13418,
+     "airport": "KIX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX824",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-17",
+     "return": "2027-03-22",
+     "price": 12610,
+     "airport": "KIX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX824",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-31",
+     "return": "2027-04-05",
+     "price": 18695,
+     "airport": "KIX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI172",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-07",
+     "return": "2027-04-12",
+     "price": 16462,
+     "airport": "KIX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI172",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-14",
+     "return": "2027-04-19",
+     "price": 13167,
+     "airport": "KIX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX820",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-21",
+     "return": "2027-04-26",
+     "price": 14713,
+     "airport": "KIX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX820",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-05",
+     "return": "2027-05-10",
+     "price": 12625,
+     "airport": "KIX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX820",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-12",
+     "return": "2027-05-17",
+     "price": 15013,
+     "airport": "KIX",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR130",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-19",
+     "return": "2027-05-24",
+     "price": 14713,
+     "airport": "KIX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX820",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-26",
+     "return": "2027-05-31",
+     "price": 14713,
+     "airport": "KIX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX820",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-02",
+     "return": "2027-06-07",
+     "price": 14713,
+     "airport": "KIX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX820",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-09",
+     "return": "2027-06-14",
+     "price": 15013,
+     "airport": "KIX",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR130",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-23",
+     "return": "2027-06-28",
+     "price": 13175,
+     "airport": "KIX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX820",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-30",
+     "return": "2027-07-05",
+     "price": 17989,
+     "airport": "KIX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX820",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 7
   }
  },
  "id": "osaka",

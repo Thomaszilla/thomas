@@ -1874,6 +1874,15 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 7
+  },
+  "2026-12-25": {
+   "status": "throttled",
+   "min": null,
+   "best": null,
+   "samples": [],
+   "queries_ok": 6,
+   "queries_err": 0,
+   "queries_empty": 6
   }
  },
  "id": "amsterdam",

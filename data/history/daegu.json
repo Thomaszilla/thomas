@@ -900,6 +900,169 @@
    "queries_ok": 24,
    "queries_err": 2,
    "queries_empty": 9
+  },
+  "2026-12-25": {
+   "status": "ok",
+   "source": "google",
+   "min": 5221,
+   "best": {
+    "depart": "2027-02-17",
+    "return": "2027-02-22",
+    "price": 5221,
+    "airport": "TAE",
+    "code": "TW",
+    "airlines": "泰赫航空",
+    "flight": "TW664",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-06",
+     "return": "2027-01-11",
+     "price": 6221,
+     "airport": "TAE",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-03",
+     "return": "2027-02-08",
+     "price": 12821,
+     "airport": "TAE",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-15",
+     "price": 7221,
+     "airport": "TAE",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-17",
+     "return": "2027-02-22",
+     "price": 5221,
+     "airport": "TAE",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-03",
+     "return": "2027-03-08",
+     "price": 9421,
+     "airport": "TAE",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-10",
+     "return": "2027-03-15",
+     "price": 9121,
+     "airport": "TAE",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-17",
+     "return": "2027-03-22",
+     "price": 9121,
+     "airport": "TAE",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-07",
+     "return": "2027-04-12",
+     "price": 11121,
+     "airport": "TAE",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-21",
+     "return": "2027-04-26",
+     "price": 7821,
+     "airport": "TAE",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-28",
+     "return": "2027-05-03",
+     "price": 14621,
+     "airport": "TAE",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-05",
+     "return": "2027-05-10",
+     "price": 13621,
+     "airport": "TAE",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-09",
+     "return": "2027-06-14",
+     "price": 12221,
+     "airport": "TAE",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-16",
+     "return": "2027-06-21",
+     "price": 7221,
+     "airport": "TAE",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-30",
+     "return": "2027-07-05",
+     "price": 8921,
+     "airport": "TAE",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW664",
+     "source": "google"
+    }
+   ],
+   "min_fsc": null,
+   "best_fsc": null,
+   "samples_fsc": [],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 12
   }
  },
  "id": "daegu",

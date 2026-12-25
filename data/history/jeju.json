@@ -1176,6 +1176,259 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 17
+  },
+  "2026-12-25": {
+   "status": "ok",
+   "source": "google",
+   "min": 6412,
+   "best": {
+    "depart": "2027-02-10",
+    "return": "2027-02-15",
+    "price": 6412,
+    "airport": "CJU",
+    "code": "IT",
+    "airlines": "台灣虎航",
+    "flight": "IT654",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-06",
+     "return": "2027-01-11",
+     "price": 7221,
+     "airport": "CJU",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW688",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-13",
+     "return": "2027-01-18",
+     "price": 7561,
+     "airport": "CJU",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW688",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-20",
+     "return": "2027-01-25",
+     "price": 10312,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-27",
+     "return": "2027-02-01",
+     "price": 8753,
+     "airport": "CJU",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW688",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-03",
+     "return": "2027-02-08",
+     "price": 9912,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-15",
+     "price": 6412,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-24",
+     "return": "2027-03-01",
+     "price": 8802,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-10",
+     "return": "2027-03-15",
+     "price": 8712,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-17",
+     "return": "2027-03-22",
+     "price": 9812,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-24",
+     "return": "2027-03-29",
+     "price": 8573,
+     "airport": "CJU",
+     "code": "LJ",
+     "airlines": "真航空",
+     "flight": "LJ942",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-07",
+     "return": "2027-04-12",
+     "price": 8923,
+     "airport": "CJU",
+     "code": "LJ",
+     "airlines": "真航空",
+     "flight": "LJ952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-14",
+     "return": "2027-04-19",
+     "price": 9223,
+     "airport": "CJU",
+     "code": "LJ",
+     "airlines": "真航空",
+     "flight": "LJ952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-21",
+     "return": "2027-04-26",
+     "price": 9223,
+     "airport": "CJU",
+     "code": "LJ",
+     "airlines": "真航空",
+     "flight": "LJ952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-28",
+     "return": "2027-05-03",
+     "price": 13812,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-05",
+     "return": "2027-05-10",
+     "price": 8912,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-12",
+     "return": "2027-05-17",
+     "price": 9223,
+     "airport": "CJU",
+     "code": "LJ",
+     "airlines": "真航空",
+     "flight": "LJ952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-19",
+     "return": "2027-05-24",
+     "price": 8873,
+     "airport": "CJU",
+     "code": "LJ",
+     "airlines": "真航空",
+     "flight": "LJ952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-26",
+     "return": "2027-05-31",
+     "price": 8873,
+     "airport": "CJU",
+     "code": "LJ",
+     "airlines": "真航空",
+     "flight": "LJ952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-02",
+     "return": "2027-06-07",
+     "price": 8523,
+     "airport": "CJU",
+     "code": "LJ",
+     "airlines": "真航空",
+     "flight": "LJ952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-09",
+     "return": "2027-06-14",
+     "price": 9912,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-16",
+     "return": "2027-06-21",
+     "price": 9212,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-23",
+     "return": "2027-06-28",
+     "price": 8523,
+     "airport": "CJU",
+     "code": "LJ",
+     "airlines": "真航空",
+     "flight": "LJ952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-30",
+     "return": "2027-07-05",
+     "price": 10023,
+     "airport": "CJU",
+     "code": "LJ",
+     "airlines": "真航空",
+     "flight": "LJ952",
+     "source": "google"
+    }
+   ],
+   "min_fsc": null,
+   "best_fsc": null,
+   "samples_fsc": [],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 3
   }
  },
  "id": "jeju",

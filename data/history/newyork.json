@@ -2917,6 +2917,379 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 0
+  },
+  "2026-12-25": {
+   "status": "ok",
+   "source": "google",
+   "min": 38922,
+   "best": {
+    "depart": "2027-02-10",
+    "return": "2027-02-20",
+    "price": 38922,
+    "airport": "JFK",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR32",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-06",
+     "return": "2027-01-16",
+     "price": 80402,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-20",
+     "price": 38922,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-10",
+     "return": "2027-03-20",
+     "price": 44475,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-17",
+     "return": "2027-03-27",
+     "price": 41615,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-24",
+     "return": "2027-04-03",
+     "price": 44475,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-31",
+     "return": "2027-04-10",
+     "price": 45167,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-07",
+     "return": "2027-04-17",
+     "price": 44316,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-21",
+     "return": "2027-05-01",
+     "price": 38922,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-05",
+     "return": "2027-05-15",
+     "price": 45167,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-12",
+     "return": "2027-05-22",
+     "price": 44477,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-19",
+     "return": "2027-05-29",
+     "price": 41615,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-26",
+     "return": "2027-06-05",
+     "price": 41615,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-02",
+     "return": "2027-06-12",
+     "price": 41615,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-09",
+     "return": "2027-06-19",
+     "price": 41615,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-16",
+     "return": "2027-06-26",
+     "price": 45167,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-23",
+     "return": "2027-07-03",
+     "price": 55412,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-30",
+     "return": "2027-07-10",
+     "price": 54334,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 38922,
+   "best_fsc": {
+    "depart": "2027-02-10",
+    "return": "2027-02-20",
+    "price": 38922,
+    "airport": "JFK",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR32",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-06",
+     "return": "2027-01-16",
+     "price": 80402,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-20",
+     "price": 38922,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-10",
+     "return": "2027-03-20",
+     "price": 44475,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-17",
+     "return": "2027-03-27",
+     "price": 41615,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-24",
+     "return": "2027-04-03",
+     "price": 44475,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-31",
+     "return": "2027-04-10",
+     "price": 45167,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-07",
+     "return": "2027-04-17",
+     "price": 44316,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-21",
+     "return": "2027-05-01",
+     "price": 38922,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-05",
+     "return": "2027-05-15",
+     "price": 45167,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-12",
+     "return": "2027-05-22",
+     "price": 44477,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-19",
+     "return": "2027-05-29",
+     "price": 41615,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-26",
+     "return": "2027-06-05",
+     "price": 41615,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-02",
+     "return": "2027-06-12",
+     "price": 41615,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-09",
+     "return": "2027-06-19",
+     "price": 41615,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-16",
+     "return": "2027-06-26",
+     "price": 45167,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-23",
+     "return": "2027-07-03",
+     "price": 55412,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-30",
+     "return": "2027-07-10",
+     "price": 54334,
+     "airport": "JFK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR32",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 9
   }
  },
  "id": "newyork",

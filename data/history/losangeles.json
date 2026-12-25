@@ -2797,6 +2797,399 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 8
+  },
+  "2026-12-25": {
+   "status": "ok",
+   "source": "google",
+   "min": 27490,
+   "best": {
+    "depart": "2027-01-27",
+    "return": "2027-02-06",
+    "price": 27490,
+    "airport": "LAX",
+    "code": "JX",
+    "airlines": "星宇航空",
+    "flight": "JX2",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-27",
+     "return": "2027-02-06",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-20",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-17",
+     "return": "2027-02-27",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-03",
+     "return": "2027-03-13",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-24",
+     "return": "2027-04-03",
+     "price": 28840,
+     "airport": "LAX",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR6",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-07",
+     "return": "2027-04-17",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-14",
+     "return": "2027-04-24",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-21",
+     "return": "2027-05-01",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-28",
+     "return": "2027-05-08",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-05",
+     "return": "2027-05-15",
+     "price": 28840,
+     "airport": "LAX",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR6",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-12",
+     "return": "2027-05-22",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-19",
+     "return": "2027-05-29",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-26",
+     "return": "2027-06-05",
+     "price": 29752,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-02",
+     "return": "2027-06-12",
+     "price": 28840,
+     "airport": "LAX",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR6",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-09",
+     "return": "2027-06-19",
+     "price": 28840,
+     "airport": "LAX",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR6",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-16",
+     "return": "2027-06-26",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-23",
+     "return": "2027-07-03",
+     "price": 36694,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-30",
+     "return": "2027-07-10",
+     "price": 36694,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 27490,
+   "best_fsc": {
+    "depart": "2027-01-27",
+    "return": "2027-02-06",
+    "price": 27490,
+    "airport": "LAX",
+    "code": "JX",
+    "airlines": "星宇航空",
+    "flight": "JX2",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-27",
+     "return": "2027-02-06",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-10",
+     "return": "2027-02-20",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-17",
+     "return": "2027-02-27",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-03",
+     "return": "2027-03-13",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-24",
+     "return": "2027-04-03",
+     "price": 28840,
+     "airport": "LAX",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR6",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-07",
+     "return": "2027-04-17",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-14",
+     "return": "2027-04-24",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-21",
+     "return": "2027-05-01",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-28",
+     "return": "2027-05-08",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-05",
+     "return": "2027-05-15",
+     "price": 28840,
+     "airport": "LAX",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR6",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-12",
+     "return": "2027-05-22",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-19",
+     "return": "2027-05-29",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-26",
+     "return": "2027-06-05",
+     "price": 29752,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-02",
+     "return": "2027-06-12",
+     "price": 28840,
+     "airport": "LAX",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR6",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-09",
+     "return": "2027-06-19",
+     "price": 28840,
+     "airport": "LAX",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR6",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-16",
+     "return": "2027-06-26",
+     "price": 27490,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-23",
+     "return": "2027-07-03",
+     "price": 36694,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-30",
+     "return": "2027-07-10",
+     "price": 36694,
+     "airport": "LAX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX2",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 8
   }
  },
  "id": "losangeles",
