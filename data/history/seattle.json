@@ -3212,13 +3212,517 @@
    "queries_empty": 2
   },
   "2026-12-28": {
-   "status": "throttled",
-   "min": null,
-   "best": null,
-   "samples": [],
-   "queries_ok": 6,
+   "status": "ok",
+   "source": "google",
+   "min": 23588,
+   "best": {
+    "depart": "2027-01-19",
+    "return": "2027-01-29",
+    "price": 23588,
+    "airport": "SEA",
+    "code": "DL",
+    "airlines": "達美航空",
+    "flight": "DL68",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-05",
+     "return": "2027-01-15",
+     "price": 54490,
+     "airport": "SEA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-12",
+     "return": "2027-01-22",
+     "price": 30227,
+     "airport": "SEA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI22",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-19",
+     "return": "2027-01-29",
+     "price": 23588,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-26",
+     "return": "2027-02-05",
+     "price": 23588,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-02",
+     "return": "2027-02-12",
+     "price": 29808,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-09",
+     "return": "2027-02-19",
+     "price": 23588,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-16",
+     "return": "2027-02-26",
+     "price": 23588,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-23",
+     "return": "2027-03-05",
+     "price": 23588,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-02",
+     "return": "2027-03-12",
+     "price": 23588,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-09",
+     "return": "2027-03-19",
+     "price": 23588,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-16",
+     "return": "2027-03-26",
+     "price": 25836,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-23",
+     "return": "2027-04-02",
+     "price": 23588,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-30",
+     "return": "2027-04-09",
+     "price": 26960,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-06",
+     "return": "2027-04-16",
+     "price": 23588,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-13",
+     "return": "2027-04-23",
+     "price": 23588,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-20",
+     "return": "2027-04-30",
+     "price": 23588,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-27",
+     "return": "2027-05-07",
+     "price": 25560,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-04",
+     "return": "2027-05-14",
+     "price": 25836,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-11",
+     "return": "2027-05-21",
+     "price": 25836,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-18",
+     "return": "2027-05-28",
+     "price": 27808,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-01",
+     "return": "2027-06-11",
+     "price": 29180,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-15",
+     "return": "2027-06-25",
+     "price": 25836,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-22",
+     "return": "2027-07-02",
+     "price": 41208,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-29",
+     "return": "2027-07-09",
+     "price": 23588,
+     "airport": "SEA",
+     "code": "DL",
+     "airlines": "達美航空",
+     "flight": "DL68",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 28643,
+   "best_fsc": {
+    "depart": "2027-01-26",
+    "return": "2027-02-05",
+    "price": 28643,
+    "airport": "SEA",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI22",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-05",
+     "return": "2027-01-15",
+     "price": 54490,
+     "airport": "SEA",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX32",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-12",
+     "return": "2027-01-22",
+     "price": 30227,
+     "airport": "SEA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI22",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-19",
+     "return": "2027-01-29",
+     "price": 29614,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR24",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-26",
+     "return": "2027-02-05",
+     "price": 28643,
+     "airport": "SEA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI22",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-02",
+     "return": "2027-02-12",
+     "price": 31748,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR24",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-09",
+     "return": "2027-02-19",
+     "price": 28643,
+     "airport": "SEA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI22",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-16",
+     "return": "2027-02-26",
+     "price": 28643,
+     "airport": "SEA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI22",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-23",
+     "return": "2027-03-05",
+     "price": 28643,
+     "airport": "SEA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI22",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-02",
+     "return": "2027-03-12",
+     "price": 28643,
+     "airport": "SEA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI22",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-09",
+     "return": "2027-03-19",
+     "price": 29614,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR24",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-16",
+     "return": "2027-03-26",
+     "price": 29614,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR24",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-23",
+     "return": "2027-04-02",
+     "price": 29614,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR24",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-30",
+     "return": "2027-04-09",
+     "price": 29614,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR24",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-06",
+     "return": "2027-04-16",
+     "price": 28643,
+     "airport": "SEA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI22",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-13",
+     "return": "2027-04-23",
+     "price": 28643,
+     "airport": "SEA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI22",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-20",
+     "return": "2027-04-30",
+     "price": 28643,
+     "airport": "SEA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI22",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-27",
+     "return": "2027-05-07",
+     "price": 28643,
+     "airport": "SEA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI22",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-04",
+     "return": "2027-05-14",
+     "price": 29614,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR24",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-11",
+     "return": "2027-05-21",
+     "price": 33419,
+     "airport": "SEA",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI22",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-18",
+     "return": "2027-05-28",
+     "price": 29614,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR24",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-01",
+     "return": "2027-06-11",
+     "price": 29614,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR24",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-15",
+     "return": "2027-06-25",
+     "price": 29614,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR24",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-22",
+     "return": "2027-07-02",
+     "price": 44125,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR24",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-29",
+     "return": "2027-07-09",
+     "price": 44125,
+     "airport": "SEA",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR24",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
    "queries_err": 0,
-   "queries_empty": 6
+   "queries_empty": 2
   }
  },
  "id": "seattle",

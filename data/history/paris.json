@@ -2672,13 +2672,457 @@
    "queries_empty": 15
   },
   "2026-12-28": {
-   "status": "throttled",
-   "min": null,
-   "best": null,
-   "samples": [],
-   "queries_ok": 6,
+   "status": "ok",
+   "source": "google",
+   "min": 38384,
+   "best": {
+    "depart": "2027-01-05",
+    "return": "2027-01-15",
+    "price": 38384,
+    "airport": "CDG",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR87",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-05",
+     "return": "2027-01-15",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-12",
+     "return": "2027-01-22",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-02",
+     "return": "2027-02-12",
+     "price": 44737,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-09",
+     "return": "2027-02-19",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-23",
+     "return": "2027-03-05",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-02",
+     "return": "2027-03-12",
+     "price": 45271,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-09",
+     "return": "2027-03-19",
+     "price": 41827,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-16",
+     "return": "2027-03-26",
+     "price": 41827,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-23",
+     "return": "2027-04-02",
+     "price": 40857,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-30",
+     "return": "2027-04-09",
+     "price": 45271,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-06",
+     "return": "2027-04-16",
+     "price": 42704,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-13",
+     "return": "2027-04-23",
+     "price": 44301,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-20",
+     "return": "2027-04-30",
+     "price": 41827,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-27",
+     "return": "2027-05-07",
+     "price": 53516,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-04",
+     "return": "2027-05-14",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-18",
+     "return": "2027-05-28",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-25",
+     "return": "2027-06-04",
+     "price": 41827,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-01",
+     "return": "2027-06-11",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-08",
+     "return": "2027-06-18",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-15",
+     "return": "2027-06-25",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-22",
+     "return": "2027-07-02",
+     "price": 48566,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 38384,
+   "best_fsc": {
+    "depart": "2027-01-05",
+    "return": "2027-01-15",
+    "price": 38384,
+    "airport": "CDG",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR87",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-05",
+     "return": "2027-01-15",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-12",
+     "return": "2027-01-22",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-02",
+     "return": "2027-02-12",
+     "price": 44737,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-09",
+     "return": "2027-02-19",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-23",
+     "return": "2027-03-05",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-02",
+     "return": "2027-03-12",
+     "price": 45271,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-09",
+     "return": "2027-03-19",
+     "price": 41827,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-16",
+     "return": "2027-03-26",
+     "price": 41827,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-23",
+     "return": "2027-04-02",
+     "price": 40857,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-30",
+     "return": "2027-04-09",
+     "price": 45271,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-06",
+     "return": "2027-04-16",
+     "price": 42704,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-13",
+     "return": "2027-04-23",
+     "price": 44301,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-20",
+     "return": "2027-04-30",
+     "price": 41827,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-27",
+     "return": "2027-05-07",
+     "price": 53516,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-04",
+     "return": "2027-05-14",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-18",
+     "return": "2027-05-28",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-25",
+     "return": "2027-06-04",
+     "price": 41827,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-01",
+     "return": "2027-06-11",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-08",
+     "return": "2027-06-18",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-15",
+     "return": "2027-06-25",
+     "price": 38384,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-22",
+     "return": "2027-07-02",
+     "price": 48566,
+     "airport": "CDG",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR87",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
    "queries_err": 0,
-   "queries_empty": 6
+   "queries_empty": 5
   }
  },
  "id": "paris",

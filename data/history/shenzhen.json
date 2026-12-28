@@ -2772,13 +2772,247 @@
    "queries_empty": 4
   },
   "2026-12-28": {
-   "status": "throttled",
-   "min": null,
-   "best": null,
-   "samples": [],
-   "queries_ok": 6,
+   "status": "ok",
+   "source": "google",
+   "min": 11505,
+   "best": {
+    "depart": "2027-01-12",
+    "return": "2027-01-17",
+    "price": 11505,
+    "airport": "SZX",
+    "code": "ZH",
+    "airlines": "深圳航空",
+    "flight": "ZH9074",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-05",
+     "return": "2027-01-10",
+     "price": 11750,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-12",
+     "return": "2027-01-17",
+     "price": 11505,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-19",
+     "return": "2027-01-24",
+     "price": 11750,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-26",
+     "return": "2027-01-31",
+     "price": 13250,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-02",
+     "return": "2027-02-07",
+     "price": 12400,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-09",
+     "return": "2027-02-14",
+     "price": 12750,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-23",
+     "return": "2027-02-28",
+     "price": 11505,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-02",
+     "return": "2027-03-07",
+     "price": 11505,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-09",
+     "return": "2027-03-14",
+     "price": 11505,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-16",
+     "return": "2027-03-21",
+     "price": 11505,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-23",
+     "return": "2027-03-28",
+     "price": 11505,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-30",
+     "return": "2027-04-04",
+     "price": 22350,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-06",
+     "return": "2027-04-11",
+     "price": 33195,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-20",
+     "return": "2027-04-25",
+     "price": 33195,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-04",
+     "return": "2027-05-09",
+     "price": 33195,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-18",
+     "return": "2027-05-23",
+     "price": 33195,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-25",
+     "return": "2027-05-30",
+     "price": 33195,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-01",
+     "return": "2027-06-06",
+     "price": 27110,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-08",
+     "return": "2027-06-13",
+     "price": 33195,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-15",
+     "return": "2027-06-20",
+     "price": 33195,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-22",
+     "return": "2027-06-27",
+     "price": 33195,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-29",
+     "return": "2027-07-04",
+     "price": 33195,
+     "airport": "SZX",
+     "code": "ZH",
+     "airlines": "深圳航空",
+     "flight": "ZH9074",
+     "source": "google"
+    }
+   ],
+   "min_fsc": null,
+   "best_fsc": null,
+   "samples_fsc": [],
+   "queries_ok": 26,
    "queries_err": 0,
-   "queries_empty": 6
+   "queries_empty": 4
   }
  },
  "id": "shenzhen",

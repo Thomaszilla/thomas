@@ -2912,13 +2912,57 @@
    "queries_empty": 11
   },
   "2026-12-28": {
-   "status": "throttled",
-   "min": null,
-   "best": null,
-   "samples": [],
-   "queries_ok": 6,
+   "status": "ok",
+   "source": "google",
+   "min": 57760,
+   "best": {
+    "depart": "2027-01-19",
+    "return": "2027-01-29",
+    "price": 57760,
+    "airport": "BNE",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI2053",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-19",
+     "return": "2027-01-29",
+     "price": 57760,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI2053",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 57760,
+   "best_fsc": {
+    "depart": "2027-01-19",
+    "return": "2027-01-29",
+    "price": 57760,
+    "airport": "BNE",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI2053",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-19",
+     "return": "2027-01-29",
+     "price": 57760,
+     "airport": "BNE",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI2053",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
    "queries_err": 0,
-   "queries_empty": 6
+   "queries_empty": 25
   }
  },
  "id": "brisbane",
