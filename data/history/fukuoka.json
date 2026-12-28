@@ -3170,6 +3170,159 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 3
+  },
+  "2026-12-28": {
+   "status": "ok",
+   "source": "google",
+   "min": 8595,
+   "best": {
+    "depart": "2027-01-12",
+    "return": "2027-01-17",
+    "price": 8595,
+    "airport": "FUK",
+    "code": "IT",
+    "airlines": "台灣虎航",
+    "flight": "IT240",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-05",
+     "return": "2027-01-10",
+     "price": 9680,
+     "airport": "FUK",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-12",
+     "return": "2027-01-17",
+     "price": 8595,
+     "airport": "FUK",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-09",
+     "return": "2027-02-14",
+     "price": 15080,
+     "airport": "FUK",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT720",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-02",
+     "return": "2027-03-07",
+     "price": 10280,
+     "airport": "FUK",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-09",
+     "return": "2027-03-14",
+     "price": 9680,
+     "airport": "FUK",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-22",
+     "return": "2027-06-27",
+     "price": 10490,
+     "airport": "FUK",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT240",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 12378,
+   "best_fsc": {
+    "depart": "2027-01-12",
+    "return": "2027-01-17",
+    "price": 12378,
+    "airport": "FUK",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI116",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-05",
+     "return": "2027-01-10",
+     "price": 12608,
+     "airport": "FUK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI116",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-12",
+     "return": "2027-01-17",
+     "price": 12378,
+     "airport": "FUK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI116",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-09",
+     "return": "2027-02-14",
+     "price": 18217,
+     "airport": "FUK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI116",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-02",
+     "return": "2027-03-07",
+     "price": 15295,
+     "airport": "FUK",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX842",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-09",
+     "return": "2027-03-14",
+     "price": 15741,
+     "airport": "FUK",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR106",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-22",
+     "return": "2027-06-27",
+     "price": 14144,
+     "airport": "FUK",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI128",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 20
   }
  },
  "id": "fukuoka",

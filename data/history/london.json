@@ -1893,6 +1893,199 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 10
+  },
+  "2026-12-28": {
+   "status": "ok",
+   "source": "google",
+   "min": 38810,
+   "best": {
+    "depart": "2027-01-26",
+    "return": "2027-02-05",
+    "price": 38810,
+    "airport": "LHR",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI81",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-05",
+     "return": "2027-01-15",
+     "price": 59550,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-12",
+     "return": "2027-01-22",
+     "price": 49987,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-26",
+     "return": "2027-02-05",
+     "price": 38810,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-06",
+     "return": "2027-04-16",
+     "price": 38956,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-13",
+     "return": "2027-04-23",
+     "price": 38956,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-04",
+     "return": "2027-05-14",
+     "price": 38956,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-18",
+     "return": "2027-05-28",
+     "price": 38956,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-01",
+     "return": "2027-06-11",
+     "price": 38956,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 38810,
+   "best_fsc": {
+    "depart": "2027-01-26",
+    "return": "2027-02-05",
+    "price": 38810,
+    "airport": "LHR",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI81",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-05",
+     "return": "2027-01-15",
+     "price": 59550,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-12",
+     "return": "2027-01-22",
+     "price": 49987,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-26",
+     "return": "2027-02-05",
+     "price": 38810,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-06",
+     "return": "2027-04-16",
+     "price": 38956,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-13",
+     "return": "2027-04-23",
+     "price": 38956,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-04",
+     "return": "2027-05-14",
+     "price": 38956,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-18",
+     "return": "2027-05-28",
+     "price": 38956,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-01",
+     "return": "2027-06-11",
+     "price": 38956,
+     "airport": "LHR",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI81",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 18
   }
  },
  "id": "london",

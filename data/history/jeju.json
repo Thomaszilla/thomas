@@ -1429,6 +1429,109 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 3
+  },
+  "2026-12-28": {
+   "status": "ok",
+   "source": "google",
+   "min": 6612,
+   "best": {
+    "depart": "2027-02-02",
+    "return": "2027-02-07",
+    "price": 6612,
+    "airport": "CJU",
+    "code": "IT",
+    "airlines": "台灣虎航",
+    "flight": "IT654",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-12",
+     "return": "2027-01-17",
+     "price": 6712,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-26",
+     "return": "2027-01-31",
+     "price": 9312,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-02",
+     "return": "2027-02-07",
+     "price": 6612,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-02",
+     "return": "2027-03-07",
+     "price": 8001,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-09",
+     "return": "2027-03-14",
+     "price": 8252,
+     "airport": "CJU",
+     "code": "TW",
+     "airlines": "泰赫航空",
+     "flight": "TW688",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-11",
+     "return": "2027-05-16",
+     "price": 9212,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-08",
+     "return": "2027-06-13",
+     "price": 10019,
+     "airport": "CJU",
+     "code": "LJ",
+     "airlines": "真航空",
+     "flight": "LJ952",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-15",
+     "return": "2027-06-20",
+     "price": 9212,
+     "airport": "CJU",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT654",
+     "source": "google"
+    }
+   ],
+   "min_fsc": null,
+   "best_fsc": null,
+   "samples_fsc": [],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 18
   }
  },
  "id": "jeju",

@@ -3210,6 +3210,179 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 8
+  },
+  "2026-12-28": {
+   "status": "ok",
+   "source": "google",
+   "min": 6408,
+   "best": {
+    "depart": "2027-02-16",
+    "return": "2027-02-21",
+    "price": 6408,
+    "airport": "PUS",
+    "code": "BX",
+    "airlines": "釜山航空",
+    "flight": "BX576",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-02-02",
+     "return": "2027-02-07",
+     "price": 8715,
+     "airport": "PUS",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-16",
+     "return": "2027-02-21",
+     "price": 6408,
+     "airport": "PUS",
+     "code": "BX",
+     "airlines": "釜山航空",
+     "flight": "BX576",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-23",
+     "return": "2027-03-28",
+     "price": 10012,
+     "airport": "PUS",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-25",
+     "return": "2027-05-30",
+     "price": 8212,
+     "airport": "PUS",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-01",
+     "return": "2027-06-06",
+     "price": 6912,
+     "airport": "PUS",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-15",
+     "return": "2027-06-20",
+     "price": 7112,
+     "airport": "PUS",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT606",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-29",
+     "return": "2027-07-04",
+     "price": 9249,
+     "airport": "PUS",
+     "code": "KE",
+     "airlines": "大韓航空",
+     "flight": "KE2086",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 10148,
+   "best_fsc": {
+    "depart": "2027-02-16",
+    "return": "2027-02-21",
+    "price": 10148,
+    "airport": "PUS",
+    "code": "JX",
+    "airlines": "星宇航空",
+    "flight": "JX900",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-02-02",
+     "return": "2027-02-07",
+     "price": 11639,
+     "airport": "PUS",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR164",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-16",
+     "return": "2027-02-21",
+     "price": 10148,
+     "airport": "PUS",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX900",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-23",
+     "return": "2027-03-28",
+     "price": 10148,
+     "airport": "PUS",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX900",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-25",
+     "return": "2027-05-30",
+     "price": 11277,
+     "airport": "PUS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI190",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-01",
+     "return": "2027-06-06",
+     "price": 11277,
+     "airport": "PUS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI190",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-15",
+     "return": "2027-06-20",
+     "price": 11277,
+     "airport": "PUS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI190",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-29",
+     "return": "2027-07-04",
+     "price": 11277,
+     "airport": "PUS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI190",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 19
   }
  },
  "id": "busan",

@@ -2770,6 +2770,179 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 6
+  },
+  "2026-12-28": {
+   "status": "ok",
+   "source": "google",
+   "min": 31424,
+   "best": {
+    "depart": "2027-03-23",
+    "return": "2027-04-02",
+    "price": 31424,
+    "airport": "SYD",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI51",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-12",
+     "return": "2027-01-22",
+     "price": 44560,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-26",
+     "return": "2027-02-05",
+     "price": 53981,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-09",
+     "return": "2027-02-19",
+     "price": 59758,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-23",
+     "return": "2027-04-02",
+     "price": 31424,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-30",
+     "return": "2027-04-09",
+     "price": 39038,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-06",
+     "return": "2027-04-16",
+     "price": 31424,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-13",
+     "return": "2027-04-23",
+     "price": 31424,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 31424,
+   "best_fsc": {
+    "depart": "2027-03-23",
+    "return": "2027-04-02",
+    "price": 31424,
+    "airport": "SYD",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI51",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-12",
+     "return": "2027-01-22",
+     "price": 44560,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-26",
+     "return": "2027-02-05",
+     "price": 53981,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-09",
+     "return": "2027-02-19",
+     "price": 59758,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-23",
+     "return": "2027-04-02",
+     "price": 31424,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-30",
+     "return": "2027-04-09",
+     "price": 39038,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-06",
+     "return": "2027-04-16",
+     "price": 31424,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-13",
+     "return": "2027-04-23",
+     "price": 31424,
+     "airport": "SYD",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI51",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 19
   }
  },
  "id": "sydney",

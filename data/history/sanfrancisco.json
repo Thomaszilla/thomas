@@ -3070,6 +3070,99 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 15
+  },
+  "2026-12-28": {
+   "status": "ok",
+   "source": "google",
+   "min": 26832,
+   "best": {
+    "depart": "2027-02-09",
+    "return": "2027-02-19",
+    "price": 26832,
+    "airport": "SFO",
+    "code": "UA",
+    "airlines": "聯合航空",
+    "flight": "UA872",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-02-09",
+     "return": "2027-02-19",
+     "price": 26832,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-16",
+     "return": "2027-02-26",
+     "price": 26832,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-16",
+     "return": "2027-03-26",
+     "price": 29323,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 29123,
+   "best_fsc": {
+    "depart": "2027-02-09",
+    "return": "2027-02-19",
+    "price": 29123,
+    "airport": "SFO",
+    "code": "JX",
+    "airlines": "星宇航空",
+    "flight": "JX12",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-02-09",
+     "return": "2027-02-19",
+     "price": 29123,
+     "airport": "SFO",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX12",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-16",
+     "return": "2027-02-26",
+     "price": 29123,
+     "airport": "SFO",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI4",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-16",
+     "return": "2027-03-26",
+     "price": 29323,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 23
   }
  },
  "id": "sanfrancisco",

@@ -3110,6 +3110,279 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 6
+  },
+  "2026-12-28": {
+   "status": "ok",
+   "source": "google",
+   "min": 45679,
+   "best": {
+    "depart": "2027-02-09",
+    "return": "2027-02-19",
+    "price": 45679,
+    "airport": "ORD",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR56",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-02-09",
+     "return": "2027-02-19",
+     "price": 45679,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-16",
+     "return": "2027-02-26",
+     "price": 45679,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-23",
+     "return": "2027-03-05",
+     "price": 48179,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-09",
+     "return": "2027-03-19",
+     "price": 51029,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-16",
+     "return": "2027-03-26",
+     "price": 45679,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-23",
+     "return": "2027-04-02",
+     "price": 45679,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-30",
+     "return": "2027-04-09",
+     "price": 45679,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-06",
+     "return": "2027-04-16",
+     "price": 45679,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-13",
+     "return": "2027-04-23",
+     "price": 48146,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-18",
+     "return": "2027-05-28",
+     "price": 45679,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-01",
+     "return": "2027-06-11",
+     "price": 47896,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-29",
+     "return": "2027-07-09",
+     "price": 60979,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 45679,
+   "best_fsc": {
+    "depart": "2027-02-09",
+    "return": "2027-02-19",
+    "price": 45679,
+    "airport": "ORD",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR56",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-02-09",
+     "return": "2027-02-19",
+     "price": 45679,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-16",
+     "return": "2027-02-26",
+     "price": 45679,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-23",
+     "return": "2027-03-05",
+     "price": 48179,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-09",
+     "return": "2027-03-19",
+     "price": 51029,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-16",
+     "return": "2027-03-26",
+     "price": 45679,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-23",
+     "return": "2027-04-02",
+     "price": 45679,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-30",
+     "return": "2027-04-09",
+     "price": 45679,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-06",
+     "return": "2027-04-16",
+     "price": 45679,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-13",
+     "return": "2027-04-23",
+     "price": 48146,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-18",
+     "return": "2027-05-28",
+     "price": 45679,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-01",
+     "return": "2027-06-11",
+     "price": 47896,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-29",
+     "return": "2027-07-09",
+     "price": 60979,
+     "airport": "ORD",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR56",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 14
   }
  },
  "id": "chicago",

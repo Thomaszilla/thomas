@@ -1883,6 +1883,319 @@
    "queries_ok": 6,
    "queries_err": 0,
    "queries_empty": 6
+  },
+  "2026-12-28": {
+   "status": "ok",
+   "source": "google",
+   "min": 35828,
+   "best": {
+    "depart": "2027-04-27",
+    "return": "2027-05-07",
+    "price": 35828,
+    "airport": "AMS",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI73",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-19",
+     "return": "2027-01-29",
+     "price": 39438,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-09",
+     "return": "2027-03-19",
+     "price": 38382,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-16",
+     "return": "2027-03-26",
+     "price": 35885,
+     "airport": "AMS",
+     "code": "KL",
+     "airlines": "荷蘭航空",
+     "flight": "KL808",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-23",
+     "return": "2027-04-02",
+     "price": 37028,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-30",
+     "return": "2027-04-09",
+     "price": 38228,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-06",
+     "return": "2027-04-16",
+     "price": 37028,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-13",
+     "return": "2027-04-23",
+     "price": 51220,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-20",
+     "return": "2027-04-30",
+     "price": 39572,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-27",
+     "return": "2027-05-07",
+     "price": 35828,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-04",
+     "return": "2027-05-14",
+     "price": 35828,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-11",
+     "return": "2027-05-21",
+     "price": 37028,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-18",
+     "return": "2027-05-28",
+     "price": 35828,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-25",
+     "return": "2027-06-04",
+     "price": 35828,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-01",
+     "return": "2027-06-11",
+     "price": 35828,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 35828,
+   "best_fsc": {
+    "depart": "2027-04-27",
+    "return": "2027-05-07",
+    "price": 35828,
+    "airport": "AMS",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI73",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-19",
+     "return": "2027-01-29",
+     "price": 39438,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-09",
+     "return": "2027-03-19",
+     "price": 38382,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-16",
+     "return": "2027-03-26",
+     "price": 37038,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-23",
+     "return": "2027-04-02",
+     "price": 37028,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-30",
+     "return": "2027-04-09",
+     "price": 38228,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-06",
+     "return": "2027-04-16",
+     "price": 37028,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-13",
+     "return": "2027-04-23",
+     "price": 51220,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-20",
+     "return": "2027-04-30",
+     "price": 39572,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-04-27",
+     "return": "2027-05-07",
+     "price": 35828,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-04",
+     "return": "2027-05-14",
+     "price": 35828,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-11",
+     "return": "2027-05-21",
+     "price": 37028,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-18",
+     "return": "2027-05-28",
+     "price": 35828,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-05-25",
+     "return": "2027-06-04",
+     "price": 35828,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-01",
+     "return": "2027-06-11",
+     "price": 35828,
+     "airport": "AMS",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI73",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 12
   }
  },
  "id": "amsterdam",

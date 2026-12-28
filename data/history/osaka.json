@@ -3401,6 +3401,199 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 7
+  },
+  "2026-12-28": {
+   "status": "ok",
+   "source": "google",
+   "min": 7352,
+   "best": {
+    "depart": "2027-01-05",
+    "return": "2027-01-10",
+    "price": 7352,
+    "airport": "KIX",
+    "code": "SL",
+    "airlines": "泰國獅航",
+    "flight": "SL396",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-01-05",
+     "return": "2027-01-10",
+     "price": 7352,
+     "airport": "KIX",
+     "code": "SL",
+     "airlines": "泰國獅航",
+     "flight": "SL396",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-12",
+     "return": "2027-01-17",
+     "price": 9182,
+     "airport": "KIX",
+     "code": "GK",
+     "airlines": "捷星日本航空",
+     "flight": "GK54",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-09",
+     "return": "2027-02-14",
+     "price": 11707,
+     "airport": "KIX",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM24",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-16",
+     "return": "2027-02-21",
+     "price": 9298,
+     "airport": "KIX",
+     "code": "GK",
+     "airlines": "捷星日本航空",
+     "flight": "GK54",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-23",
+     "return": "2027-02-28",
+     "price": 9450,
+     "airport": "KIX",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM24",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-09",
+     "return": "2027-03-14",
+     "price": 9491,
+     "airport": "KIX",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT210",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-22",
+     "return": "2027-06-27",
+     "price": 8173,
+     "airport": "KIX",
+     "code": "IT",
+     "airlines": "台灣虎航",
+     "flight": "IT212",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-29",
+     "return": "2027-07-04",
+     "price": 8850,
+     "airport": "KIX",
+     "code": "MM",
+     "airlines": "樂桃航空",
+     "flight": "MM28",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 12095,
+   "best_fsc": {
+    "depart": "2027-01-05",
+    "return": "2027-01-10",
+    "price": 12095,
+    "airport": "KIX",
+    "code": "CI",
+    "airlines": "中華航空",
+    "flight": "CI172",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-01-05",
+     "return": "2027-01-10",
+     "price": 12095,
+     "airport": "KIX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI172",
+     "source": "google"
+    },
+    {
+     "depart": "2027-01-12",
+     "return": "2027-01-17",
+     "price": 12494,
+     "airport": "KIX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI172",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-09",
+     "return": "2027-02-14",
+     "price": 17004,
+     "airport": "KIX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI172",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-16",
+     "return": "2027-02-21",
+     "price": 14460,
+     "airport": "KIX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI172",
+     "source": "google"
+    },
+    {
+     "depart": "2027-02-23",
+     "return": "2027-02-28",
+     "price": 15771,
+     "airport": "KIX",
+     "code": "CX",
+     "airlines": "國泰航空",
+     "flight": "CX564",
+     "source": "google"
+    },
+    {
+     "depart": "2027-03-09",
+     "return": "2027-03-14",
+     "price": 14871,
+     "airport": "KIX",
+     "code": "JX",
+     "airlines": "星宇航空",
+     "flight": "JX824",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-22",
+     "return": "2027-06-27",
+     "price": 14265,
+     "airport": "KIX",
+     "code": "CI",
+     "airlines": "中華航空",
+     "flight": "CI172",
+     "source": "google"
+    },
+    {
+     "depart": "2027-06-29",
+     "return": "2027-07-04",
+     "price": 19481,
+     "airport": "KIX",
+     "code": "CX",
+     "airlines": "國泰航空",
+     "flight": "CX564",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 18
   }
  },
  "id": "osaka",
