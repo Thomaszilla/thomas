@@ -3163,6 +3163,59 @@
    "queries_ok": 26,
    "queries_err": 0,
    "queries_empty": 23
+  },
+  "2026-12-31": {
+   "status": "ok",
+   "source": "google",
+   "min": 32169,
+   "best": {
+    "depart": "2027-02-01",
+    "return": "2027-02-11",
+    "price": 32169,
+    "airport": "SFO",
+    "code": "UA",
+    "airlines": "聯合航空",
+    "flight": "UA872",
+    "source": "google"
+   },
+   "samples": [
+    {
+     "depart": "2027-02-01",
+     "return": "2027-02-11",
+     "price": 32169,
+     "airport": "SFO",
+     "code": "UA",
+     "airlines": "聯合航空",
+     "flight": "UA872",
+     "source": "google"
+    }
+   ],
+   "min_fsc": 33109,
+   "best_fsc": {
+    "depart": "2027-02-01",
+    "return": "2027-02-11",
+    "price": 33109,
+    "airport": "SFO",
+    "code": "BR",
+    "airlines": "長榮航空",
+    "flight": "BR8",
+    "source": "google"
+   },
+   "samples_fsc": [
+    {
+     "depart": "2027-02-01",
+     "return": "2027-02-11",
+     "price": 33109,
+     "airport": "SFO",
+     "code": "BR",
+     "airlines": "長榮航空",
+     "flight": "BR8",
+     "source": "google"
+    }
+   ],
+   "queries_ok": 26,
+   "queries_err": 0,
+   "queries_empty": 25
   }
  },
  "id": "sanfrancisco",

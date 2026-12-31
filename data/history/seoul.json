@@ -2963,6 +2963,15 @@
    "queries_ok": 52,
    "queries_err": 0,
    "queries_empty": 43
+  },
+  "2026-12-31": {
+   "status": "throttled",
+   "min": null,
+   "best": null,
+   "samples": [],
+   "queries_ok": 12,
+   "queries_err": 0,
+   "queries_empty": 12
   }
  },
  "id": "seoul",

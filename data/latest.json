@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T17:31+08:00",
+ "updated_at": "2026-12-31T12:19+08:00",
  "origin": "TPE",
  "currency": "TWD",
  "drop_pct": 0.1,
@@ -28,10 +28,10 @@
     "NRT",
     "HND"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 8913,
    "best": {
@@ -403,10 +403,10 @@
    "airports": [
     "KIX"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 7352,
    "best": {
@@ -701,10 +701,10 @@
    "airports": [
     "NGO"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 8940,
    "best": {
@@ -1153,10 +1153,10 @@
    "airports": [
     "FUK"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 8595,
    "best": {
@@ -1407,10 +1407,10 @@
    "airports": [
     "CTS"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 9357,
    "best": {
@@ -1793,10 +1793,10 @@
    "airports": [
     "OKA"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 5590,
    "best": {
@@ -1982,10 +1982,10 @@
     "ICN",
     "GMP"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 5934,
    "best": {
@@ -2302,10 +2302,10 @@
    "airports": [
     "PUS"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 6408,
    "best": {
@@ -2578,10 +2578,10 @@
    "airports": [
     "TAE"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 6421,
    "best": {
@@ -2781,10 +2781,10 @@
    "airports": [
     "CJU"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 6612,
    "best": {
@@ -2952,10 +2952,10 @@
     "PVG",
     "SHA"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 6646,
    "best": {
@@ -3427,10 +3427,10 @@
     "PEK",
     "PKX"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 13555,
    "best": {
@@ -3989,10 +3989,10 @@
    "airports": [
     "CAN"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 11183,
    "best": {
@@ -4569,10 +4569,10 @@
    "airports": [
     "SZX"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 11505,
    "best": {
@@ -4952,10 +4952,10 @@
    "airports": [
     "LAX"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 31523,
    "best": {
@@ -5475,25 +5475,25 @@
    "ever_direct": true,
    "stale_from": null,
    "fsc_tracked": true,
-   "min": 26832,
+   "min": 32169,
    "best": {
-    "depart": "2027-02-09",
-    "return": "2027-02-19",
-    "price": 26832,
+    "depart": "2027-02-01",
+    "return": "2027-02-11",
+    "price": 32169,
     "airport": "SFO",
     "code": "UA",
     "airlines": "聯合航空",
     "flight": "UA872",
     "source": "google",
-    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SFO%20on%202027-02-09%20through%202027-02-19%20nonstop"
+    "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SFO%20on%202027-02-01%20through%202027-02-11%20nonstop"
    },
-   "prev": 25447,
+   "prev": 26832,
    "low30": 25443,
    "all_time_low": 25443,
    "dropped": false,
-   "baseline": 25851,
+   "baseline": 25974,
    "baseline_kind": "30 天平均",
-   "discount": -0.0379,
+   "discount": -0.2385,
    "history": [
     {
      "date": "2026-12-09",
@@ -5526,63 +5526,45 @@
     {
      "date": "2026-12-28",
      "min": 26832
+    },
+    {
+     "date": "2026-12-31",
+     "min": 32169
     }
    ],
    "samples": [
     {
-     "depart": "2027-02-09",
-     "return": "2027-02-19",
-     "price": 26832,
+     "depart": "2027-02-01",
+     "return": "2027-02-11",
+     "price": 32169,
      "airport": "SFO",
      "code": "UA",
      "airlines": "聯合航空",
      "flight": "UA872",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SFO%20on%202027-02-09%20through%202027-02-19%20nonstop"
-    },
-    {
-     "depart": "2027-02-16",
-     "return": "2027-02-26",
-     "price": 26832,
-     "airport": "SFO",
-     "code": "UA",
-     "airlines": "聯合航空",
-     "flight": "UA872",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SFO%20on%202027-02-16%20through%202027-02-26%20nonstop"
-    },
-    {
-     "depart": "2027-03-16",
-     "return": "2027-03-26",
-     "price": 29323,
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SFO%20on%202027-02-01%20through%202027-02-11%20nonstop"
+    }
+   ],
+   "fsc": {
+    "min": 33109,
+    "best": {
+     "depart": "2027-02-01",
+     "return": "2027-02-11",
+     "price": 33109,
      "airport": "SFO",
      "code": "BR",
      "airlines": "長榮航空",
      "flight": "BR8",
      "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SFO%20on%202027-03-16%20through%202027-03-26%20nonstop"
-    }
-   ],
-   "fsc": {
-    "min": 29123,
-    "best": {
-     "depart": "2027-02-09",
-     "return": "2027-02-19",
-     "price": 29123,
-     "airport": "SFO",
-     "code": "JX",
-     "airlines": "星宇航空",
-     "flight": "JX12",
-     "source": "google",
-     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SFO%20on%202027-02-09%20through%202027-02-19%20nonstop"
+     "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SFO%20on%202027-02-01%20through%202027-02-11%20nonstop"
     },
-    "prev": 25540,
+    "prev": 29123,
     "low30": 25528,
     "all_time_low": 25528,
     "dropped": false,
-    "baseline": 25866,
+    "baseline": 26332,
     "baseline_kind": "30 天平均",
-    "discount": -0.1259,
+    "discount": -0.2574,
     "history": [
      {
       "date": "2026-12-10",
@@ -5611,41 +5593,23 @@
      {
       "date": "2026-12-28",
       "min": 29123
+     },
+     {
+      "date": "2026-12-31",
+      "min": 33109
      }
     ],
     "samples": [
      {
-      "depart": "2027-02-09",
-      "return": "2027-02-19",
-      "price": 29123,
-      "airport": "SFO",
-      "code": "JX",
-      "airlines": "星宇航空",
-      "flight": "JX12",
-      "source": "google",
-      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SFO%20on%202027-02-09%20through%202027-02-19%20nonstop"
-     },
-     {
-      "depart": "2027-02-16",
-      "return": "2027-02-26",
-      "price": 29123,
-      "airport": "SFO",
-      "code": "CI",
-      "airlines": "中華航空",
-      "flight": "CI4",
-      "source": "google",
-      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SFO%20on%202027-02-16%20through%202027-02-26%20nonstop"
-     },
-     {
-      "depart": "2027-03-16",
-      "return": "2027-03-26",
-      "price": 29323,
+      "depart": "2027-02-01",
+      "return": "2027-02-11",
+      "price": 33109,
       "airport": "SFO",
       "code": "BR",
       "airlines": "長榮航空",
       "flight": "BR8",
       "source": "google",
-      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SFO%20on%202027-03-16%20through%202027-03-26%20nonstop"
+      "link": "https://www.google.com/travel/flights?hl=zh-TW&curr=TWD&q=Flights%20from%20TPE%20to%20SFO%20on%202027-02-01%20through%202027-02-11%20nonstop"
      }
     ]
    }
@@ -5658,10 +5622,10 @@
    "airports": [
     "JFK"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 42029,
    "best": {
@@ -6066,10 +6030,10 @@
    "airports": [
     "SEA"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 23588,
    "best": {
@@ -6716,10 +6680,10 @@
    "airports": [
     "ORD"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 45679,
    "best": {
@@ -7102,10 +7066,10 @@
    "airports": [
     "IAH"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 46929,
    "best": {
@@ -7460,10 +7424,10 @@
    "airports": [
     "LHR"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 38810,
    "best": {
@@ -7742,10 +7706,10 @@
    "airports": [
     "CDG"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 38384,
    "best": {
@@ -8326,10 +8290,10 @@
    "airports": [
     "AMS"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 35828,
    "best": {
@@ -8736,10 +8700,10 @@
    "airports": [
     "FRA"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 38288,
    "best": {
@@ -10064,10 +10028,10 @@
    "airports": [
     "MXP"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 41560,
    "best": {
@@ -10252,10 +10216,10 @@
    "airports": [
     "SYD"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 31424,
    "best": {
@@ -10528,10 +10492,10 @@
    "airports": [
     "MEL"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 29573,
    "best": {
@@ -11052,10 +11016,10 @@
    "airports": [
     "BNE"
    ],
-   "status": "ok",
+   "status": "throttled",
    "source": "google",
    "ever_direct": true,
-   "stale_from": null,
+   "stale_from": "2026-12-28",
    "fsc_tracked": true,
    "min": 57760,
    "best": {
